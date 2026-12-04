@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVEL ARCHIVE | AVES GIRL PROJECT</title>
+<meta name="description" content="AVES GIRL PROJECTの物語を収めた書庫。">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; font-family: "Noto Sans JP", "Yu Gothic", "Hiragino Kaku Gothic ProN", sans-serif; background: #080a12; color: #f4f5f8; line-height: 1.8; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+
+/* ========================================
+   HEADER
+======================================== */
+header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: rgba(8,10,18,.9); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,.08); }
+.header-inner { max-width: 1200px; margin: 0 auto; padding: 18px 30px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: Georgia,serif; font-size: 20px; letter-spacing: .18em; font-weight: bold; }
+nav { display: flex; gap: 26px; font-size: 12px; letter-spacing: .12em; }
+nav a { opacity: .7; transition: opacity .3s ease; }
+nav a:hover, nav a.active { opacity: 1; }
+.menu-toggle { display: none; width: 36px; height: 36px; border: 0; background: transparent; cursor: pointer; flex-direction: column; justify-content: center; align-items: center; gap: 6px; }
+.menu-toggle span { display: block; width: 22px; height: 1px; background: #f4f5f8; }
+
+/* ========================================
+   PAGE TITLE
+======================================== */
+main { width: 100%; padding: 125px 30px 90px; }
+.page-heading { text-align: center; margin-bottom: 38px; }
+.page-heading .eyebrow { margin-bottom: 8px; font-family: Georgia,serif; font-size: 12px; letter-spacing: .32em; color: rgba(230,210,174,.62); }
+.page-heading h1 { font-family: Georgia,serif; font-size: clamp(32px,5vw,52px); font-weight: 400; letter-spacing: .12em; color: #dfc69b; }
+.page-heading p { margin-top: 10px; font-size: 12px; letter-spacing: .18em; color: rgba(255,255,255,.48); }
+
+/* ========================================
+   ARCHIVE LAYOUT
+======================================== */
+.archive-layout { width: min(1600px,100%); min-height: 650px; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: minmax(0,2fr) minmax(290px,.98fr); gap: 16px; background: linear-gradient(135deg,rgba(129,91,52,.18),transparent 35%),#17110d; border: 1px solid rgba(201,165,111,.62); box-shadow: inset 0 0 0 5px rgba(91,61,35,.75),inset 0 0 35px rgba(0,0,0,.75),0 22px 60px rgba(0,0,0,.35); }
+
+/* ========================================
+   IMAGE BOOKSHELF / CLICK AREAS
+======================================== */
+.bookshelf { min-width: 0; padding: 6px; display: flex; align-items: center; background: #24180f; border: 1px solid rgba(193,151,96,.3); box-shadow: inset 0 0 25px rgba(0,0,0,.55); }
+.bookshelf-scroll { width: 100%; overflow: hidden; }
+.shelf-stage { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; background: radial-gradient(ellipse at center,#5c4029,#21160f 75%); }
+.shelf-stage img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.book-hotspot { position: absolute; z-index: 2; padding: 0; border: 1px solid transparent; border-radius: 3px; background: transparent; cursor: pointer; transition: border-color .2s ease,background .2s ease,box-shadow .2s ease; }
+.book-hotspot:hover { border-color: rgba(238,211,161,.75); background: rgba(230,193,125,.12); box-shadow: 0 0 12px rgba(223,190,133,.25); }
+.book-hotspot.is-selected { border: 2px solid #e4c78e; background: rgba(230,193,125,.12); box-shadow: 0 0 0 2px rgba(26,17,10,.7),0 0 18px rgba(223,190,133,.55); }
+.book-hotspot:focus-visible { outline: 2px solid #fff0c8; outline-offset: 2px; }
+.shelf-help { padding: 12px 8px 5px; text-align: center; font-family: Georgia,serif; font-size: 10px; letter-spacing: .14em; color: rgba(231,208,171,.55); }
+
+/* ========================================
+   SELECTED BOOK PANEL
+======================================== */
+.book-detail { min-width: 0; padding: 22px 18px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; background: radial-gradient(ellipse at 50% 20%,rgba(134,99,57,.2),transparent 65%),#100d0b; border: 1px solid rgba(201,165,111,.3); }
+.detail-label { margin-bottom: 16px; font-family: Georgia,serif; font-size: 11px; letter-spacing: .2em; color: #c6ad7e; }
+.book-cover { position: relative; width: min(100%,285px); aspect-ratio: 2/3; padding: 19px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; overflow: hidden; text-align: center; color: #e8d8b9; background: radial-gradient(ellipse at 50% 40%,rgba(178,143,87,.3),transparent 52%),linear-gradient(145deg,#593d2a,#211813 65%,#49301e); border: 1px solid rgba(220,188,137,.58); box-shadow: inset 0 0 0 5px rgba(218,185,132,.1),inset 0 0 0 7px rgba(218,185,132,.24),0 13px 25px rgba(0,0,0,.45); }
+.book-cover::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(232,216,185,.34); pointer-events: none; }
+.book-cover-top,.book-cover-bottom { position: relative; z-index: 1; font-family: Georgia,serif; font-size: 9px; letter-spacing: .18em; color: rgba(232,216,185,.78); }
+.book-cover-center { position: relative; z-index: 1; width: 100%; }
+.book-cover-mark { margin-bottom: 18px; font-family: Georgia,serif; font-size: 36px; color: #d8bd8c; line-height: 1; }
+.book-cover-title { font-family: Georgia,"Yu Mincho",serif; font-size: clamp(18px,2vw,25px); font-weight: 400; letter-spacing: .09em; line-height: 1.6; overflow-wrap: anywhere; }
+.book-cover-subtitle { margin-top: 12px; font-family: Georgia,serif; font-size: 9px; letter-spacing: .14em; color: rgba(232,216,185,.72); }
+.book-number-badge { position: absolute; top: 19px; right: 19px; z-index: 2; width: 32px; height: 38px; display: grid; place-items: center; border: 1px solid rgba(232,216,185,.65); color: #ead9b7; font-family: Georgia,serif; font-size: 21px; background: rgba(20,14,10,.28); }
+.book-detail-title { margin-top: 19px; font-family: Georgia,"Yu Mincho",serif; font-size: 18px; font-weight: 400; letter-spacing: .08em; text-align: center; }
+.book-detail-description { margin-top: 9px; max-width: 360px; min-height: 64px; font-size: 12px; line-height: 1.9; color: rgba(255,255,255,.62); text-align: center; }
+.read-button { width: min(100%,285px); margin-top: 16px; padding: 12px 18px; border: 1px solid rgba(213,189,142,.55); background: rgba(213,189,142,.08); color: #e8d8b9; font-size: 11px; letter-spacing: .2em; cursor: pointer; transition: .25s ease; }
+.read-button:disabled { opacity: .42; cursor: not-allowed; }
+.read-button:not(:disabled):hover { color: #17110d; background: #d5bd8e; }
+.read-status { margin-top: 8px; font-size: 10px; letter-spacing: .08em; color: rgba(255,255,255,.36); }
+
+/* ========================================
+   FOOTER
+======================================== */
+footer { padding: 28px 20px; text-align: center; font-size: 10px; letter-spacing: .12em; color: rgba(255,255,255,.35); background: #05060b; }
+
+/* ========================================
+   MOBILE
+======================================== */
+@media (max-width: 900px) {
+    nav { display: none; }
+    .menu-toggle { display: flex; }
+    nav.open { position: absolute; top: 100%; left: 0; width: 100%; display: flex; flex-direction: column; gap: 0; padding: 16px 0; background: rgba(8,10,18,.98); border-bottom: 1px solid rgba(255,255,255,.08); }
+    nav.open a { display: block; padding: 14px 24px; text-align: center; }
+    .header-inner { padding: 16px 20px; }
+    main { padding: 105px 12px 60px; }
+    .archive-layout { display: flex; flex-direction: column; padding: 9px; gap: 12px; }
+    .bookshelf { padding: 5px; }
+    .bookshelf-scroll { overflow-x: auto; overscroll-behavior-x: contain; }
+    .shelf-stage { min-width: 720px; }
+    .shelf-help { font-size: 9px; }
+    .book-detail { padding: 22px 14px; }
+    .book-cover { width: min(70%,245px); }
+    .book-detail-description { min-height: 0; }
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="header-inner">
+        <a href="index.html" class="logo">AVES GIRL</a>
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false"><span></span><span></span><span></span></button>
+        <nav>
+            <a href="index.html#characters">CHARACTERS</a>
+            <a href="world.html">WORLD</a>
+            <a href="gallery.html">GALLERY</a>
+            <a href="novel.html" class="active" aria-current="page">NOVEL</a>
+            <a href="guideline.html">GUIDELINE</a>
+        </nav>
+    </div>
+</header>
+<main>
+    <div class="page-heading">
+        <p class="eyebrow">AVES GIRL PROJECT / STORY ARCHIVE</p>
+        <h1>NOVEL ARCHIVE</h1>
+        <p>物語の書庫</p>
+    </div>
+    <section class="archive-layout" aria-label="小説アーカイブ">
+        <div class="bookshelf">
+            <div class="bookshelf-scroll">
+                <div class="shelf-stage" id="shelfStage">
+                    <img src="images/novel_shelf.webp" alt="AVES GIRL PROJECTの物語を収めた書庫の本棚" id="shelfImage">
+                    <div id="bookHotspots" aria-label="本棚の各巻"></div>
+                </div>
+            </div>
+            <p class="shelf-help">背表紙を選択すると、右側に本の詳細が表示されます。</p>
+        </div>
+        <aside class="book-detail" aria-live="polite">
+            <p class="detail-label">SELECTED BOOK</p>
+            <div class="book-cover" id="bookCover">
+                <p class="book-cover-top">Win-CL / AVES GIRL PROJECT</p>
+                <span class="book-number-badge" id="bookNumberBadge">01</span>
+                <div class="book-cover-center">
+                    <p class="book-cover-mark">✦</p>
+                    <p class="book-cover-title" id="coverTitle">タイトル未定</p>
+                    <p class="book-cover-subtitle" id="coverSubtitle">CHAPTER 01</p>
+                </div>
+                <p class="book-cover-bottom">AVES GIRL PROJECT</p>
+            </div>
+            <h2 class="book-detail-title" id="bookDetailTitle">第一話　タイトル未定</h2>
+            <p class="book-detail-description" id="bookDescription">作品のあらすじは、プロット確定後に掲載します。</p>
+            <button class="read-button" id="readButton" type="button" disabled>READ</button>
+            <p class="read-status" id="readStatus">本文公開準備中</p>
+        </aside>
+    </section>
+</main>
+<footer>© 2026 Win-CL / AVES GIRL PROJECT. ALL RIGHTS RESERVED.</footer>
+<script>
+/* ========================================
+   MOBILE MENU
+======================================== */
+const menuToggle = document.querySelector('.menu-toggle');
+const nav = document.querySelector('nav');
+menuToggle.addEventListener('click', () => {
+    const isOpen = nav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', String(isOpen));
+});
+
+/* ========================================
+   NOVEL BOOK DATA
+   タイトル・あらすじ・表紙・本文URLは後から登録
+======================================== */
+const books = Array.from({ length: 20 }, (_, index) => {
+    const number = index + 1;
+    return {
+        number: number,
+        title: 'タイトル未定',
+        subtitle: 'CHAPTER ' + String(number).padStart(2, '0'),
+        description: 'この話のあらすじは、プロット確定後に掲載します。',
+        cover: null,
+        reader: null
+    };
+});
+
+/* 本棚画像（16:9）に対するクリック領域。座標は画像全体に対する割合（%）。 */
+const hotspotPositions = [
+    { x: 4.5, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 13.6, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 22.7, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 31.8, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 40.9, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 50.0, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 59.1, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 68.2, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 77.3, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 86.4, y: 11.0, w: 8.2, h: 32.0 },
+    { x: 4.5, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 13.6, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 22.7, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 31.8, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 40.9, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 50.0, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 59.1, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 68.2, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 77.3, y: 50.0, w: 8.2, h: 33.0 },
+    { x: 86.4, y: 50.0, w: 8.2, h: 33.0 }
+];
+
+const bookHotspots = document.getElementById('bookHotspots');
+const bookCover = document.getElementById('bookCover');
+const bookNumberBadge = document.getElementById('bookNumberBadge');
+const coverTitle = document.getElementById('coverTitle');
+const coverSubtitle = document.getElementById('coverSubtitle');
+const bookDetailTitle = document.getElementById('bookDetailTitle');
+const bookDescription = document.getElementById('bookDescription');
+const readButton = document.getElementById('readButton');
+const readStatus = document.getElementById('readStatus');
+let selectedBook = null;
+
+function selectBook(number) {
+    selectedBook = books.find(book => book.number === number);
+    if (!selectedBook) return;
+    document.querySelectorAll('.book-hotspot').forEach(button => {
+        const active = Number(button.dataset.bookNumber) === number;
+        button.classList.toggle('is-selected', active);
+        button.setAttribute('aria-pressed', String(active));
+    });
+    bookNumberBadge.textContent = String(number).padStart(2, '0');
+    coverTitle.textContent = selectedBook.title;
+    coverSubtitle.textContent = selectedBook.subtitle;
+    bookDetailTitle.textContent = '第' + number + '話　' + selectedBook.title;
+    bookDescription.textContent = selectedBook.description;
+    bookCover.style.backgroundImage = selectedBook.cover
+        ? 'linear-gradient(rgba(20,14,10,0.12), rgba(20,14,10,0.24)), url("' + selectedBook.cover + '")'
+        : '';
+    readButton.disabled = !selectedBook.reader;
+    readStatus.textContent = selectedBook.reader ? '' : '本文公開準備中';
+}
+
+books.forEach((book, index) => {
+    const position = hotspotPositions[index];
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'book-hotspot';
+    button.dataset.bookNumber = book.number;
+    button.setAttribute('aria-label', '第' + book.number + '話の背表紙を選択');
+    button.setAttribute('aria-pressed', 'false');
+    button.title = '第' + book.number + '話';
+    button.style.left = position.x + '%';
+    button.style.top = position.y + '%';
+    button.style.width = position.w + '%';
+    button.style.height = position.h + '%';
+    button.addEventListener('click', () => selectBook(book.number));
+    bookHotspots.appendChild(button);
+});
+
+readButton.addEventListener('click', () => {
+    if (selectedBook && selectedBook.reader) window.location.href = selectedBook.reader;
+});
+selectBook(1);
+document.getElementById('shelfImage').addEventListener('error', () => {
+    document.getElementById('shelfStage').style.background = '#24180f';
+});
+</script>
+</body>
+</html>
