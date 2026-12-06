@@ -1,0 +1,52 @@
+{
+  "title": "はじまりの羽音",
+  "subtitle": "PROLOGUE",
+  "scenes": [
+    {
+      "id": "ep01-scene01",
+      "background": "assets/backgrounds/demo-background.svg",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "夕暮れの空に、最後の光が細く伸びていた。これは複数話対応の動作確認用サンプル本文です。実際の小説本文に置き換えて使用してください。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "face": "assets/faces/demo-face.svg",
+          "tip": "fumino",
+          "text": "「ここから物語が始まるのね。|静寂《せいじゃく》の向こうに、何が待っているのかしら」"
+        },
+        {
+          "type": "narration",
+          "text": "彼女は空を見上げた。[[AvesCode|aves-code]]という言葉が、古い記憶のように胸をよぎる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "face": "assets/faces/demo-face.svg",
+          "tip": "fumino",
+          "text": "「大丈夫。まだ、飛び立てる」《《小さな決意》》が声に宿った。"
+        }
+      ]
+    },
+    {
+      "id": "ep01-scene02",
+      "background": "assets/backgrounds/demo-background.svg",
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "夜の気配が近づく。ここでシーンを分けておくと、次の話や次の場面に合わせて背景とBGMを切り替えられる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "face": "assets/faces/demo-face.svg",
+          "tip": "fumino",
+          "text": "「さあ、行きましょう」"
+        }
+      ]
+    }
+  ]
+}

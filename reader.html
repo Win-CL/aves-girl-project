@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111218">
+  <title>小説リーダー | Aves Girl Project</title>
+  <link rel="stylesheet" href="css/reader.css">
+  <script type="module" src="js/reader.js"></script>
+</head>
+<body>
+  <div class="background-layer background-a" id="backgroundA" aria-hidden="true"></div>
+  <div class="background-layer background-b" id="backgroundB" aria-hidden="true"></div>
+  <div class="background-shade" id="backgroundShade" aria-hidden="true"></div>
+
+  <button class="immersive-return" id="immersiveReturn" type="button" hidden>読書に戻る</button>
+
+  <div class="app-shell" id="appShell">
+    <header class="reader-header">
+      <a class="back-to-toc" href="novel.html" aria-label="目次へ戻る">← 目次へ</a>
+      <div class="chapter-heading">
+        <span class="series-name">AVES GIRL PROJECT</span>
+        <span class="chapter-title" id="chapterTitle">読み込み中…</span>
+      </div>
+      <div class="header-controls">
+        <label class="shade-control" for="shadeSelect">
+          <span>背景の暗さ</span>
+          <select id="shadeSelect" aria-label="背景の暗さ">
+            <option value="0">0％</option>
+            <option value="25">25％</option>
+            <option value="50" selected>50％（推奨）</option>
+            <option value="75">75％</option>
+            <option value="100">100％</option>
+          </select>
+        </label>
+        <div class="audio-controls">
+          <button id="bgmToggle" class="control-button" type="button" aria-pressed="false">♫ BGM OFF</button>
+          <label class="volume-control" for="bgmVolume">
+            <span>音量</span>
+            <input id="bgmVolume" type="range" min="0" max="100" value="35" aria-label="BGM音量">
+            <output id="bgmVolumeValue" for="bgmVolume">35%</output>
+          </label>
+        </div>
+      </div>
+    </header>
+
+    <div class="progress-track" aria-label="読書進捗">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <main class="reader-layout">
+      <section class="story-panel" aria-label="小説本文">
+        <div class="story-scroll" id="storyScroll" tabindex="0">
+          <div class="story-content" id="storyContent" aria-live="polite">
+            <p class="loading-message">本文を読み込んでいます…</p>
+          </div>
+          <nav class="chapter-navigation" id="chapterNavigation" aria-label="話数ナビゲーション" hidden>
+            <div class="chapter-navigation-top">END OF CHAPTER <span id="chapterNumber">01</span></div>
+            <div class="chapter-navigation-links">
+              <a class="chapter-link previous-link" id="previousEpisode" href="#" hidden>
+                <span class="nav-direction">PREVIOUS</span>
+                <span class="nav-label">← 前の話</span>
+              </a>
+              <div class="chapter-complete" id="chapterComplete" hidden>
+                <span class="nav-direction">COMPLETE</span>
+                <span class="nav-label">最終話・読了</span>
+              </div>
+              <a class="chapter-link next-link" id="nextEpisode" href="#" hidden>
+                <span class="nav-direction">NEXT</span>
+                <span class="nav-label">次の話 →</span>
+              </a>
+            </div>
+            <a class="return-to-toc-bottom" href="novel.html">目次へ戻る</a>
+          </nav>
+        </div>
+      </section>
+
+      <aside class="tips-panel" id="tipsPanel" aria-label="Tips">
+        <div class="tips-panel-heading"><span class="tips-symbol">◇</span> TIPS</div>
+        <div class="tips-panel-content" id="tipsPanelContent">
+          <p class="tips-empty-title">補足情報</p>
+          <p class="tips-empty-copy">本文中のキーワードや顔イラストを選択すると、ここに解説が表示されます。</p>
+        </div>
+      </aside>
+    </main>
+  </div>
+
+  <div class="tips-backdrop" id="tipsBackdrop" hidden></div>
+  <section class="tips-sheet" id="tipsSheet" role="dialog" aria-modal="true" aria-label="Tips" hidden>
+    <div class="sheet-grabber" aria-hidden="true"></div>
+    <div class="sheet-heading-row">
+      <div class="tips-panel-heading"><span class="tips-symbol">◇</span> TIPS</div>
+      <button class="sheet-close" id="tipsSheetClose" type="button" aria-label="Tipsを閉じる">×</button>
+    </div>
+    <div class="tips-panel-content" id="tipsSheetContent"></div>
+  </section>
+
+  <div class="status-message" id="statusMessage" role="status" aria-live="polite"></div>
+</body>
+</html>

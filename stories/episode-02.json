@@ -1,0 +1,28 @@
+{
+  "title": "森に響く声",
+  "subtitle": "THE ECHO IN THE WOODS",
+  "scenes": [
+    {
+      "id": "ep02-scene01",
+      "background": "assets/backgrounds/demo-background.svg",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第二話のサンプル本文。episode-02.json の内容だけを差し替えれば、読書画面のHTMLはそのまま使える。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "face": "assets/faces/demo-face.svg",
+          "tip": "fumino",
+          "text": "「前の話から続けて読めるか、ここで確かめてみて」"
+        },
+        {
+          "type": "narration",
+          "text": "このシーンではBGMを無音にする設定例として、bgmにnullを指定している。"
+        }
+      ]
+    }
+  ]
+}
