@@ -186,6 +186,20 @@ const books = [
     }
 ];
 
+
+/* ========================================
+   READER URL SETTINGS
+   各話の読書画面へのリンクを自動登録
+======================================== */
+
+books.forEach(book => {
+    const episodeNumber = String(book.number).padStart(2, '0');
+
+    book.reader =
+        `reader.html?episode=episode-${episodeNumber}.json`;
+});
+
+
 /* 本棚画像（16:9）に対するクリック領域。座標は画像全体に対する割合（%）。 */
 const hotspotPositions = [
     { x: 8.8, y: 13.0, w: 7.4, h: 34.2 },
