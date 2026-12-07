@@ -188,15 +188,13 @@ const books = [
 
 
 /* ========================================
-   READER URL SETTINGS
+   READ BUTTON URL SETTINGS
    各話の読書画面へのリンクを自動登録
 ======================================== */
+books.forEach((book) => {
+    const episodeId = String(book.number).padStart(2, "0");
 
-books.forEach(book => {
-    const episodeNumber = String(book.number).padStart(2, '0');
-
-    book.reader =
-        `reader.html?episode=episode-${episodeNumber}.json`;
+    book.reader = `reader.html?episode=${encodeURIComponent(episodeId)}`;
 });
 
 
