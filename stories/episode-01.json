@@ -14,7 +14,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "images/fumino_face01.png",
+          "face": "assets/faces/fumino_qst.png",
           "tip": "fumino",
           "text": "「ここから物語が始まるのね。|静寂《せいじゃく》の向こうに、何が待っているのかしら」"
         },
@@ -25,7 +25,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "images/fumino_face02.png",
+          "face": "assets/faces/fumino_nrm.png",
           "tip": "fumino",
           "text": "「大丈夫。まだ、飛び立てる」《《小さな決意》》が声に宿った。"
         }
@@ -42,7 +42,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "images/fumino_face03.png",
+          "face": "assets/faces/fumino_nrm.png",
           "tip": "fumino",
           "text": "「さあ、行きましょう」"
         }
