@@ -1,0 +1,17 @@
+{
+  "title": "第17話（タイトル未定）",
+  "subtitle": "CHAPTER 17",
+  "scenes": [
+    {
+      "id": "ep17-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第17話の本文は準備中です。stories/episode-17.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

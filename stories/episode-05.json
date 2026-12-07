@@ -1,0 +1,17 @@
+{
+  "title": "第05話（タイトル未定）",
+  "subtitle": "CHAPTER 05",
+  "scenes": [
+    {
+      "id": "ep05-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第05話の本文は準備中です。stories/episode-05.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

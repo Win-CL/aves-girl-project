@@ -4,7 +4,7 @@
   "scenes": [
     {
       "id": "ep02-scene01",
-      "background": "assets/backgrounds/demo-background.svg",
+      "background": "assets/backgrounds/novelbg_01.png",
       "bgm": null,
       "blocks": [
         {
@@ -14,7 +14,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "assets/faces/demo-face.svg",
+          "face": "images/fumino_face02.png",
           "tip": "fumino",
           "text": "「前の話から続けて読めるか、ここで確かめてみて」"
         },

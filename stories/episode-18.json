@@ -1,0 +1,17 @@
+{
+  "title": "第18話（タイトル未定）",
+  "subtitle": "CHAPTER 18",
+  "scenes": [
+    {
+      "id": "ep18-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第18話の本文は準備中です。stories/episode-18.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

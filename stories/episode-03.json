@@ -4,16 +4,16 @@
   "scenes": [
     {
       "id": "ep03-scene01",
-      "background": "assets/backgrounds/demo-background.svg",
+      "background": "assets/backgrounds/novelbg_01.png",
       "blocks": [
         {
           "type": "narration",
-          "text": "第三話はサンプルの最終話。本文末尾では「次の話」リンクの代わりに「最終話・読了」と表示される。"
+          "text": "第三話はサンプルの最終話。本文末尾では「次の話」の代わりに「最終話・読了」と表示される。"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "assets/faces/demo-face.svg",
+          "face": "images/fumino_face03.png",
           "tip": "fumino",
           "text": "「ここまで読んでくれて、ありがとう」"
         }

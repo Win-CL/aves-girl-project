@@ -1,0 +1,104 @@
+/*
+ * Reader scroll-layout correction
+ * reader.css の既存デザインを変更せず、スクロール可能領域の高さだけを確定します。
+ */
+html,
+body {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+}
+
+body {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.app-shell {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.reader-header {
+  flex: 0 0 auto;
+}
+
+.progress-track {
+  flex: 0 0 2px;
+}
+
+.reader-layout {
+  flex: 1 1 0;
+  min-height: 0;
+  min-width: 0;
+  grid-template-rows: minmax(0, 1fr);
+  overflow: hidden;
+}
+
+.reader-layout > .story-panel,
+.reader-layout > .tips-panel {
+  min-height: 0;
+  min-width: 0;
+}
+
+.story-panel {
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.story-scroll {
+  height: 100%;
+  min-height: 0;
+  max-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  overscroll-behavior-y: contain;
+  touch-action: pan-y;
+}
+
+.story-content {
+  min-height: 100%;
+}
+
+.tips-panel {
+  max-height: 100%;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior-y: contain;
+}
+
+@media (max-width: 820px) {
+  .app-shell {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+  }
+
+  .reader-layout {
+    display: block;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .story-panel {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+  }
+
+  .story-scroll {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    max-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}

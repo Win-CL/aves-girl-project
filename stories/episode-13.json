@@ -1,0 +1,17 @@
+{
+  "title": "第13話（タイトル未定）",
+  "subtitle": "CHAPTER 13",
+  "scenes": [
+    {
+      "id": "ep13-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第13話の本文は準備中です。stories/episode-13.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

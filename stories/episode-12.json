@@ -1,0 +1,17 @@
+{
+  "title": "第12話（タイトル未定）",
+  "subtitle": "CHAPTER 12",
+  "scenes": [
+    {
+      "id": "ep12-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第12話の本文は準備中です。stories/episode-12.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

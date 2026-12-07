@@ -1,0 +1,17 @@
+{
+  "title": "第04話（タイトル未定）",
+  "subtitle": "CHAPTER 04",
+  "scenes": [
+    {
+      "id": "ep04-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第04話の本文は準備中です。stories/episode-04.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

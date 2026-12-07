@@ -1,0 +1,17 @@
+{
+  "title": "第06話（タイトル未定）",
+  "subtitle": "CHAPTER 06",
+  "scenes": [
+    {
+      "id": "ep06-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第06話の本文は準備中です。stories/episode-06.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

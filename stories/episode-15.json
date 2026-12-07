@@ -1,0 +1,17 @@
+{
+  "title": "第15話（タイトル未定）",
+  "subtitle": "CHAPTER 15",
+  "scenes": [
+    {
+      "id": "ep15-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第15話の本文は準備中です。stories/episode-15.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}

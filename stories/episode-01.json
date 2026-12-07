@@ -4,7 +4,7 @@
   "scenes": [
     {
       "id": "ep01-scene01",
-      "background": "assets/backgrounds/demo-background.svg",
+      "background": "assets/backgrounds/novelbg_01.png",
       "bgm": null,
       "blocks": [
         {
@@ -14,7 +14,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "assets/faces/demo-face.svg",
+          "face": "images/fumino_face01.png",
           "tip": "fumino",
           "text": "「ここから物語が始まるのね。|静寂《せいじゃく》の向こうに、何が待っているのかしら」"
         },
@@ -25,7 +25,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "assets/faces/demo-face.svg",
+          "face": "images/fumino_face02.png",
           "tip": "fumino",
           "text": "「大丈夫。まだ、飛び立てる」《《小さな決意》》が声に宿った。"
         }
@@ -33,16 +33,16 @@
     },
     {
       "id": "ep01-scene02",
-      "background": "assets/backgrounds/demo-background.svg",
+      "background": "assets/backgrounds/novelbg_01.png",
       "blocks": [
         {
           "type": "narration",
-          "text": "夜の気配が近づく。ここでシーンを分けておくと、次の話や次の場面に合わせて背景とBGMを切り替えられる。"
+          "text": "夜の気配が近づく。ここでシーンを分けておくと、次の場面に合わせて背景とBGMを切り替えられる。"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "assets/faces/demo-face.svg",
+          "face": "images/fumino_face03.png",
           "tip": "fumino",
           "text": "「さあ、行きましょう」"
         }

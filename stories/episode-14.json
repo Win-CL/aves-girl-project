@@ -1,0 +1,17 @@
+{
+  "title": "第14話（タイトル未定）",
+  "subtitle": "CHAPTER 14",
+  "scenes": [
+    {
+      "id": "ep14-scene01",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "第14話の本文は準備中です。stories/episode-14.json の blocks に本文を追加してください。"
+        }
+      ]
+    }
+  ]
+}
