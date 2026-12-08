@@ -15,7 +15,7 @@ export const tipsData = {
     note: "サンプル情報です。実際の設定に差し替えてください。"
   },
   
-   A.V.E.S.: {
+   AVES: {
     category: "WORLD / TERMINOLOGY",
     title: "A.V.E.S.",
     text: "A.V.E.S.（Avian Variants Exhibiting Superhumanity）\n超人的性質を示す鳥類型変異体\n Avian：鳥類の\n Variants：変異体\n Exhibiting：示している\n Superhumanity：超人的性質\n 特定の女性にのみ発現する先天的な生物学的変異。鳥類に由来する形態的特徴と、通常の人類を凌駕する身体能力、固有の特殊能力を併せ持つ。",
