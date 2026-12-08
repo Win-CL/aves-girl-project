@@ -157,8 +157,7 @@ function closeTips() {
 
 function appendParsedText(container, rawText) {
   // ルビ・傍点・Tipsを同時に扱う。生成要素にはtextContentを使い、HTMLとして解釈しない。
-  const pattern =
-  /《《([\s\S]+?)》》|\[\[\|([^|《]+)《([^》]+)》\|([^\]]+)\]\]|\|([^|《]+)《([^》]+)》|\[\[([^|\]]+)\|([^\]]+)\]\]/g;
+  const pattern =　/《《([\s\S]+?)》》|\[\[\|([^|《]+)《([^》]+)》\|([^\]]+)\]\]|\|([^|《]+)《([^》]+)》|\[\[([^|\]]+)\|([^\]]+)\]\]/g;
   let lastIndex = 0;
   let match;
   const text = String(rawText ?? "");
