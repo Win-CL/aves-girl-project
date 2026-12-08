@@ -13,7 +13,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "images/fumino_face03.png",
+          "face": "assets/faces/fumino_nrm.png",
           "tip": "fumino",
           "text": "「ここまで読んでくれて、ありがとう」"
         }

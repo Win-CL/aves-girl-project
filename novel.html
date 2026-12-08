@@ -57,6 +57,9 @@ main { width: 100%; padding: 125px 30px 90px; }
 .book-detail { min-width: 0; padding: 22px 18px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; background: radial-gradient(ellipse at 50% 20%,rgba(134,99,57,.2),transparent 65%),#100d0b; border: 1px solid rgba(201,165,111,.3); }
 .detail-label { margin-bottom: 16px; font-family: Georgia,serif; font-size: 11px; letter-spacing: .2em; color: #c6ad7e; }
 .book-cover { position: relative; width: min(100%,285px); aspect-ratio: 2/3; padding: 19px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; overflow: hidden; text-align: center; color: #e8d8b9; background: radial-gradient(ellipse at 50% 40%,rgba(178,143,87,.3),transparent 52%),linear-gradient(145deg,#593d2a,#211813 65%,#49301e); border: 1px solid rgba(220,188,137,.58); box-shadow: inset 0 0 0 5px rgba(218,185,132,.1),inset 0 0 0 7px rgba(218,185,132,.24),0 13px 25px rgba(0,0,0,.45); }
+.book-cover-image { position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; background: #100d0b; }
+.book-cover-image[hidden], .book-cover-fallback[hidden] { display: none; }
+.book-cover-fallback { position: relative; z-index: 1; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: space-between; }
 .book-cover::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(232,216,185,.34); pointer-events: none; }
 .book-cover-top,.book-cover-bottom { position: relative; z-index: 1; font-family: Georgia,serif; font-size: 9px; letter-spacing: .18em; color: rgba(232,216,185,.78); }
 .book-cover-center { position: relative; z-index: 1; width: 100%; }
@@ -121,23 +124,26 @@ footer { padding: 28px 20px; text-align: center; font-size: 10px; letter-spacing
         <div class="bookshelf">
             <div class="bookshelf-scroll">
                 <div class="shelf-stage" id="shelfStage">
-                    <img src="images/novel_shelf.webp" alt="AVES GIRL PROJECTの物語を収めた書庫の本棚" id="shelfImage">
+                    <img src="assets/backgrounds/novel_shelf.webp" alt="AVES GIRL PROJECTの物語を収めた書庫の本棚" id="shelfImage">
                     <div id="bookHotspots" aria-label="本棚の各巻"></div>
                 </div>
             </div>
-            <p class="shelf-help">背表紙を選択すると、右側に本の詳細が表示されます。</p>
+            <p class="shelf-help">背表紙を選択すると、右側に各話の表紙とあらすじが表示されます。</p>
         </div>
         <aside class="book-detail" aria-live="polite">
             <p class="detail-label">SELECTED BOOK</p>
             <div class="book-cover" id="bookCover">
-                <p class="book-cover-top">Win-CL / AVES GIRL PROJECT</p>
-                <span class="book-number-badge" id="bookNumberBadge">01</span>
-                <div class="book-cover-center">
-                    <p class="book-cover-mark">✦</p>
-                    <p class="book-cover-title" id="coverTitle">タイトル未定</p>
-                    <p class="book-cover-subtitle" id="coverSubtitle">CHAPTER 01</p>
+                <img class="book-cover-image" id="bookCoverImage" alt="" hidden>
+                <div class="book-cover-fallback" id="bookCoverFallback">
+                    <p class="book-cover-top">Win-CL / AVES GIRL PROJECT</p>
+                    <span class="book-number-badge" id="bookNumberBadge">01</span>
+                    <div class="book-cover-center">
+                        <p class="book-cover-mark">✦</p>
+                        <p class="book-cover-title" id="coverTitle">タイトル未定</p>
+                        <p class="book-cover-subtitle" id="coverSubtitle">CHAPTER 01</p>
+                    </div>
+                    <p class="book-cover-bottom">AVES GIRL PROJECT</p>
                 </div>
-                <p class="book-cover-bottom">AVES GIRL PROJECT</p>
             </div>
             <h2 class="book-detail-title" id="bookDetailTitle">第一話　タイトル未定</h2>
             <p class="book-detail-description" id="bookDescription">作品のあらすじは、プロット確定後に掲載します。</p>
@@ -158,101 +164,7 @@ menuToggle.addEventListener('click', () => {
     menuToggle.setAttribute('aria-expanded', String(isOpen));
 });
 
-/* ========================================
-   NOVEL BOOK DATA
-   タイトル・あらすじ・表紙・本文URLは後から登録
-======================================== */
-const books = Array.from({ length: 20 }, (_, index) => {
-    const number = index + 1;
-    return {
-        number: number,
-        title: 'タイトル未定',
-        subtitle: 'CHAPTER ' + String(number).padStart(2, '0'),
-        description: 'この話のあらすじは、プロット確定後に掲載します。',
-        cover: null,
-        reader: null
-    };
-});
-
-/* 本棚画像（16:9）に対するクリック領域。座標は画像全体に対する割合（%）。 */
-const hotspotPositions = [
-    { x: 4.5, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 13.6, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 22.7, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 31.8, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 40.9, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 50.0, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 59.1, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 68.2, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 77.3, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 86.4, y: 11.0, w: 8.2, h: 32.0 },
-    { x: 4.5, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 13.6, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 22.7, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 31.8, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 40.9, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 50.0, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 59.1, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 68.2, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 77.3, y: 50.0, w: 8.2, h: 33.0 },
-    { x: 86.4, y: 50.0, w: 8.2, h: 33.0 }
-];
-
-const bookHotspots = document.getElementById('bookHotspots');
-const bookCover = document.getElementById('bookCover');
-const bookNumberBadge = document.getElementById('bookNumberBadge');
-const coverTitle = document.getElementById('coverTitle');
-const coverSubtitle = document.getElementById('coverSubtitle');
-const bookDetailTitle = document.getElementById('bookDetailTitle');
-const bookDescription = document.getElementById('bookDescription');
-const readButton = document.getElementById('readButton');
-const readStatus = document.getElementById('readStatus');
-let selectedBook = null;
-
-function selectBook(number) {
-    selectedBook = books.find(book => book.number === number);
-    if (!selectedBook) return;
-    document.querySelectorAll('.book-hotspot').forEach(button => {
-        const active = Number(button.dataset.bookNumber) === number;
-        button.classList.toggle('is-selected', active);
-        button.setAttribute('aria-pressed', String(active));
-    });
-    bookNumberBadge.textContent = String(number).padStart(2, '0');
-    coverTitle.textContent = selectedBook.title;
-    coverSubtitle.textContent = selectedBook.subtitle;
-    bookDetailTitle.textContent = '第' + number + '話　' + selectedBook.title;
-    bookDescription.textContent = selectedBook.description;
-    bookCover.style.backgroundImage = selectedBook.cover
-        ? 'linear-gradient(rgba(20,14,10,0.12), rgba(20,14,10,0.24)), url("' + selectedBook.cover + '")'
-        : '';
-    readButton.disabled = !selectedBook.reader;
-    readStatus.textContent = selectedBook.reader ? '' : '本文公開準備中';
-}
-
-books.forEach((book, index) => {
-    const position = hotspotPositions[index];
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.className = 'book-hotspot';
-    button.dataset.bookNumber = book.number;
-    button.setAttribute('aria-label', '第' + book.number + '話の背表紙を選択');
-    button.setAttribute('aria-pressed', 'false');
-    button.title = '第' + book.number + '話';
-    button.style.left = position.x + '%';
-    button.style.top = position.y + '%';
-    button.style.width = position.w + '%';
-    button.style.height = position.h + '%';
-    button.addEventListener('click', () => selectBook(book.number));
-    bookHotspots.appendChild(button);
-});
-
-readButton.addEventListener('click', () => {
-    if (selectedBook && selectedBook.reader) window.location.href = selectedBook.reader;
-});
-selectBook(1);
-document.getElementById('shelfImage').addEventListener('error', () => {
-    document.getElementById('shelfStage').style.background = '#24180f';
-});
 </script>
+<script type="module" src="js/novel-shelf.js"></script>
 </body>
 </html>

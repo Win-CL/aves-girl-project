@@ -14,7 +14,7 @@
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
-          "face": "images/fumino_face02.png",
+          "face": "assets/faces/fumino_nrm.png",
           "tip": "fumino",
           "text": "「前の話から続けて読めるか、ここで確かめてみて」"
         },
