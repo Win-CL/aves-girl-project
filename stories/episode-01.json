@@ -18,6 +18,8 @@
         {
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
           "text": "「いやー、いつ見ても惚れ惚れするッスね」"
         },
         {
@@ -25,7 +27,7 @@
           "speaker": "鳴無 文乃",
           "face": "assets/faces/fumino_nrm.png",
           "tip": "fumino",
-          "text": "「|光路《みつろ》……まだ作戦中」"
+          "text": "「ちょっと|光路《みつろ》……まだ作戦中」"
         },
         {
           "type": "narration",
@@ -34,6 +36,8 @@
         {
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
           "text": "「今ので完了でいいんじゃないっスかね。先輩、帰ったら銭湯に寄って帰りません？　背中の流しっこでも――」"
         },
         {
@@ -43,6 +47,8 @@
         {
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
           "text": "「――っ！！　先輩、目の前から熱源反応です！　数は――」"
         },
         {
@@ -84,7 +90,7 @@
           "speaker": "鳴無 文乃",
           "face": "assets/faces/fumino_qst.png",
           "tip": "fumino",
-          "text": "「姿を見えなくする|異能持ち《Aves》？」"
+          "text": "「姿を見えなくする[[|異能持ち《Aves》|Aves]]？」"
         },
         {
           "type": "narration",
