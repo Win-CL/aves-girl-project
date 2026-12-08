@@ -20,7 +20,7 @@
           "speaker": "導ヶ谷 光路",
           "face": "assets/faces/mitsuro_com.png",
           "tip": "mitsuro",
-          "text": "「いやー、いつ見ても惚れ惚れするッスね」"
+          "text": "「いやー、その鮮やかな手際、いつ見ても惚れ惚れするッスね」"
         },
         {
           "type": "dialogue",
@@ -49,11 +49,29 @@
           "speaker": "導ヶ谷 光路",
           "face": "assets/faces/mitsuro_com.png",
           "tip": "mitsuro",
-          "text": "「――っ！！　先輩、目の前から熱源反応です！　数は――」"
+          "text": "「――っ！！　先輩の目の前に熱源反応っ！　数は――」"
         },
         {
           "type": "narration",
-          "text": "　インカムから流れる光路の焦る声。最後まで聞くよりも早く、身体が勝手に動いていた。何かが一瞬で駆け抜けていくような感覚が、頬を掠める。あまりの音と衝撃によろけて後ろ手をつくも、襲撃者の存在を感じて一瞬で体勢を立て直した。"
+          "text": "　インカムから流れる光路の焦る声。それを最後まで聞くよりも早く、身体が勝手に動いていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "face": "assets/faces/fumino_sur.png",
+          "tip": "fumino",
+          "text": "「目の前っ！？」"
+        },
+       {
+          "type": "narration",
+          "text": "何かが一瞬で駆け抜けていくような感覚が頬を掠める。あまりの音と衝撃によろけて後ろ手をつくも、襲撃者の存在を感じて一瞬で体勢を立て直した。しかし、敵の姿はそこにはない。光路に限って適当なことを言うわけがないし、現に相手の銃撃は至近距離から行われたものだった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "face": "assets/faces/fumino_ang.png",
+          "tip": "fumino",
+          "text": "「姿を見えなくする[[|AVES《異能持ち》|AVES]]？」"
         },
         {
           "type": "dialogue",
