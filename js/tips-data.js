@@ -8,14 +8,14 @@ export const tipsData = {
     note: "サンプル情報です。実際の設定に差し替えてください。"
   },
 
-    fumino: {
+   mitsuro: {
     category: "CHARACTER",
     title: "導ヶ谷 光路",
     text: "導ヶ谷 光路（みちがや みつろ）\nモチーフ元：ノドグロミツオシエ\n【AvesCode】神算鬼謀のワグルダンサー\n【異能】言葉を交わしている相手に脳内のイメージをテレパシーで送ることができる\n部隊をサポートするオペレーター。周囲から見てもはっきりわかるほど、先輩である鳴無文乃を慕っている。通っている学校は別。",
     note: "サンプル情報です。実際の設定に差し替えてください。"
   },
   
-  "A.V.E.S.": {
+   A.V.E.S.: {
     category: "WORLD / TERMINOLOGY",
     title: "A.V.E.S.",
     text: "A.V.E.S.（Avian Variants Exhibiting Superhumanity）\n超人的性質を示す鳥類型変異体\n Avian：鳥類の\n Variants：変異体\n Exhibiting：示している\n Superhumanity：超人的性質\n 特定の女性にのみ発現する先天的な生物学的変異。鳥類に由来する形態的特徴と、通常の人類を凌駕する身体能力、固有の特殊能力を併せ持つ。",
