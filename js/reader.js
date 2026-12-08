@@ -155,38 +155,78 @@ function closeTips() {
   document.body.classList.remove("tips-open");
 }
 
+
 function appendParsedText(container, rawText) {
-  // ルビ・傍点・Tipsを同時に扱う。生成要素にはtextContentを使い、HTMLとして解釈しない。
-  const pattern =　/《《([\s\S]+?)》》|\[\[\|([^|《]+)《([^》]+)》\|([^\]]+)\]\]|\|([^|《]+)《([^》]+)》|\[\[([^|\]]+)\|([^\]]+)\]\]/g;
+  // ルビ・傍点・Tipsを解析する
+  const pattern =
+    /《《([\s\S]+?)》》|\[\[\|([^|《]+)《([^》]+)》\|([^\]]+)\]\]|\|([^|《]+)《([^》]+)》|\[\[([^|\]]+)\|([^\]]+)\]\]/g;
+
   let lastIndex = 0;
   let match;
   const text = String(rawText ?? "");
+
   while ((match = pattern.exec(text)) !== null) {
-    if (match.index > lastIndex) container.append(document.createTextNode(text.slice(lastIndex, match.index)));
+    if (match.index > lastIndex) {
+      container.append(
+        document.createTextNode(text.slice(lastIndex, match.index))
+      );
+    }
+
+    // 傍点
     if (match[1] !== undefined) {
       const emphasis = document.createElement("span");
       emphasis.className = "emphasis-dots";
       emphasis.textContent = match[1];
       container.append(emphasis);
+
+    // ルビ＋Tips
     } else if (match[2] !== undefined) {
+      const trigger = document.createElement("button");
+      trigger.type = "button";
+      trigger.className = "tip-trigger";
+      trigger.dataset.tip = match[4].trim();
+
       const ruby = document.createElement("ruby");
       ruby.append(document.createTextNode(match[2]));
+
       const rt = document.createElement("rt");
       rt.textContent = match[3];
       ruby.append(rt);
+
+      trigger.append(ruby);
+      container.append(trigger);
+
+    // 通常のルビ
+    } else if (match[5] !== undefined) {
+      const ruby = document.createElement("ruby");
+      ruby.append(document.createTextNode(match[5]));
+
+      const rt = document.createElement("rt");
+      rt.textContent = match[6];
+      ruby.append(rt);
+
       container.append(ruby);
+
+    // 通常のTips
     } else {
       const trigger = document.createElement("button");
       trigger.type = "button";
       trigger.className = "tip-trigger";
-      trigger.dataset.tip = match[5].trim();
-      trigger.textContent = match[4];
+      trigger.dataset.tip = match[8].trim();
+      trigger.textContent = match[7];
       container.append(trigger);
     }
+
     lastIndex = pattern.lastIndex;
   }
-  if (lastIndex < text.length) container.append(document.createTextNode(text.slice(lastIndex)));
+
+  if (lastIndex < text.length) {
+    container.append(
+      document.createTextNode(text.slice(lastIndex))
+    );
+  }
 }
+
 
 function renderBlock(block) {
   if (block.type === "illustration") {
