@@ -157,9 +157,9 @@ function closeTips() {
 
 
 function appendParsedText(container, rawText) {
-  // ルビ・傍点・Tipsを解析する
+  // ルビ・傍点・Tips・場面転換を解析する
   const pattern =
-    /《《([\s\S]+?)》》|\[\[\|([^|《]+)《([^》]+)》\|([^\]]+)\]\]|\|([^|《]+)《([^》]+)》|\[\[([^|\]]+)\|([^\]]+)\]\]/g;
+    /《《([\s\S]+?)》》|\[\[\|([^|《]+)《([^》]+)》\|([^\]]+)\]\]|\|([^|《]+)《([^》]+)》|\[\[([^|\]]+)\|([^\]]+)\]\]|(\[\[scene-break\]\])/g;
 
   let lastIndex = 0;
   let match;
@@ -172,8 +172,15 @@ function appendParsedText(container, rawText) {
       );
     }
 
+    // 場面転換
+    if (match[9] !== undefined) {
+      const spacer = document.createElement("span");
+      spacer.className = "scene-break";
+      spacer.setAttribute("aria-hidden", "true");
+      container.append(spacer);
+
     // 傍点
-    if (match[1] !== undefined) {
+    } else if (match[1] !== undefined) {
       const emphasis = document.createElement("span");
       emphasis.className = "emphasis-dots";
       emphasis.textContent = match[1];

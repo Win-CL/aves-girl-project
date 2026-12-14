@@ -64,6 +64,7 @@ a { color: inherit; text-decoration: none; }
 .dialogue-body { display: block; }
 .tip-trigger { display: inline; padding: 0; border: 0; border-bottom: 1px dashed var(--gold); color: #e4c99c; background: transparent; cursor: pointer; line-height: inherit; }
 .tip-trigger:hover { color: #ffe5b3; border-bottom-style: solid; }
+.scene-break { display: block;  height: 7.05em;}
 .emphasis-dots { text-emphasis-style: dot; text-emphasis-position: over right; }
 ruby rt { color: var(--gold); font-size: .58em; }
 .story-illustration { margin: 10px 0 16px; text-align: center; }
@@ -146,6 +147,7 @@ body.is-immersive { overflow: hidden; }
   .story-content { padding: 32px 18px 12px; }
   .chapter-intro { margin-bottom: 42px; }
   .story-line { font-size: 14px; line-height: 2.25; }
+  .scene-break { height: 6.75em;}
   .story-line.dialogue { grid-template-columns: 68px minmax(0, 1fr); column-gap: 12px; }
   .dialogue-portrait-column { width: 68px; }
   .dialogue-speaker { font-size: 10px; }
