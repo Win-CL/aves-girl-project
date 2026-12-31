@@ -15,7 +15,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "grin",
-          "text": "「ふふ、追ってきてる。でも、見えない相手は捕まえられないでしょ？」"
+          "text": "「ふふ、追ってきてる。でも、見えない相手は捕まえられないでしょ？」",
+          "face": "assets/faces/titi/titi_grin.jpg"
         },
         {
           "type": "narration",
@@ -25,7 +26,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "sur",
-          "text": "「え……？　なんで、こっちに」"
+          "text": "「え……？　なんで、こっちに」",
+          "face": "assets/faces/titi/titi_sur.jpg"
         },
         {
           "type": "narration",
@@ -59,7 +61,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "ang",
-          "text": "「しつこい！　あんた、目でもついてるの！？」"
+          "text": "「しつこい！　あんた、目でもついてるの！？」",
+          "face": "assets/faces/titi/titi_ang.jpg"
         },
         {
           "type": "narration",
@@ -104,7 +107,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "ang",
-          "text": "「なんで！　どうして分かるの！？」"
+          "text": "「なんで！　どうして分かるの！？」",
+          "face": "assets/faces/titi/titi_ang.jpg"
         },
         {
           "type": "dialogue",
@@ -134,7 +138,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "pai",
-          "text": "「くっ……。あんた、どうやって……」"
+          "text": "「くっ……。あんた、どうやって……」",
+          "face": "assets/faces/titi/titi_pai.jpg"
         },
         {
           "type": "dialogue",
@@ -172,7 +177,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "sur",
-          "text": "「うわっ！？」"
+          "text": "「うわっ！？」",
+          "face": "assets/faces/titi/titi_sur.jpg"
         },
         {
           "type": "narration",
@@ -190,7 +196,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "pai",
-          "text": "「くっ、離して……！」"
+          "text": "「くっ、離して……！」",
+          "face": "assets/faces/titi/titi_pai.jpg"
         },
         {
           "type": "narration",

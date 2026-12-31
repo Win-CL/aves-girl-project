@@ -34,7 +34,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「対象を指定できない以上、使うたびに自分も蝕まれます。あの少女も、今頃は同じ苦しみの中にいるでしょう」"
+          "text": "「対象を指定できない以上、使うたびに自分も蝕まれます。あの少女も、今頃は同じ苦しみの中にいるでしょう」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -48,7 +49,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「脈は戻ってきました。あとは、本人の体力次第です」"
+          "text": "「脈は戻ってきました。あとは、本人の体力次第です」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -70,7 +72,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「目が覚めましたか。極度の脱水症状です。もう少し遅ければ、命に関わっていましたよ」"
+          "text": "「目が覚めましたか。極度の脱水症状です。もう少し遅ければ、命に関わっていましたよ」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -88,7 +91,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "smi",
-          "text": "「少しずつですよ。一気に飲むと、身体が驚いてしまいますから」"
+          "text": "「少しずつですよ。一気に飲むと、身体が驚いてしまいますから」",
+          "face": "assets/faces/twochimneys/twochimneys_smi.jpg"
         },
         {
           "type": "narration",
@@ -211,7 +215,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「そうです。あなたは休むことが仕事です。無理をして倒れたら、もっと長引きますよ」"
+          "text": "「そうです。あなたは休むことが仕事です。無理をして倒れたら、もっと長引きますよ」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -228,7 +233,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「ええ。私の薬は、病にしか効きません。脱水は病ではない。だから、免疫を与えても意味がないのです」"
+          "text": "「ええ。私の薬は、病にしか効きません。脱水は病ではない。だから、免疫を与えても意味がないのです」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -238,7 +244,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「水を奪われれば、誰だって死にます。強い人も、弱い人も、異能持ちも、そうでない人も。万人に効く毒のようなものです。……病でなくても、人は死ぬのですよ」"
+          "text": "「水を奪われれば、誰だって死にます。強い人も、弱い人も、異能持ちも、そうでない人も。万人に効く毒のようなものです。……病でなくても、人は死ぬのですよ」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -303,7 +310,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「今日は安静に。点滴が終わるまでは、ベッドから出ないでください。異能の使用も禁止です」"
+          "text": "「今日は安静に。点滴が終わるまでは、ベッドから出ないでください。異能の使用も禁止です」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -356,7 +364,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "smi",
-          "text": "「その意気です。ですが、焦りは禁物ですよ」"
+          "text": "「その意気です。ですが、焦りは禁物ですよ」",
+          "face": "assets/faces/twochimneys/twochimneys_smi.jpg"
         },
         {
           "type": "narration",

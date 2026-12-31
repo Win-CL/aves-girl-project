@@ -80,7 +80,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "ser",
-          "text": "「私も捜索に出る。雪ちゃんを守れなかった分、力は必ず取り戻す」"
+          "text": "「私も捜索に出る。雪ちゃんを守れなかった分、力は必ず取り戻す」",
+          "face": "assets/faces/takana/takana_ser.jpg"
         },
         {
           "type": "narration",
@@ -94,7 +95,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "grin",
-          "text": "「こちら多加那。東の区画、異常なし。……ねえ、光の小鳥って、餌とか要るのかな」"
+          "text": "「こちら多加那。東の区画、異常なし。……ねえ、光の小鳥って、餌とか要るのかな」",
+          "face": "assets/faces/takana/takana_grin.jpg"
         },
         {
           "type": "dialogue",
@@ -123,7 +125,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "ser",
-          "text": "「この街の朝を、守らなきゃね」"
+          "text": "「この街の朝を、守らなきゃね」",
+          "face": "assets/faces/takana/takana_ser.jpg"
         },
         {
           "type": "narration",
@@ -137,7 +140,8 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "ser",
-          "text": "「ここで一度、旋回してる。何かを探してたみたい」"
+          "text": "「ここで一度、旋回してる。何かを探してたみたい」",
+          "face": "assets/faces/aroa/aroa_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -150,7 +154,8 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "sur",
-          "text": "「分からない。でも、迷いながら飛んでた感じがする」"
+          "text": "「分からない。でも、迷いながら飛んでた感じがする」",
+          "face": "assets/faces/aroa/aroa_sur.jpg"
         },
         {
           "type": "narration",
@@ -160,7 +165,8 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "ser",
-          "text": "「ここ。光の粒が落ちてる。……それに、足跡じゃないけど、空気が乱れた跡がある」"
+          "text": "「ここ。光の粒が落ちてる。……それに、足跡じゃないけど、空気が乱れた跡がある」",
+          "face": "assets/faces/aroa/aroa_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -184,7 +190,8 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "smi",
-          "text": "「さすが珠月先生。じゃあ、私は痕跡を追うよ。匂いも、まだ残ってる」"
+          "text": "「さすが珠月先生。じゃあ、私は痕跡を追うよ。匂いも、まだ残ってる」",
+          "face": "assets/faces/aroa/aroa_smi.jpg"
         },
         {
           "type": "narration",
@@ -194,7 +201,8 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "sur",
-          "text": "「待って。この匂い、途中で二手に分かれてる。一つは小鳥のもの。もう一つは……追ってる奴の匂いだ」"
+          "text": "「待って。この匂い、途中で二手に分かれてる。一つは小鳥のもの。もう一つは……追ってる奴の匂いだ」",
+          "face": "assets/faces/aroa/aroa_sur.jpg"
         },
         {
           "type": "dialogue",
@@ -207,7 +215,8 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "ser",
-          "text": "「じゃあ、競争だね。先に見つけたほうが勝ち。……負けないよ」"
+          "text": "「じゃあ、競争だね。先に見つけたほうが勝ち。……負けないよ」",
+          "face": "assets/faces/aroa/aroa_ser.jpg"
         },
         {
           "type": "narration",
@@ -224,7 +233,8 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "smi",
-          "text": "「合ってる。匂いも、そっちへ続いてる」"
+          "text": "「合ってる。匂いも、そっちへ続いてる」",
+          "face": "assets/faces/aroa/aroa_smi.jpg"
         },
         {
           "type": "narration",

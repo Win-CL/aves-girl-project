@@ -221,7 +221,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "smi",
-          "text": "「わあ、この帽子可愛い。……でも、仕事中は被れないしなぁ」"
+          "text": "「わあ、この帽子可愛い。……でも、仕事中は被れないしなぁ」",
+          "face": "assets/faces/titi/titi_smi.jpg"
         },
         {
           "type": "narration",
@@ -231,7 +232,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "sur",
-          "text": "「あ、セール今日まで？　買っちゃおうかな……」"
+          "text": "「あ、セール今日まで？　買っちゃおうかな……」",
+          "face": "assets/faces/titi/titi_sur.jpg"
         },
         {
           "type": "narration",
@@ -241,7 +243,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "smi",
-          "text": "「仕事が終わったら、買いに来よう。……その頃には、この街もどうなってるか分からないけど」"
+          "text": "「仕事が終わったら、買いに来よう。……その頃には、この街もどうなってるか分からないけど」",
+          "face": "assets/faces/titi/titi_smi.jpg"
         },
         {
           "type": "narration",
@@ -255,7 +258,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "smi",
-          "text": "「サーカスかぁ。私も観たいな。……仕事じゃなければ」"
+          "text": "「サーカスかぁ。私も観たいな。……仕事じゃなければ」",
+          "face": "assets/faces/titi/titi_smi.jpg"
         },
         {
           "type": "narration",
