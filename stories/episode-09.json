@@ -9,23 +9,396 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　知代雪の護衛が部隊の目的だとは知っていたものの、その具体的な内容を知らなかった文乃。"
+          "text": "　司令部の一室。文乃は、串木野依澄の前に立っていた。テーブルの上にはカタバネ市周辺の地図が広げられ、街を取り囲むように赤い線が引かれている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「文乃。今日は、お前に知っておいてもらわなければならないことがある」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「……侵入者の件ですか」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「それも含めてだ。この街の外側では、侵食が進んでいる」"
         },
         {
           "type": "narration",
-          "text": "　ここでカタバネ市一帯の空間が周辺から徐々に侵食されており、雪が街を結界で覆って侵食を防いでいることを知る。"
+          "text": "　依澄の指が、地図の赤い線をなぞった。カタバネ市一帯は、謎の空間に囲まれている。その境界は少しずつ、しかし確実に街へ迫っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sur",
+          "text": "「侵食……。街が、削られていくということですか」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sur.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「そうです、先輩。放っておけば、結界の外側から少しずつ飲み込まれていくんです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
         },
         {
           "type": "narration",
-          "text": "　雪の能力を底上げしているのは、街の守り神《カタバネ様》から与えられた《異能を進化させる力》だった。"
+          "text": "　光路が端末を操作すると、地図の上に結界の範囲が青く表示された。街全体を覆う、大きな円。その中心に近い場所に、神社の印があった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「今は知代雪さんの結界が、それを押し返しています。雪さんは《カタバネ様》から与えられた、異能を進化させる力で、結界を街規模まで底上げしているんです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「雪さんが……。だから、司令官が護衛に」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「侵食が進むと、街はどうなるんですか」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「境界の外側から、少しずつ飲み込まれていく。家も、人も、記憶さえもな」"
         },
         {
           "type": "narration",
-          "text": "　テロリストたちや外部から来る軍人も、その力を狙っている。"
+          "text": "　依澄の声は淡々としていたが、その重さは文乃にも伝わった。地図の赤い線が、まるで生き物のように街へ迫って見える。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「雪さんの結界があるから、今は押し返せています。でも、雪さんに何かあれば――」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「結界が崩れて、侵食が一気に進む」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「そういうことだ。だからこそ、雪を狙う者たちがいる。結界を除去し、《カタバネ様の力》を奪えば、この街は無防備になる」"
+        }
+      ]
+    },
+    {
+      "id": "ep09-scene02",
+      "background": "assets/backgrounds/novelbg_02.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　文乃の脳裏に、サーカスの日の光景が蘇った。楽しそうに笑う雪と、その傍らで周囲を警戒する依澄。あの穏やかな笑顔の裏に、街全体の運命がかかっていたのだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「雪は組織の担当者ではない。カタバネ市の象徴であり、護り手だ。作戦指揮は私が担うが、街そのものを護っているのは雪だ」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「その雪さんを、狙う者たちがいる……」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「ああ。雪を無力化して結界を除去し、《カタバネ様の力》を奪う。それを狙うテロリストが、この街に入り込んでいる可能性が高い」"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　文乃は拳を握った。森で出会った、姿の見えない狙撃手。編入してきたペドローナと紹彬への違和感。点と点が、線で繋がっていく。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ang",
+          "text": "「外部の軍人まで来ていたのに、さらにテロリストまで……」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_ang.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "text": "「先輩、気持ちは分かります。でも、だからこそ備えが必要なんです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「防衛作戦を敷く。私は神社で雪を護る。文乃は市内を巡回し、不審な動きがあれば即応しろ。光路はセンサーと通信で全体を支える」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「了解しました、司令官。先輩、新しいインカムも支給しますね。前のとはお別れです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「森で襲ってきた軍人も、その一派なんですか」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「あれは外部の軍人だ。異能や街の秘密を狙って来た、別の勢力だ。テロリストとは切り分けて考えろ」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「敵は一枚岩じゃありません、先輩。だからこそ、情報の整理が大事なんです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は深く息をついた。守るべきものが何なのか、ようやく見えてきた。雪と、結界と、この街で暮らす人々の日常。その全てが、一人の少女の肩にかかっている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "text": "「分かりました。私にできることを、全てやります」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「頼んだぞ、文乃。お前は単独任務の特務実行員だ。だが、独りで抱え込むな」"
+        },
+        {
+          "type": "narration",
+          "text": "　依澄の言葉に、文乃は少しだけ目を見開いた。いつも厳しい司令官の、思いがけない気遣いだった。"
+        }
+      ]
+    },
+    {
+      "id": "ep09-scene03",
+      "background": "assets/backgrounds/novelbg_02.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　その日の夕方、文乃は神社を訪れた。境内では雪が、夕日に照らされながら静かに立っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "知代 雪",
+          "expression": "smi",
+          "text": "「文乃さん。今日はどうしたんですか」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「雪さん……。結界のこと、聞きました。ずっと、この街を護ってくれていたんですね」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　雪は少しだけ目を伏せ、それから穏やかに微笑んだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "知代 雪",
+          "expression": "sad",
+          "text": "「私にできるのは、これくらいですから。でも、街の皆さんが笑って暮らせるなら、それで十分なんです」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "text": "「雪さんは、守られるだけの人じゃない。……でも、護らせてください。私も、この街で生きているんですから」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "知代 雪",
+          "expression": "det",
+          "text": "「ありがとうございます、文乃さん。私も、最後まで結界を保ち続けます」"
+        },
+        {
+          "type": "narration",
+          "text": "　境内に風が吹き、木々がざわめいた。文乃は新しいインカムを耳に装着し、通信を確認する。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、聞こえますか。こちらは準備万端です」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「ああ、聞こえる。……頼りにしてる」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
+        },
+        {
+          "type": "narration",
+          "text": "　防衛作戦が始まった。敵がいつ、どこから来るのかは分からない。だが、護るべきものが何なのかは、もうはっきりしていた。"
+        },
+        {
+          "type": "narration",
+          "text": "　神社からの帰り道、文乃は街の景色を改めて見渡した。商店街の明かり、帰宅する人々の足音、どこかから聞こえる子どもの笑い声。当たり前の日常が、ここにある。その日常が、雪の結界によって護られているのだと知った今、景色の見え方が少し変わっていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「護るって、こういうことか」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は小さく呟いた。これまでは、任務として侵入者を退けてきた。だが今は違う。護りたいものが、はっきりと見えている。雪の笑顔も、ライミィの声も、この街の明かりも、全てを護り抜きたい。その気持ちが、文乃の足取りを力強くしていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「先輩、いい顔してますね。……見えてないですけど、声で分かります」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「あんたは本当に、調子がいいんだから」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_exa.png"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は苦笑しながらも、その声に少しだけ救われていた。独りではない。支えてくれる仲間がいる。そのことが、何よりも心強かった。"
+        }
+      ]
+    },
+    {
+      "id": "ep09-scene04",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　その夜、文乃は市内巡回に出ていた。屋根の上から街を見下ろすと、家々の明かりが穏やかに瞬いている。この日常を、侵食からも、狙う者たちからも護らなければならない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、センサーに異常はありません。……少し、休んではどうですか」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「大丈夫。あんたこそ、ずっと画面を見てるんでしょう」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「私は座ってるだけですから。先輩の方が大変ですよ」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　インカム越しの声は、いつもより少し柔らかかった。文乃は屋根の縁に腰を下ろし、街の明かりを眺めた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「ねえ。雪さんは、ずっと一人で結界を保ってきたんだよね」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "text": "「そうですね。象徴として祀られながら、街全体を護ってきたんです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "text": "「なら、今度は私たちが護る番だ。雪さんだけに背負わせない」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　光路は少し間を置いて、静かに答えた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「はい、先輩。私も、最後まで支えます」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　遠くで神社の明かりが見えた。あそこに雪がいて、依澄が護っている。文乃は立ち上がり、次の巡回地点へ跳んだ。防衛作戦は、まだ始まったばかりだった。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }

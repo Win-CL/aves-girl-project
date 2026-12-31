@@ -9,15 +9,388 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　ペドローナと青紹彬から、自分たちのサーカスを見に来ないかと誘われた文乃は、約束を交わしてチケットを受け取る。"
+          "text": "　数日後。放課後の教室で、ペドローナが私の机の前に立っていた。手には、色鮮やかなチケットの束がある。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「鳴無さん、今週末、サーカスがあるのを知っていますか？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「サーカス？　街に来るの？」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「ええ。私も少しお手伝いをすることになって、チケットをたくさん預かったんです。よかったら、街のお知り合いに配っていただけませんか？」"
         },
         {
           "type": "narration",
-          "text": "　街に出た文乃は、中華料理屋の娘・竹清歌つづら、酒とパチンコに溺れるニートの笠原トワ、街外れで果樹園を営む雨覆摩耶、大工の梁馬榉など、街の知り合いたちにチケットを配って回る。"
+          "text": "　差し出されたチケットには、テントと道化師の絵が描かれていた。ペドローナの笑顔は、相変わらず疑いようがなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「サーカス！　ふみのん、私の分も確保して。絶対行く」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「はいはい。……じゃあ、知り合いに配ってくる」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "青 紹彬",
+          "expression": "nrm",
+          "text": "「ペドローナ、チケットは配り切れるのか」"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　紹彬が、教室の後ろから静かに声をかけた。ペドローナは振り返り、悪戯っぽく笑う。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「鳴無さんなら大丈夫よ。街にお知り合いが多そうですもの」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "grin",
+          "text": "「ふみのん、顔が広いからね。私も手伝おうか？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「大丈夫。放課後に回ってくる」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　チケットの束は、思ったより重かった。ただの紙切れのはずなのに、誰に渡すかで意味が変わるような気がした。"
+        },
+        {
+          "type": "narration",
+          "text": "　帰り際、ペドローナはチケットの半券の切り方を説明してくれた。手慣れた仕草だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「当日は、入口で半券を渡してくださいね。皆さんの笑顔が、私の励みになります」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「ペドローナも、出演するの？」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "grin",
+          "text": "「少しだけ。楽しみにしていてください」"
+        },
+        {
+          "type": "narration",
+          "text": "　その笑みは、道化師の仮面のように明るく、どこか読めなかった。"
+        },
+        {
+          "type": "narration",
+          "text": "　ペドローナは嬉しそうに頷いた。その胸の内では、文乃の関係者――特にAvesGirlの中に、《カタバネ様の力》に関わる者がいるのではないか、という計算が静かに回っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "grin",
+          "text": "「ありがとうございます。皆さんが来てくれたら、きっと素敵な公演になりますよ」"
+        }
+      ]
+    },
+    {
+      "id": "ep05-scene02",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　商店街。まず声をかけたのは、竹清歌つづらだった。彼女は買い物袋を抱え、雀のように小首をかしげた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "竹清歌つづら",
+          "expression": "smi",
+          "text": "「サーカス？　わあ、楽しそう。私も行っていいのかな」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "smi",
+          "text": "「もちろん。チケット、余ってるから」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　つづらは嬉しそうにチケットを受け取った。完全に一般人の彼女は、街のどこにでもいる。実際、さっき別の通りでも見かけた気がした。気のせいだろう、きっと。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "grin",
+          "text": "「お、文乃じゃん。何配ってんの？」"
+        },
+        {
+          "type": "narration",
+          "text": "　ジャージ姿の笠原トワが、荷物を両手に抱えたまま現れた。誰かの助けを求める声を、半径十数キロの範囲で聴き取れる彼女は、今日もどこかで人助けをしてきたらしい。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「サーカスのチケット。トワも来る？」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "slp",
+          "text": "「行く行く。……その前に、この荷物届けてくる。助けてって声がしてさ」"
+        },
+        {
+          "type": "narration",
+          "text": "　トワはチケットをポケットにねじ込み、風のように駆けていった。超人的な身体能力は異能ではなく、本人の努力の賜物だというのだから、恐れ入る。"
+        },
+        {
+          "type": "narration",
+          "text": "　トワの背中を見送った直後、商店街の向こうで、またつづらを見かけた気がした。さっきとは違う方向で、買い物袋も持っていない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "（……気のせい、だよね）",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　首を振り、次の目的地へ向かった。街の日常は、今日も穏やかに流れていた。"
+        }
+      ]
+    },
+    {
+      "id": "ep05-scene03",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　次に訪れたのは、雨覆摩耶の果樹園だった。アボカドの木々の向こうで、摩耶と梁馬榉が将棋盤を挟んで向かい合っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "smi",
+          "text": "「おや、文乃ちゃん。今日はどうしたんだい」"
+        },
+        {
+          "type": "narration",
+          "text": "　年寄りみたいな口調で、摩耶が笑う。不老不死の果樹農家である彼女の年齢は、誰も正確には知らない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「サーカスのチケットを配ってます。よかったら、お二人とも」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "梁馬 榉",
+          "expression": "nrm",
+          "text": "「サーカスか。たまにはいいかもしれん」"
+        },
+        {
+          "type": "narration",
+          "text": "　大工の榉は、傍らに置いた大きな木槌をそっと撫でた。表向きは大工、裏は忍者。打撃を遠隔で伝える異能を持つ彼が、将棋では摩耶に押され気味なのが面白かった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "ser",
+          "text": "「榉、王手だよ。……文乃ちゃん、チケットありがとうね。あんたも、たまには羽を伸ばしな」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「……善処します」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "梁馬 榉",
+          "expression": "smi",
+          "text": "「サーカスといえば、テントの設営も大変だろうな。梁の組み方が気になる」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "smi",
+          "text": "「榉はどこへ行っても仕事の目で見るねぇ。たまには、ただ楽しみな」"
+        },
+        {
+          "type": "narration",
+          "text": "　摩耶はアボカドを一つもぎ取り、私に手渡した。ずっしりと重い。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "ser",
+          "text": "「持っていきな。疲れた顔をしてるよ、文乃ちゃん」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「……ありがとうございます」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　果樹園の風は甘く、将棋の駒を打つ音が静かに響いていた。ここでは、戦いの気配など微塵もなかった。"
+        },
+        {
+          "type": "narration",
+          "text": "　摩耶の言葉は、なぜかいつも核心を突く。私はチケットを二枚置き、果樹園を後にした。"
+        }
+      ]
+    },
+    {
+      "id": "ep05-scene04",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　最後の一枚は、神社へ持っていった。知代雪は境内で、静かに街を見下ろしていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "知代 雪",
+          "expression": "smi",
+          "text": "「文乃さん。今日はどうしましたか」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「サーカスのチケットです。よかったら、観に来てください」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　雪はカタバネ市の象徴であり、護り手だ。組織の担当者というより、天皇のように街そのものを背負っている。そんな彼女に、サーカスのチケットを渡すのは、少し場違いな気もした。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "知代 雪",
+          "expression": "smi",
+          "text": "「サーカス……。いいですね。私も、たまには街の皆さんと一緒に笑いたいです」"
+        },
+        {
+          "type": "narration",
+          "text": "　雪はチケットを両手で受け取り、大切そうに胸に抱えた。その笑顔を見て、私は依澄への報告を頭の中で組み立てた。当日の護衛は、万全にしなければ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「当日は、迎えに来ます」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "知代 雪",
+          "expression": "smi",
+          "text": "「依澄さんも、一緒に来てくれるでしょうか」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「司令官には、私から伝えます。護衛の手配も含めて」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　雪は少しだけ寂しそうに笑った。護られる側であることへの、複雑な思いが透けて見えた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "知代 雪",
+          "expression": "sad",
+          "text": "「いつも、皆さんに守っていただいてばかりで」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「雪さんが街を護ってくれているから、私たちは日常を送れます」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　その言葉に、雪は目を丸くし、それから柔らかく微笑んだ。"
+        },
+        {
+          "type": "narration",
+          "text": "　神社の石段を下りると、夕方の街が一望できた。商店街、学校、果樹園の緑。チケットを渡した人々の顔が、一つずつ浮かんだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "（皆、楽しみにしてくれてる。……当日は、何事もなければいいけど）",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　頬の絆創膏は、もうほとんど治りかけていた。けれど、見えない侵入者の影は、まだ街のどこかに残っているはずだった。"
+        },
+        {
+          "type": "narration",
+          "text": "　チケットは、街の知り合いへ行き渡った。つづら、トワ、摩耶、榉、そして雪。誰もが笑顔で受け取ってくれた。その笑顔の先に何が待っているのか、このときの私はまだ知らなかった。"
+        },
+        {
+          "type": "narration",
+          "text": "　サーカスの日は、もうすぐそこまで来ていた。チケットの半券が、私のポケットの中で小さく音を立てた気がした。"
+        },
+        {
+          "type": "narration",
+          "text": "　配り終えたチケットの束は、思っていたよりもずっと軽くなっていた。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }
