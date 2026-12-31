@@ -27,7 +27,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "sad",
-          "text": "「あの子、自分の異能で自分も倒れるなんて、無茶な力だね」"
+          "text": "「あの子、自分の異能で自分も倒れるなんて、無茶な力だね」",
+          "face": "assets/faces/towa_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -55,7 +56,7 @@
           "expression": "sad",
           "text": "「先輩は、強い人ですから。きっと目を覚まします」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -80,7 +81,8 @@
           "speaker": "鳴無 文乃",
           "expression": "pai",
           "text": "「……水」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
@@ -98,7 +100,7 @@
           "expression": "sad",
           "text": "「先輩……よかった、本当に、よかったです」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -118,7 +120,7 @@
           "expression": "sad",
           "text": "「泣いてないっス。……先輩が倒れたって聞いたとき、心臓が止まるかと思いました」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -128,7 +130,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「文乃……ごめんね、私、何もできなくて。動いたら駄目だって言われて、ただ立ってるだけだった」"
+          "text": "「文乃……ごめんね、私、何もできなくて。動いたら駄目だって言われて、ただ立ってるだけだった」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -142,7 +145,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
-          "text": "「でも、私の声は覚えてるよ。あの子の声。『コーカスレース』って、はっきり」"
+          "text": "「でも、私の声は覚えてるよ。あの子の声。『コーカスレース』って、はっきり」",
+          "face": "assets/faces/raimy_ser.jpg"
         },
         {
           "type": "narration",
@@ -172,7 +176,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「……次は、負けない」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "dialogue",
@@ -192,14 +197,15 @@
           "expression": "thk",
           "text": "「司令官が、文乃以外は総出で捜索するって言ってました。アロアさんと珠月先生も、もう動いてます」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_cnf.png"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "sad",
           "text": "「……私だけ、ここか」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
@@ -215,7 +221,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "grin",
-          "text": "「いやー、間に合ってよかった。あの子の異能、えげつないね。動いたら水分が奪われるなんて」"
+          "text": "「いやー、間に合ってよかった。あの子の異能、えげつないね。動いたら水分が奪われるなんて」",
+          "face": "assets/faces/towa_laugh.jpg"
         },
         {
           "type": "dialogue",
@@ -242,7 +249,8 @@
           "speaker": "鳴無 文乃",
           "expression": "sad",
           "text": "「……あの子も、同じ目に遭ってた」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
@@ -257,7 +265,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「コーカスレース、か」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "narration",
@@ -267,14 +276,16 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "sad",
-          "text": "「無理すんなよ。街のことは、他のみんなが何とかするさ」"
+          "text": "「無理すんなよ。街のことは、他のみんなが何とかするさ」",
+          "face": "assets/faces/towa_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "slp",
           "text": "「……《カタバネ様の力》は」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
@@ -282,7 +293,7 @@
           "expression": "sad",
           "text": "「まだ、見つかってないっス。司令官が総出で捜索を始めました。先輩は、休んでください」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -308,7 +319,7 @@
           "expression": "smi",
           "text": "「先輩が素直っスね。いつもなら、もう動けるって言い出すのに」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_shy.png"
         },
         {
           "type": "dialogue",
@@ -326,7 +337,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "grin",
-          "text": "「じゃあ、私は捜索に加わるよ。助けを求める声がしたら、すぐ飛んでいくから」"
+          "text": "「じゃあ、私は捜索に加わるよ。助けを求める声がしたら、すぐ飛んでいくから」",
+          "face": "assets/faces/towa_laugh.jpg"
         },
         {
           "type": "narration",
@@ -337,7 +349,8 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「……早く、治す」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",

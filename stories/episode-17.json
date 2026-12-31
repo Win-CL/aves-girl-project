@@ -19,7 +19,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「……逃がさない」"
+          "text": "「……逃がさない」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -37,7 +38,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「……あと少し」"
+          "text": "「……あと少し」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -47,7 +49,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "thk",
-          "text": "「あちらは……果樹園、か」"
+          "text": "「あちらは……果樹園、か」",
+          "face": "assets/faces/shaobin_question.jpg"
         },
         {
           "type": "narration",
@@ -61,7 +64,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「……何を考えている」"
+          "text": "「……何を考えている」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -90,25 +94,29 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「ほれ、榉。そろそろ詰みじゃろう」"
+          "text": "「ほれ、榉。そろそろ詰みじゃろう」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "nrm",
-          "text": "「……まだだ。あんたのその一手、読めてる」"
+          "text": "「……まだだ。あんたのその一手、読めてる」",
+          "face": "assets/faces/keyaki_nrm.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "grin",
-          "text": "「ほう。何十年も指して、まだ読めると言うか」"
+          "text": "「ほう。何十年も指して、まだ読めると言うか」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "grin",
-          "text": "「何十年も指してるから、だ」"
+          "text": "「何十年も指してるから、だ」",
+          "face": "assets/faces/keyaki_smi.jpg"
         },
         {
           "type": "narration",
@@ -118,19 +126,22 @@
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "nrm",
-          "text": "「あんたはいつも、守るより攻める」"
+          "text": "「あんたはいつも、守るより攻める」",
+          "face": "assets/faces/keyaki_nrm.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "grin",
-          "text": "「死んでも甦る身じゃからな。攻めなきゃ損じゃろう」"
+          "text": "「死んでも甦る身じゃからな。攻めなきゃ損じゃろう」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "grin",
-          "text": "「その割り切りが、羨ましいよ」"
+          "text": "「その割り切りが、羨ましいよ」",
+          "face": "assets/faces/keyaki_smi.jpg"
         },
         {
           "type": "narration",
@@ -152,19 +163,22 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "ser",
-          "text": "「……おお。お前さんか。ずいぶん久しいのう」"
+          "text": "「……おお。お前さんか。ずいぶん久しいのう」",
+          "face": "assets/faces/maya_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "nrm",
-          "text": "「知り合いか」"
+          "text": "「知り合いか」",
+          "face": "assets/faces/keyaki_nrm.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「古い、古い友人じゃよ。わしがこの街で一番の古株なのは知っておろう。そのわしより、もっと古い友人じゃ」"
+          "text": "「古い、古い友人じゃよ。わしがこの街で一番の古株なのは知っておろう。そのわしより、もっと古い友人じゃ」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -174,7 +188,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "ser",
-          "text": "「怖かったか。よしよし、もう大丈夫じゃ」"
+          "text": "「怖かったか。よしよし、もう大丈夫じゃ」",
+          "face": "assets/faces/maya_ser.jpg"
         },
         {
           "type": "narration",
@@ -184,7 +199,8 @@
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "ser",
-          "text": "「……客だ。招かれざる、な」"
+          "text": "「……客だ。招かれざる、な」",
+          "face": "assets/faces/keyaki_ser.jpg"
         }
       ]
     },
@@ -205,7 +221,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「返してもらう」"
+          "text": "「返してもらう」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -219,7 +236,8 @@
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "ser",
-          "text": "「悪いが、ここは通さん」"
+          "text": "「悪いが、ここは通さん」",
+          "face": "assets/faces/keyaki_ser.jpg"
         },
         {
           "type": "narration",
@@ -229,7 +247,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "sur",
-          "text": "「――っ！？」"
+          "text": "「――っ！？」",
+          "face": "assets/faces/shaobin_sur.jpg"
         },
         {
           "type": "narration",
@@ -239,7 +258,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "pai",
-          "text": "「くっ……！」"
+          "text": "「くっ……！」",
+          "face": "assets/faces/shaobin_sad.jpg"
         },
         {
           "type": "narration",
@@ -249,13 +269,15 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "grin",
-          "text": "「ほれ見たことか。榉の槌は、昔から容赦がない」"
+          "text": "「ほれ見たことか。榉の槌は、昔から容赦がない」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "nrm",
-          "text": "「あんたの友人を守っただけだ」"
+          "text": "「あんたの友人を守っただけだ」",
+          "face": "assets/faces/keyaki_nrm.jpg"
         },
         {
           "type": "narration",
@@ -265,7 +287,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「……覚えておく」"
+          "text": "「……覚えておく」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -275,19 +298,22 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "ser",
-          "text": "「さて。お前さんをどうしたものかのう。雪のところへ帰すのが筋じゃろうが……街の様子も、尋常ではなさそうじゃ」"
+          "text": "「さて。お前さんをどうしたものかのう。雪のところへ帰すのが筋じゃろうが……街の様子も、尋常ではなさそうじゃ」",
+          "face": "assets/faces/maya_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "nrm",
-          "text": "「捜索隊がこっちへ向かってる気配だ。説明は、あんたがしたほうが早い」"
+          "text": "「捜索隊がこっちへ向かってる気配だ。説明は、あんたがしたほうが早い」",
+          "face": "assets/faces/keyaki_nrm.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「そうじゃな。久しぶりに、街の真ん中へ出向くとしようか」"
+          "text": "「そうじゃな。久しぶりに、街の真ん中へ出向くとしようか」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -297,19 +323,22 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「さて、対局の続きじゃ。……おや、榉。お前さん、さっきの一手で詰みを逃したのう」"
+          "text": "「さて、対局の続きじゃ。……おや、榉。お前さん、さっきの一手で詰みを逃したのう」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "sur",
-          "text": "「なに。……本当だ。あの客のせいだ」"
+          "text": "「なに。……本当だ。あの客のせいだ」",
+          "face": "assets/faces/keyaki_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "grin",
-          "text": "「言い訳は、負けた者の特権じゃな」"
+          "text": "「言い訳は、負けた者の特権じゃな」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "narration",

@@ -16,7 +16,8 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「急ぐよ、ライミィ。神社で何か起きてる」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -26,14 +27,16 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「ねえ文乃、さっきの人、本当に大丈夫なの？　私、なんだか胸騒ぎがするよ」"
+          "text": "「ねえ文乃、さっきの人、本当に大丈夫なの？　私、なんだか胸騒ぎがするよ」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「大丈夫かどうかは、司令官が判断する。あんたは下がってて」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -71,14 +74,16 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「誰、あの子……」"
+          "text": "「誰、あの子……」",
+          "face": "assets/faces/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「下がって。……あんたが、敵か」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -88,7 +93,8 @@
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
-          "text": "「コーカスレース」"
+          "text": "「コーカスレース」",
+          "face": "assets/faces/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -98,7 +104,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「私、ついてきてよかったのかな。足手まといになってない？」"
+          "text": "「私、ついてきてよかったのかな。足手まといになってない？」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -112,7 +119,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「うん。任せて。声だけは、自信あるから」"
+          "text": "「うん。任せて。声だけは、自信あるから」",
+          "face": "assets/faces/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -134,13 +142,15 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「何をした。……答えろ」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
-          "text": "「……」"
+          "text": "「……」",
+          "face": "assets/faces/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -159,7 +169,8 @@
           "speaker": "鳴無 文乃",
           "expression": "pai",
           "text": "「――っ、なに、これ」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "narration",
@@ -171,14 +182,15 @@
           "expression": "sur",
           "text": "「先輩！？　どうしました、先輩」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_cnf.png"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "pai",
           "text": "「動くと……水分が、奪われる」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "narration",
@@ -192,14 +204,16 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「文乃！　文乃、大丈夫！？」"
+          "text": "「文乃！　文乃、大丈夫！？」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "pai",
           "text": "「来るな……動いたら、あんたも」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "narration",
@@ -213,7 +227,8 @@
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "ser",
-          "text": "「……まだ」"
+          "text": "「……まだ」",
+          "face": "assets/faces/danakil_ser.jpg"
         },
         {
           "type": "narration",
@@ -224,7 +239,8 @@
           "speaker": "鳴無 文乃",
           "expression": "pai",
           "text": "「くそ……届かない」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "narration",
@@ -236,7 +252,7 @@
           "expression": "sad",
           "text": "「先輩、無理しないでください。応援を向かわせますから、どうか、そのまま」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -257,7 +273,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「誰か、誰か来て！　文乃が、文乃が倒れちゃう！」"
+          "text": "「誰か、誰か来て！　文乃が、文乃が倒れちゃう！」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "narration",
@@ -267,7 +284,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "grin",
-          "text": "「おーい、そこの二人。動くなよ、絶対に動くな」"
+          "text": "「おーい、そこの二人。動くなよ、絶対に動くな」",
+          "face": "assets/faces/towa_laugh.jpg"
         },
         {
           "type": "narration",
@@ -281,7 +299,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "ser",
-          "text": "「動くと水分を奪われるんだろ。だったら、範囲の外まで一気に離れる。……ほら、もう大丈夫だ」"
+          "text": "「動くと水分を奪われるんだろ。だったら、範囲の外まで一気に離れる。……ほら、もう大丈夫だ」",
+          "face": "assets/faces/towa_ser.jpg"
         },
         {
           "type": "narration",
@@ -292,13 +311,15 @@
           "speaker": "鳴無 文乃",
           "expression": "pai",
           "text": "「……助かった。ライミィは」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "grin",
-          "text": "「あの子は動いてないから無事だよ。ほら、向こうで固まってる」"
+          "text": "「あの子は動いてないから無事だよ。ほら、向こうで固まってる」",
+          "face": "assets/faces/towa_laugh.jpg"
         },
         {
           "type": "narration",
@@ -308,7 +329,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「……文乃、生きてる？」"
+          "text": "「……文乃、生きてる？」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -326,7 +348,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "ser",
-          "text": "「あの子の異能、範囲は十数メートルってとこだな。あんたが倒れた場所から、逆算できる」"
+          "text": "「あの子の異能、範囲は十数メートルってとこだな。あんたが倒れた場所から、逆算できる」",
+          "face": "assets/faces/towa_ser.jpg"
         },
         {
           "type": "narration",
@@ -336,13 +359,15 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "sad",
-          "text": "「こりゃひどい。すぐ救護室へ運ぶ。ライミィ、あんたはついてこられるか」"
+          "text": "「こりゃひどい。すぐ救護室へ運ぶ。ライミィ、あんたはついてこられるか」",
+          "face": "assets/faces/towa_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
-          "text": "「行く。私、文乃のそばにいる」"
+          "text": "「行く。私、文乃のそばにいる」",
+          "face": "assets/faces/raimy_ser.jpg"
         },
         {
           "type": "narration",

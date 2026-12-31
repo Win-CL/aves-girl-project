@@ -19,13 +19,15 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「……ここ、どこ？」"
+          "text": "「……ここ、どこ？」",
+          "face": "assets/faces/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「おはよう、攫われ姫」"
+          "text": "「おはよう、攫われ姫」",
+          "face": "assets/faces/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -39,7 +41,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「……文乃、怒ってるだろうな。心配も、してるだろうな」"
+          "text": "「……文乃、怒ってるだろうな。心配も、してるだろうな」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "narration",
@@ -49,13 +52,15 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「え……うそ。あんたたち……！」"
+          "text": "「え……うそ。あんたたち……！」",
+          "face": "assets/faces/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「ようこそ、私のコレクションへ。ここは宝石箱の中。外とは切り離された、私だけの保管庫です」"
+          "text": "「ようこそ、私のコレクションへ。ここは宝石箱の中。外とは切り離された、私だけの保管庫です」",
+          "face": "assets/faces/inlay_smi.jpg"
         },
         {
           "type": "narration",
@@ -65,13 +70,15 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「どうして、私を……」"
+          "text": "「どうして、私を……」",
+          "face": "assets/faces/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「交換人質だ」"
+          "text": "「交換人質だ」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -81,19 +88,22 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "thk",
-          "text": "「《カタバネ様の力》は、果樹園の女に阻まれた。だが、ペドローナとティティが戻れば、まだ立て直せる。そのための交渉材料だ」"
+          "text": "「《カタバネ様の力》は、果樹園の女に阻まれた。だが、ペドローナとティティが戻れば、まだ立て直せる。そのための交渉材料だ」",
+          "face": "assets/faces/shaobin_question.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "ser",
-          "text": "「……私なんかと、交換してくれるわけないじゃん」"
+          "text": "「……私なんかと、交換してくれるわけないじゃん」",
+          "face": "assets/faces/raimy_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「あら、案外そうでもないかもよ？　文乃ちゃん、あんたのこと大事にしてるみたいだし」"
+          "text": "「あら、案外そうでもないかもよ？　文乃ちゃん、あんたのこと大事にしてるみたいだし」",
+          "face": "assets/faces/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -110,7 +120,8 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「ふん。交渉材料の前に、調べさせてもらうぞ」"
+          "text": "「ふん。交渉材料の前に、調べさせてもらうぞ」",
+          "face": "assets/faces/eve_cold.jpg"
         },
         {
           "type": "narration",
@@ -120,7 +131,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「ちょ、なにすんの！？」"
+          "text": "「ちょ、なにすんの！？」",
+          "face": "assets/faces/raimy_sur.jpg"
         },
         {
           "type": "narration",
@@ -130,19 +142,22 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「……ハズレだ」"
+          "text": "「……ハズレだ」",
+          "face": "assets/faces/eve_sakki.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「は？」"
+          "text": "「は？」",
+          "face": "assets/faces/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「覚えた音を口から自在に発する。声真似、音真似。攪乱には使えるだろうが、それだけだ。お前の異能は、戦局を変えるような代物ではない」"
+          "text": "「覚えた音を口から自在に発する。声真似、音真似。攪乱には使えるだろうが、それだけだ。お前の異能は、戦局を変えるような代物ではない」",
+          "face": "assets/faces/eve_cold.jpg"
         },
         {
           "type": "narration",
@@ -152,25 +167,29 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「イヴ。予備案の話は、もういい。まずはペドローナとティティを取り戻す」"
+          "text": "「イヴ。予備案の話は、もういい。まずはペドローナとティティを取り戻す」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「分かっている。だが、備えは必要だ。《D・D》の力は強力だが、味方まで巻き込む。代わりが見つかれば、我々の勝率は跳ね上がる」"
+          "text": "「分かっている。だが、備えは必要だ。《D・D》の力は強力だが、味方まで巻き込む。代わりが見つかれば、我々の勝率は跳ね上がる」",
+          "face": "assets/faces/eve_cold.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「コレクションに加える価値のある異能、ということですね」"
+          "text": "「コレクションに加える価値のある異能、ということですね」",
+          "face": "assets/faces/inlay_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「そういうことだ。……だが、今回は外れだ。次を探す」"
+          "text": "「そういうことだ。……だが、今回は外れだ。次を探す」",
+          "face": "assets/faces/eve_sakki.jpg"
         },
         {
           "type": "narration",
@@ -180,13 +199,15 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「期待外れだな。まあ、人質としての価値まで消えたわけではない。黙って座っていろ」"
+          "text": "「期待外れだな。まあ、人質としての価値まで消えたわけではない。黙って座っていろ」",
+          "face": "assets/faces/eve_sakki.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
-          "text": "「……ハズレ、ね」"
+          "text": "「……ハズレ、ね」",
+          "face": "assets/faces/raimy_ser.jpg"
         },
         {
           "type": "narration",
@@ -200,25 +221,29 @@
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "ser",
-          "text": "「《D・D》。念のため確認します。ここで異能を使うときは、必ず『コーカスレース』と発声すること。ペドローナとの約束です。私たちまで巻き込まないために」"
+          "text": "「《D・D》。念のため確認します。ここで異能を使うときは、必ず『コーカスレース』と発声すること。ペドローナとの約束です。私たちまで巻き込まないために」",
+          "face": "assets/faces/inlay_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
-          "text": "「……わかってる」"
+          "text": "「……わかってる」",
+          "face": "assets/faces/danakil_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「律儀よねえ、あんた。声なんか出さなくても発動できるのに」"
+          "text": "「律儀よねえ、あんた。声なんか出さなくても発動できるのに」",
+          "face": "assets/faces/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
-          "text": "「規則は、規則」"
+          "text": "「規則は、規則」",
+          "face": "assets/faces/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -255,7 +280,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「……攫われたか」"
+          "text": "「……攫われたか」",
+          "face": "assets/faces/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -277,13 +303,14 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「頼む。摩耶の件も並行して進めろ。力を保護してくれた礼も、まだ言えていない」"
+          "text": "「頼む。摩耶の件も並行して進めろ。力を保護してくれた礼も、まだ言えていない」",
+          "face": "assets/faces/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
           "expression": "sad",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_sad.png",
           "tip": "mitsuro",
           "text": "「先輩はまだ回復の途中ですし……どうしますか、司令官」"
         },
@@ -291,7 +318,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「慌てるな。相手の狙いは、おそらく交換だ。ペドローナとティティを取り戻すための人質。ならば、ライミィに危害が及ぶ可能性は低い」"
+          "text": "「慌てるな。相手の狙いは、おそらく交換だ。ペドローナとティティを取り戻すための人質。ならば、ライミィに危害が及ぶ可能性は低い」",
+          "face": "assets/faces/isumi_ser.jpg"
         },
         {
           "type": "dialogue",

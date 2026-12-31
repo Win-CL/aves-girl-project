@@ -51,7 +51,7 @@
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
           "expression": "smi",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_shy.png",
           "tip": "mitsuro",
           "text": "「先輩！　目が覚めたんですね。よかった……本当に、よかったっス」"
         },
@@ -84,13 +84,14 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "tip": "fumino",
-          "text": "「ただ、何」"
+          "text": "「ただ、何」",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
           "expression": "sad",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_sad.png",
           "tip": "mitsuro",
           "text": "「ライミィさんが、攫われました。捜索で手分けしていた隙に。相手はペドローナさんとティティさんとの交換を狙っていると、司令官は見ています」"
         },
@@ -119,13 +120,14 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "tip": "fumino",
-          "text": "「……行く」"
+          "text": "「……行く」",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
           "expression": "sur",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_cnf.png",
           "tip": "mitsuro",
           "text": "「先輩、まだ回復したばかりで――」"
         },
@@ -142,7 +144,8 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "tip": "fumino",
-          "text": "「ライミィは、私が取り戻す」"
+          "text": "「ライミィは、私が取り戻す」",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
@@ -167,7 +170,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「おお、起きておったか。ちょうどよい」"
+          "text": "「おお、起きておったか。ちょうどよい」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -185,7 +189,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "ser",
-          "text": "「本部へ出向く途中でな、ライミィの子が攫われたと聞いた。なら、なおさらじゃ。この子を雪へ帰す前に、やるべきことがある」"
+          "text": "「本部へ出向く途中でな、ライミィの子が攫われたと聞いた。なら、なおさらじゃ。この子を雪へ帰す前に、やるべきことがある」",
+          "face": "assets/faces/maya_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -199,7 +204,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「わしが決めたんじゃない。この子が、文乃のところへ行きたがっておる。長く付き合っておれば、それくらい分かる」"
+          "text": "「わしが決めたんじゃない。この子が、文乃のところへ行きたがっておる。長く付き合っておれば、それくらい分かる」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -209,7 +215,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "ser",
-          "text": "「預かりものじゃ。雪のところへ帰すのが筋じゃろうが、その前に、どうしても届けたい場所があるようでな」"
+          "text": "「預かりものじゃ。雪のところへ帰すのが筋じゃろうが、その前に、どうしても届けたい場所があるようでな」",
+          "face": "assets/faces/maya_ser.jpg"
         },
         {
           "type": "narration",
@@ -231,7 +238,7 @@
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
           "expression": "sur",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_cnf.png",
           "tip": "mitsuro",
           "text": "「先輩、数値が……異能の反応が、桁違いに跳ね上がってます」"
         },
@@ -239,7 +246,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "grin",
-          "text": "「ほれ見たことか。わしが託したというより、この子が選んだんじゃろう。昔から、気まぐれな友人でな」"
+          "text": "「ほれ見たことか。わしが託したというより、この子が選んだんじゃろう。昔から、気まぐれな友人でな」",
+          "face": "assets/faces/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -254,13 +262,15 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "tip": "fumino",
-          "text": "「……ありがとう、摩耶さん。必ず、返す」"
+          "text": "「……ありがとう、摩耶さん。必ず、返す」",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「うむ。友人を、頼んだぞ」"
+          "text": "「うむ。友人を、頼んだぞ」",
+          "face": "assets/faces/maya_smi.jpg"
         }
       ]
     },
@@ -293,7 +303,7 @@
           "type": "dialogue",
           "speaker": "導ヶ谷 光路",
           "expression": "smi",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_shy.png",
           "tip": "mitsuro",
           "text": "「先輩、今の動き、センサーでも追いきれませんでした。これなら、宝石箱の中にも届くはずっス」"
         },
@@ -305,7 +315,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「文乃。無理はするな、とは言わん。だが、戻ってこい」"
+          "text": "「文乃。無理はするな、とは言わん。だが、戻ってこい」",
+          "face": "assets/faces/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -324,7 +335,8 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "tip": "fumino",
-          "text": "「頼む」"
+          "text": "「頼む」",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -359,7 +371,8 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "tip": "fumino",
-          "text": "「……見つけた」"
+          "text": "「……見つけた」",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",

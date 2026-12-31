@@ -25,7 +25,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「ペドローナ・ジェスターです。正式な手続きで、この街へ来ました。皆さん、仲良くしてくださいね」"
+          "text": "「ペドローナ・ジェスターです。正式な手続きで、この街へ来ました。皆さん、仲良くしてくださいね」",
+          "face": "assets/faces/pedrona_joy.jpg"
         },
         {
           "type": "narration",
@@ -35,7 +36,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "blk",
-          "text": "「青紹彬。よろしく」"
+          "text": "「青紹彬。よろしく」",
+          "face": "assets/faces/shaobin_blk.jpg"
         },
         {
           "type": "narration",
@@ -45,7 +47,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「ふみのん、編入生だって。しかも二人とも美人さん。ライバル出現かもよ？」"
+          "text": "「ふみのん、編入生だって。しかも二人とも美人さん。ライバル出現かもよ？」",
+          "face": "assets/faces/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -63,7 +66,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「遠くのコロニーから来ました。正式な手続きで入ったので、皆さんと同じように学校へ通えますよ」"
+          "text": "「遠くのコロニーから来ました。正式な手続きで入ったので、皆さんと同じように学校へ通えますよ」",
+          "face": "assets/faces/pedrona_joy.jpg"
         },
         {
           "type": "narration",
@@ -73,19 +77,22 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
-          "text": "「紹彬さんは、何か部活とか入るの？」"
+          "text": "「紹彬さんは、何か部活とか入るの？」",
+          "face": "assets/faces/raimy_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "blk",
-          "text": "「……考えてない」"
+          "text": "「……考えてない」",
+          "face": "assets/faces/shaobin_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「そっか。じゃあ放課後、商店街案内するよ。美味しいクレープ屋さんがあるんだ」"
+          "text": "「そっか。じゃあ放課後、商店街案内するよ。美味しいクレープ屋さんがあるんだ」",
+          "face": "assets/faces/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -110,7 +117,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「鳴無さん、でしたよね。その頬の絆創膏、どうしたんですか？」"
+          "text": "「鳴無さん、でしたよね。その頬の絆創膏、どうしたんですか？」",
+          "face": "assets/faces/pedrona_joy.jpg"
         },
         {
           "type": "narration",
@@ -128,7 +136,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「あら、そうなんですか。――痛そうですね。何かに、掠めたみたいな傷」"
+          "text": "「あら、そうなんですか。――痛そうですね。何かに、掠めたみたいな傷」",
+          "face": "assets/faces/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -138,14 +147,16 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「え、ふみのん、傷なの？　転んだんじゃないの？」"
+          "text": "「え、ふみのん、傷なの？　転んだんじゃないの？」",
+          "face": "assets/faces/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「大したことない。もう治りかけてる」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -155,7 +166,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「ごめんなさい、詮索しすぎましたね。早く治るといいですね」"
+          "text": "「ごめんなさい、詮索しすぎましたね。早く治るといいですね」",
+          "face": "assets/faces/pedrona_joy.jpg"
         },
         {
           "type": "narration",
@@ -165,13 +177,15 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「ペドローナ、行き過ぎ」"
+          "text": "「ペドローナ、行き過ぎ」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「はーい。紹彬は心配性ね」"
+          "text": "「はーい。紹彬は心配性ね」",
+          "face": "assets/faces/pedrona_joy.jpg"
         },
         {
           "type": "narration",
@@ -181,7 +195,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「ねえねえ、二人ともお弁当？　学食も美味しいよ。ふみのんはいつも早食いだけど」"
+          "text": "「ねえねえ、二人ともお弁当？　学食も美味しいよ。ふみのんはいつも早食いだけど」",
+          "face": "assets/faces/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -195,7 +210,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「鳴無さんは、食べるのも速いんですね。運動が得意なんですか？」"
+          "text": "「鳴無さんは、食べるのも速いんですね。運動が得意なんですか？」",
+          "face": "assets/faces/pedrona_joy.jpg"
         },
         {
           "type": "narration",
@@ -213,7 +229,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「ペドローナ、食べないと昼休みが終わる」"
+          "text": "「ペドローナ、食べないと昼休みが終わる」",
+          "face": "assets/faces/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -227,19 +244,22 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「図書室はこっち。珠月先生がよくいるよ。あと、購買のパンは争奪戦だから覚悟して」"
+          "text": "「図書室はこっち。珠月先生がよくいるよ。あと、購買のパンは争奪戦だから覚悟して」",
+          "face": "assets/faces/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「ライミィさんは、案内が上手ですね」"
+          "text": "「ライミィさんは、案内が上手ですね」",
+          "face": "assets/faces/pedrona_joy.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
-          "text": "「任せて。ふみのんのことも、だいたい分かるよ。今は眠い顔してる」"
+          "text": "「任せて。ふみのんのことも、だいたい分かるよ。今は眠い顔してる」",
+          "face": "assets/faces/raimy_grin.jpg"
         },
         {
           "type": "dialogue",
@@ -273,7 +293,7 @@
           "speaker": "導ヶ谷 光路",
           "expression": "smi",
           "text": "「お疲れさまです、先輩。学校はどうでした？」",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_shy.png",
           "tip": "mitsuro"
         },
         {
@@ -281,7 +301,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「光路、今日、編入生が二人来た。ペドローナ・ジェスターと、青紹彬」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "narration",
@@ -300,7 +321,8 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「うん。そこは問題ないと思う。ただ――」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -311,7 +333,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「私の絆創膏を見て、『掠めたみたいな傷』って言った。偶然かもしれないけど」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "dialogue",
@@ -330,7 +353,7 @@
           "speaker": "導ヶ谷 光路",
           "expression": "smi",
           "text": "「先輩は、無理に探りを入れなくて大丈夫ですよ。日常に戻りながら警戒、でしたから」",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_shy.png",
           "tip": "mitsuro"
         },
         {
@@ -350,7 +373,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "（あの店……前は空き店舗だったはず）",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "narration",
@@ -361,7 +385,7 @@
           "speaker": "導ヶ谷 光路",
           "expression": "smi",
           "text": "「先輩、今日は銭湯の誘いじゃないですよ。……って、私から言い出すのも変っスね」",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_shy.png",
           "tip": "mitsuro"
         },
         {
@@ -385,7 +409,8 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「お願い。……でも、無理はしないで」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -396,7 +421,7 @@
           "speaker": "導ヶ谷 光路",
           "expression": "smi",
           "text": "「先輩に心配されると、頑張れちゃうっスね」",
-          "face": "assets/faces/mitsuro_com.png",
+          "face": "assets/faces/mitsuro_shy.png",
           "tip": "mitsuro"
         },
         {
