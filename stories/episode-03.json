@@ -1,21 +1,35 @@
 {
-  "title": "まだ見ぬ空へ",
-  "subtitle": "TOWARD THE SKY",
+  "title": "藍色の箱",
+  "subtitle": "CHAPTER 03",
   "scenes": [
     {
       "id": "ep03-scene01",
       "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
       "blocks": [
         {
           "type": "narration",
-          "text": "第三話はサンプルの最終話。本文末尾では「次の話」の代わりに「最終話・読了」と表示される。"
+          "text": "　カタバネ市で新たな店舗契約がまとまり、インレイ・グリントローヴの古物店が開かれる。"
         },
         {
-          "type": "dialogue",
-          "speaker": "鳴無 文乃",
-          "face": "assets/faces/fumino_nrm.png",
-          "tip": "fumino",
-          "text": "「ここまで読んでくれて、ありがとう」"
+          "type": "narration",
+          "text": "　隣に座るペドローナと不動産屋の契約が済むと、インレイは棚から宝石箱を下ろし、蓋を少し開ける。"
+        },
+        {
+          "type": "narration",
+          "text": "　中から青紹彬、イヴ・シャルベール・ダーウィン、螺子抜さとり、《D・D》の四人が現れる。"
+        },
+        {
+          "type": "narration",
+          "text": "　六人で企てるテロの拠点が、この古物店だった。"
+        },
+        {
+          "type": "narration",
+          "text": "　運び屋のティティは彼女たちを市内へ運び終えた時点で仕事を終えており、別行動を取っている。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、詳細あらすじを掲載しています。"
         }
       ]
     }

@@ -292,7 +292,7 @@ function renderBlock(block) {
 
 function renderStory(story) {
   chapterTitle.textContent = story.title || currentEpisode.title;
-  document.title = `${story.title || currentEpisode.title} | Aves Girl Project`;
+  document.title = `${story.title || currentEpisode.title} | AVES GIRL PROJECT`;
   storyContent.replaceChildren();
 
   const intro = document.createElement("div");
@@ -327,6 +327,12 @@ function renderStory(story) {
     section.append(inner);
     storyContent.append(section);
   }
+
+  const hasBgm = (story.scenes || []).some((scene) => scene.bgm);
+  bgmToggle.disabled = !hasBgm;
+  bgmVolume.disabled = !hasBgm;
+  bgmToggle.textContent = hasBgm ? (bgmEnabled ? "♫ BGM ON" : "♫ BGM OFF") : "♫ BGM準備中";
+  bgmToggle.title = hasBgm ? "" : "BGMは準備中です";
 
   const nav = $("#chapterNavigation");
   nav.hidden = false;
@@ -380,7 +386,7 @@ async function switchBgm(path) {
       };
       requestAnimationFrame(fadeInCurrent);
     } catch (error) {
-      showStatus("BGMを再生できません。音源パスとブラウザの再生設定を確認してください。");
+      showStatus("BGMを再生できませんでした。");
     }
     return;
   }
@@ -425,7 +431,7 @@ async function switchBgm(path) {
     requestAnimationFrame(fadeIn);
     [activeAudio, standbyAudio] = [standbyAudio, activeAudio];
   } catch (error) {
-    showStatus("BGMを再生できません。音源パスとブラウザの再生設定を確認してください。");
+    showStatus("BGMを再生できませんでした。");
   }
 }
 async function refreshBgmForScene(scene) {
@@ -489,7 +495,7 @@ async function init() {
     storyContent.innerHTML = "";
     const message = document.createElement("p");
     message.className = "loading-message error-message";
-    message.textContent = `本文データを読み込めませんでした（${currentEpisode.file}）。GitHub Pages またはローカルサーバー経由で開き、JSONファイルの配置を確認してください。`;
+    message.textContent = "本文を読み込めませんでした。時間をおいて、もう一度お試しください。";
     storyContent.append(message);
     showStatus("エピソードデータの読み込みに失敗しました。");
   }

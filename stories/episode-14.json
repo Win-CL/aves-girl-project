@@ -1,5 +1,5 @@
 {
-  "title": "第14話（タイトル未定）",
+  "title": "とんずら",
   "subtitle": "CHAPTER 14",
   "scenes": [
     {
@@ -9,7 +9,19 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "第14話の本文は準備中です。stories/episode-14.json の blocks に本文を追加してください。"
+          "text": "　文乃とトワがその場を離れても状況は改善しない。"
+        },
+        {
+          "type": "narration",
+          "text": "　青紹彬、イヴ、《D・D》、螺子抜さとりの四人が合流する。"
+        },
+        {
+          "type": "narration",
+          "text": "　依澄たちに察知されないように異能を解除したうえで、インレイの異能によって空間に入口を再び発生させ、そこから逃げていく。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、詳細あらすじを掲載しています。"
         }
       ]
     }

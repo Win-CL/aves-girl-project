@@ -1,5 +1,5 @@
 {
-  "title": "第11話（タイトル未定）",
+  "title": "導きの光",
   "subtitle": "CHAPTER 11",
   "scenes": [
     {
@@ -9,7 +9,23 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "第11話の本文は準備中です。stories/episode-11.json の blocks に本文を追加してください。"
+          "text": "　姿を消す異能で文乃を翻弄するティティ・ラキウェヒ。"
+        },
+        {
+          "type": "narration",
+          "text": "　しかし、光路が脳内のイメージをテレパシーで送る異能によって文乃を支援し、ティティを撃破する。"
+        },
+        {
+          "type": "narration",
+          "text": "　戦闘後、文乃はライミィ・アバンドールと偶然に鉢合わせる。"
+        },
+        {
+          "type": "narration",
+          "text": "　念のため、文乃はライミィと同行することにした。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、詳細あらすじを掲載しています。"
         }
       ]
     }
