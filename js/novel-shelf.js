@@ -288,14 +288,14 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
             const style = spineStyles[slotIndex % spineStyles.length];
             const button = document.createElement('button');
             button.type = 'button';
-            button.className = 'book-spine';
+            button.className = 'book-spine pattern-' + (slotIndex % 6);
             button.dataset.bookNumber = book.number;
             button.setAttribute('aria-label', '第' + book.number + '話「' + book.title + '」を選択');
             button.setAttribute('aria-pressed', 'false');
             button.title = '第' + book.number + '話「' + book.title + '」';
             button.style.width = style.width + '%';
             button.style.height = style.height + '%';
-            button.style.background = 'linear-gradient(90deg,rgba(255,255,255,.14),transparent 24%,rgba(0,0,0,.28) 82%),' + style.color;
+            button.style.backgroundColor = style.color;
 
             const number = document.createElement('span');
             number.className = 'spine-number';

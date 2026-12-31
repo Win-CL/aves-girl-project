@@ -60,7 +60,7 @@ main { width: 100%; padding: 125px 30px 90px; }
 .shelf-slot { position: relative; min-width: 0; display: flex; align-items: flex-end; justify-content: center; padding: 8px 2px 13px; background: linear-gradient(180deg,rgba(0,0,0,.28),transparent 24%,rgba(0,0,0,.16)); }
 .shelf-slot::after { content: ""; position: absolute; left: -2px; right: -2px; bottom: 0; height: 13px; background: linear-gradient(180deg,#7a5230 0,#4a2d18 38%,#2b190d 100%); border-top: 1px solid rgba(238,205,155,.42); box-shadow: 0 5px 8px rgba(0,0,0,.55); }
 .book-spine { position: relative; z-index: 1; padding: 10px 2px 8px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 6px; border: 1px solid rgba(0,0,0,.72); border-radius: 3px 3px 1px 1px; color: #f0dfbd; cursor: pointer; overflow: hidden; box-shadow: inset 3px 0 5px rgba(255,255,255,.13),inset -4px 0 7px rgba(0,0,0,.42),2px 2px 5px rgba(0,0,0,.45); transition: transform .2s ease,filter .2s ease,box-shadow .2s ease; }
-.book-spine::before,.book-spine::after { content: ""; position: absolute; left: 12%; right: 12%; height: 1px; background: rgba(238,216,175,.55); }
+.book-spine::before,.book-spine::after { content: ""; position: absolute; z-index: 1; left: 10%; right: 10%; height: 5px; border-top: 1px solid rgba(238,216,175,.72); border-bottom: 1px solid rgba(238,216,175,.42); background: linear-gradient(180deg,transparent 2px,rgba(238,216,175,.28) 2px 3px,transparent 3px); }
 .book-spine::before { top: 8px; }
 .book-spine::after { bottom: 8px; }
 .book-spine:hover { transform: translateY(-5px); filter: brightness(1.14); }
@@ -69,6 +69,16 @@ main { width: 100%; padding: 125px 30px 90px; }
 .spine-number { font-family: Georgia,serif; font-size: clamp(9px,1vw,12px); line-height: 1; letter-spacing: .08em; }
 .spine-title { writing-mode: vertical-rl; max-height: 74px; overflow: hidden; font-family: Georgia,"Yu Mincho",serif; font-size: clamp(10px,1.05vw,13px); line-height: 1.25; letter-spacing: .08em; text-shadow: 0 1px 2px rgba(0,0,0,.7); }
 .spine-mark { font-size: 9px; line-height: 1; color: rgba(240,223,189,.78); }
+.book-spine .spine-number,.book-spine .spine-title,.book-spine .spine-mark { position: relative; z-index: 2; }
+.book-spine .spine-number { padding: 3px 4px 2px; border: 1px solid rgba(238,216,175,.48); background: rgba(0,0,0,.18); }
+.book-spine .spine-mark { width: 17px; height: 17px; display: grid; place-items: center; border: 1px solid rgba(238,216,175,.55); transform: rotate(45deg); background: rgba(0,0,0,.16); }
+.book-spine .spine-mark::first-letter { transform: rotate(-45deg); }
+.book-spine.pattern-0 { background-image: repeating-linear-gradient(180deg,transparent 0 13px,rgba(238,216,175,.16) 13px 14px,transparent 14px 27px); }
+.book-spine.pattern-1 { background-image: radial-gradient(circle at 50% 18%,rgba(238,216,175,.34) 0 2px,transparent 3px),radial-gradient(circle at 50% 82%,rgba(238,216,175,.3) 0 2px,transparent 3px),repeating-linear-gradient(45deg,transparent 0 8px,rgba(255,255,255,.045) 8px 9px); }
+.book-spine.pattern-2 { background-image: linear-gradient(90deg,transparent 0 18%,rgba(238,216,175,.22) 18% 20%,transparent 20% 80%,rgba(238,216,175,.22) 80% 82%,transparent 82%),repeating-linear-gradient(180deg,transparent 0 22px,rgba(0,0,0,.16) 22px 23px); }
+.book-spine.pattern-3 { background-image: repeating-linear-gradient(135deg,transparent 0 7px,rgba(238,216,175,.1) 7px 8px,transparent 8px 15px),linear-gradient(180deg,rgba(238,216,175,.14),transparent 18%,transparent 82%,rgba(238,216,175,.14)); }
+.book-spine.pattern-4 { background-image: radial-gradient(ellipse at 50% 50%,transparent 0 34%,rgba(238,216,175,.16) 35% 37%,transparent 38%),repeating-linear-gradient(90deg,transparent 0 6px,rgba(0,0,0,.08) 6px 7px); }
+.book-spine.pattern-5 { background-image: linear-gradient(180deg,rgba(238,216,175,.2) 0 5%,transparent 5% 12%,rgba(238,216,175,.14) 12% 14%,transparent 14% 86%,rgba(238,216,175,.14) 86% 88%,transparent 88% 95%,rgba(238,216,175,.2) 95%); }
 .shelf-help { padding: 12px 8px 5px; text-align: center; font-family: Georgia,serif; font-size: 10px; letter-spacing: .14em; color: rgba(231,208,171,.55); }
 
 /* ========================================
@@ -191,6 +201,6 @@ menuToggle.addEventListener('click', () => {
 });
 
 </script>
-<script type="module" src="js/novel-shelf.js?v=20261231c"></script>
+<script type="module" src="js/novel-shelf.js?v=20261231d"></script>
 </body>
 </html>
