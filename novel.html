@@ -111,8 +111,15 @@ footer { padding: 28px 20px; text-align: center; font-size: 10px; letter-spacing
     main { padding: 105px 12px 60px; }
     .archive-layout { display: flex; flex-direction: column; padding: 9px; gap: 12px; }
     .bookshelf { padding: 5px; }
-    .bookshelf-scroll { overflow-x: auto; overscroll-behavior-x: contain; }
-    .shelf-stage { min-width: 720px; }
+    .bookshelf-scroll { overflow: hidden; }
+    .shelf-stage { min-width: 0; padding: 8px 6px 4px; }
+    .shelf-grid { grid-template-rows: repeat(4,92px); }
+    .shelf-slot { padding: 5px 1px 11px; }
+    .shelf-slot::after { height: 11px; }
+    .book-spine { padding: 8px 1px 6px; gap: 4px; }
+    .spine-number { font-size: 8px; }
+    .spine-title { max-height: 58px; font-size: 9px; letter-spacing: .04em; }
+    .spine-mark { font-size: 7px; }
     .shelf-help { font-size: 9px; }
     .book-detail { padding: 22px 14px; }
     .book-cover { width: min(70%,245px); }
