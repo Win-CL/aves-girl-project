@@ -84,7 +84,7 @@ main { width: 100%; padding: 125px 30px 90px; }
 .read-button { width: min(100%,285px); margin-top: 16px; padding: 12px 18px; border: 1px solid rgba(213,189,142,.55); background: rgba(213,189,142,.08); color: #e8d8b9; font-size: 11px; letter-spacing: .2em; cursor: pointer; transition: .25s ease; }
 .read-button:disabled { opacity: .42; cursor: not-allowed; }
 .read-button:not(:disabled):hover { color: #17110d; background: #d5bd8e; }
-.read-status { margin-top: 8px; font-size: 10px; letter-spacing: .08em; color: rgba(255,255,255,.36); }
+.read-status { margin-top: 8px; min-height: 1.5em; font-size: 11px; letter-spacing: .08em; color: rgba(232,216,185,.82); }
 
 /* ========================================
    FOOTER
@@ -160,7 +160,7 @@ footer { padding: 28px 20px; text-align: center; font-size: 10px; letter-spacing
             <h2 class="book-detail-title" id="bookDetailTitle">第一話　侵入者</h2>
             <p class="book-detail-description" id="bookDescription">夜の森で侵入者を撃退していた文乃の前に、姿の見えない襲撃者が現れる。</p>
             <button class="read-button" id="readButton" type="button" disabled>READ</button>
-            <p class="read-status" id="readStatus">本文公開準備中</p>
+            <p class="read-status" id="readStatus">本文掲載中</p>
         </aside>
     </section>
 </main>
@@ -177,6 +177,6 @@ menuToggle.addEventListener('click', () => {
 });
 
 </script>
-<script type="module" src="js/novel-shelf.js?v=20261231"></script>
+<script type="module" src="js/novel-shelf.js?v=20261231b"></script>
 </body>
 </html>
