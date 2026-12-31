@@ -27,13 +27,15 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "sad",
-          "text": "「あの子、自分の異能で自分も倒れるなんて、無茶な力だね」"
+          "text": "「あの子、自分の異能で自分も倒れるなんて、無茶な力だね」",
+          "face": "assets/faces/towa/towa_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「対象を指定できない以上、使うたびに自分も蝕まれます。あの少女も、今頃は同じ苦しみの中にいるでしょう」"
+          "text": "「対象を指定できない以上、使うたびに自分も蝕まれます。あの少女も、今頃は同じ苦しみの中にいるでしょう」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -47,7 +49,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「脈は戻ってきました。あとは、本人の体力次第です」"
+          "text": "「脈は戻ってきました。あとは、本人の体力次第です」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -55,7 +58,7 @@
           "expression": "sad",
           "text": "「先輩は、強い人ですから。きっと目を覚まします」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -69,7 +72,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「目が覚めましたか。極度の脱水症状です。もう少し遅ければ、命に関わっていましたよ」"
+          "text": "「目が覚めましたか。極度の脱水症状です。もう少し遅ければ、命に関わっていましたよ」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -80,13 +84,15 @@
           "speaker": "鳴無 文乃",
           "expression": "pai",
           "text": "「……水」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "smi",
-          "text": "「少しずつですよ。一気に飲むと、身体が驚いてしまいますから」"
+          "text": "「少しずつですよ。一気に飲むと、身体が驚いてしまいますから」",
+          "face": "assets/faces/twochimneys/twochimneys_smi.jpg"
         },
         {
           "type": "narration",
@@ -98,7 +104,7 @@
           "expression": "sad",
           "text": "「先輩……よかった、本当に、よかったです」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -118,7 +124,7 @@
           "expression": "sad",
           "text": "「泣いてないっス。……先輩が倒れたって聞いたとき、心臓が止まるかと思いました」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -128,7 +134,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
-          "text": "「文乃……ごめんね、私、何もできなくて。動いたら駄目だって言われて、ただ立ってるだけだった」"
+          "text": "「文乃……ごめんね、私、何もできなくて。動いたら駄目だって言われて、ただ立ってるだけだった」",
+          "face": "assets/faces/raimy/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -142,7 +149,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
-          "text": "「でも、私の声は覚えてるよ。あの子の声。『コーカスレース』って、はっきり」"
+          "text": "「でも、私の声は覚えてるよ。あの子の声。『コーカスレース』って、はっきり」",
+          "face": "assets/faces/raimy/raimy_det.jpg"
         },
         {
           "type": "narration",
@@ -172,7 +180,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「……次は、負けない」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "dialogue",
@@ -192,20 +201,22 @@
           "expression": "thk",
           "text": "「司令官が、文乃以外は総出で捜索するって言ってました。アロアさんと珠月先生も、もう動いてます」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_cnf.png"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "sad",
           "text": "「……私だけ、ここか」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「そうです。あなたは休むことが仕事です。無理をして倒れたら、もっと長引きますよ」"
+          "text": "「そうです。あなたは休むことが仕事です。無理をして倒れたら、もっと長引きますよ」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -215,13 +226,15 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "grin",
-          "text": "「いやー、間に合ってよかった。あの子の異能、えげつないね。動いたら水分が奪われるなんて」"
+          "text": "「いやー、間に合ってよかった。あの子の異能、えげつないね。動いたら水分が奪われるなんて」",
+          "face": "assets/faces/towa/towa_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「ええ。私の薬は、病にしか効きません。脱水は病ではない。だから、免疫を与えても意味がないのです」"
+          "text": "「ええ。私の薬は、病にしか効きません。脱水は病ではない。だから、免疫を与えても意味がないのです」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -231,7 +244,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「水を奪われれば、誰だって死にます。強い人も、弱い人も、異能持ちも、そうでない人も。万人に効く毒のようなものです。……病でなくても、人は死ぬのですよ」"
+          "text": "「水を奪われれば、誰だって死にます。強い人も、弱い人も、異能持ちも、そうでない人も。万人に効く毒のようなものです。……病でなくても、人は死ぬのですよ」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "narration",
@@ -242,7 +256,8 @@
           "speaker": "鳴無 文乃",
           "expression": "sad",
           "text": "「……あの子も、同じ目に遭ってた」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
@@ -257,7 +272,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「コーカスレース、か」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "narration",
@@ -267,14 +283,16 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "sad",
-          "text": "「無理すんなよ。街のことは、他のみんなが何とかするさ」"
+          "text": "「無理すんなよ。街のことは、他のみんなが何とかするさ」",
+          "face": "assets/faces/towa/towa_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "slp",
           "text": "「……《カタバネ様の力》は」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sad.png"
         },
         {
           "type": "dialogue",
@@ -282,7 +300,7 @@
           "expression": "sad",
           "text": "「まだ、見つかってないっス。司令官が総出で捜索を始めました。先輩は、休んでください」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "narration",
@@ -292,7 +310,8 @@
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "ser",
-          "text": "「今日は安静に。点滴が終わるまでは、ベッドから出ないでください。異能の使用も禁止です」"
+          "text": "「今日は安静に。点滴が終わるまでは、ベッドから出ないでください。異能の使用も禁止です」",
+          "face": "assets/faces/twochimneys/twochimneys_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -308,7 +327,7 @@
           "expression": "smi",
           "text": "「先輩が素直っスね。いつもなら、もう動けるって言い出すのに」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_shy.png"
         },
         {
           "type": "dialogue",
@@ -326,7 +345,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "grin",
-          "text": "「じゃあ、私は捜索に加わるよ。助けを求める声がしたら、すぐ飛んでいくから」"
+          "text": "「じゃあ、私は捜索に加わるよ。助けを求める声がしたら、すぐ飛んでいくから」",
+          "face": "assets/faces/towa/towa_grin.jpg"
         },
         {
           "type": "narration",
@@ -337,13 +357,15 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「……早く、治す」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "ツーチムニーズ・サザーランド",
           "expression": "smi",
-          "text": "「その意気です。ですが、焦りは禁物ですよ」"
+          "text": "「その意気です。ですが、焦りは禁物ですよ」",
+          "face": "assets/faces/twochimneys/twochimneys_smi.jpg"
         },
         {
           "type": "narration",

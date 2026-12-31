@@ -15,20 +15,23 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「文乃。今日は、お前に知っておいてもらわなければならないことがある」"
+          "text": "「文乃。今日は、お前に知っておいてもらわなければならないことがある」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「……侵入者の件ですか」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「それも含めてだ。この街の外側では、侵食が進んでいる」"
+          "text": "「それも含めてだ。この街の外側では、侵食が進んでいる」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -67,20 +70,23 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「雪さんが……。だから、司令官が護衛に」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「侵食が進むと、街はどうなるんですか」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「境界の外側から、少しずつ飲み込まれていく。家も、人も、記憶さえもな」"
+          "text": "「境界の外側から、少しずつ飲み込まれていく。家も、人も、記憶さえもな」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -99,13 +105,15 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「結界が崩れて、侵食が一気に進む」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「そういうことだ。だからこそ、雪を狙う者たちがいる。結界を除去し、《カタバネ様の力》を奪えば、この街は無防備になる」"
+          "text": "「そういうことだ。だからこそ、雪を狙う者たちがいる。結界を除去し、《カタバネ様の力》を奪えば、この街は無防備になる」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         }
       ]
     },
@@ -122,20 +130,23 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「雪は組織の担当者ではない。カタバネ市の象徴であり、護り手だ。作戦指揮は私が担うが、街そのものを護っているのは雪だ」"
+          "text": "「雪は組織の担当者ではない。カタバネ市の象徴であり、護り手だ。作戦指揮は私が担うが、街そのものを護っているのは雪だ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「その雪さんを、狙う者たちがいる……」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「ああ。雪を無力化して結界を除去し、《カタバネ様の力》を奪う。それを狙うテロリストが、この街に入り込んでいる可能性が高い」"
+          "text": "「ああ。雪を無力化して結界を除去し、《カタバネ様の力》を奪う。それを狙うテロリストが、この街に入り込んでいる可能性が高い」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -155,13 +166,14 @@
           "expression": "sad",
           "text": "「先輩、気持ちは分かります。でも、だからこそ備えが必要なんです」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「防衛作戦を敷く。私は神社で雪を護る。文乃は市内を巡回し、不審な動きがあれば即応しろ。光路はセンサーと通信で全体を支える」"
+          "text": "「防衛作戦を敷く。私は神社で雪を護る。文乃は市内を巡回し、不審な動きがあれば即応しろ。光路はセンサーと通信で全体を支える」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -176,13 +188,15 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「森で襲ってきた軍人も、その一派なんですか」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「あれは外部の軍人だ。異能や街の秘密を狙って来た、別の勢力だ。テロリストとは切り分けて考えろ」"
+          "text": "「あれは外部の軍人だ。異能や街の秘密を狙って来た、別の勢力だ。テロリストとは切り分けて考えろ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -201,13 +215,15 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「分かりました。私にできることを、全てやります」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「頼んだぞ、文乃。お前は単独任務の特務実行員だ。だが、独りで抱え込むな」"
+          "text": "「頼んだぞ、文乃。お前は単独任務の特務実行員だ。だが、独りで抱え込むな」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -228,14 +244,16 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "smi",
-          "text": "「文乃さん。今日はどうしたんですか」"
+          "text": "「文乃さん。今日はどうしたんですか」",
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「雪さん……。結界のこと、聞きました。ずっと、この街を護ってくれていたんですね」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -245,20 +263,23 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「私にできるのは、これくらいですから。でも、街の皆さんが笑って暮らせるなら、それで十分なんです」"
+          "text": "「私にできるのは、これくらいですから。でも、街の皆さんが笑って暮らせるなら、それで十分なんです」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「雪さんは、守られるだけの人じゃない。……でも、護らせてください。私も、この街で生きているんですから」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "det",
-          "text": "「ありがとうございます、文乃さん。私も、最後まで結界を保ち続けます」"
+          "text": "「ありがとうございます、文乃さん。私も、最後まで結界を保ち続けます」",
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",
@@ -293,7 +314,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「護るって、こういうことか」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "narration",
@@ -305,7 +327,7 @@
           "expression": "smi",
           "text": "「先輩、いい顔してますね。……見えてないですけど、声で分かります」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_shy.png"
         },
         {
           "type": "dialogue",
@@ -352,7 +374,7 @@
           "expression": "smi",
           "text": "「私は座ってるだけですから。先輩の方が大変ですよ」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_shy.png"
         },
         {
           "type": "narration",
@@ -363,7 +385,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "「ねえ。雪さんは、ずっと一人で結界を保ってきたんだよね」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "dialogue",
@@ -371,14 +394,15 @@
           "expression": "sad",
           "text": "「そうですね。象徴として祀られながら、街全体を護ってきたんです」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_sad.png"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「なら、今度は私たちが護る番だ。雪さんだけに背負わせない」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",

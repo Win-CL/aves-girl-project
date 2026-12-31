@@ -15,7 +15,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "grin",
-          "text": "「ふふ、追ってきてる。でも、見えない相手は捕まえられないでしょ？」"
+          "text": "「ふふ、追ってきてる。でも、見えない相手は捕まえられないでしょ？」",
+          "face": "assets/faces/titi/titi_grin.jpg"
         },
         {
           "type": "narration",
@@ -25,7 +26,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "sur",
-          "text": "「え……？　なんで、こっちに」"
+          "text": "「え……？　なんで、こっちに」",
+          "face": "assets/faces/titi/titi_sur.jpg"
         },
         {
           "type": "narration",
@@ -48,7 +50,8 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「見える……。位置が、手に取るように分かる」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -58,7 +61,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "ang",
-          "text": "「しつこい！　あんた、目でもついてるの！？」"
+          "text": "「しつこい！　あんた、目でもついてるの！？」",
+          "face": "assets/faces/titi/titi_ang.jpg"
         },
         {
           "type": "narration",
@@ -77,7 +81,8 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「分かった」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -102,7 +107,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "ang",
-          "text": "「なんで！　どうして分かるの！？」"
+          "text": "「なんで！　どうして分かるの！？」",
+          "face": "assets/faces/titi/titi_ang.jpg"
         },
         {
           "type": "dialogue",
@@ -121,7 +127,8 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「捕まえた」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -131,14 +138,16 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "pai",
-          "text": "「くっ……。あんた、どうやって……」"
+          "text": "「くっ……。あんた、どうやって……」",
+          "face": "assets/faces/titi/titi_pai.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「一人で戦ってるわけじゃない。それだけだ」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -150,7 +159,7 @@
           "expression": "smi",
           "text": "「やりましたね、先輩。お見事です」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_shy.png"
         },
         {
           "type": "dialogue",
@@ -168,7 +177,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "sur",
-          "text": "「うわっ！？」"
+          "text": "「うわっ！？」",
+          "face": "assets/faces/titi/titi_sur.jpg"
         },
         {
           "type": "narration",
@@ -186,7 +196,8 @@
           "type": "dialogue",
           "speaker": "ティティ・ラキウェヒ",
           "expression": "pai",
-          "text": "「くっ、離して……！」"
+          "text": "「くっ、離して……！」",
+          "face": "assets/faces/titi/titi_pai.jpg"
         },
         {
           "type": "narration",
@@ -207,7 +218,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「文乃！？　こんなところで何して……って、その人どうしたの」"
+          "text": "「文乃！？　こんなところで何して……って、その人どうしたの」",
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
@@ -221,7 +233,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「銃声みたいな音がして、心配で来ちゃった。文乃が無事でよかった」"
+          "text": "「銃声みたいな音がして、心配で来ちゃった。文乃が無事でよかった」",
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -239,7 +252,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
-          "text": "「やだ。文乃と一緒に帰る。ね、神社までついてっていい？」"
+          "text": "「やだ。文乃と一緒に帰る。ね、神社までついてっていい？」",
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "narration",
@@ -258,13 +272,15 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「分かってる。……ライミィ、私のそばを離れるな」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「うん！」"
+          "text": "「うん！」",
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -278,7 +294,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「ねえ文乃、さっきの人、どうして文乃に捕まったの？　姿が見えなかったんでしょ」"
+          "text": "「ねえ文乃、さっきの人、どうして文乃に捕まったの？　姿が見えなかったんでしょ」",
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -292,7 +309,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「目を貸す？　どういうこと？」"
+          "text": "「目を貸す？　どういうこと？」",
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "narration",
@@ -303,13 +321,15 @@
           "speaker": "鳴無 文乃",
           "expression": "smi",
           "text": "「声で繋がってる相手に、考えてることをそのまま伝える異能があるんだ。そのおかげで、見えない相手の場所が分かった」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
-          "text": "「へえ、すごい！　文乃の仲間って、みんなすごいんだね」"
+          "text": "「へえ、すごい！　文乃の仲間って、みんなすごいんだね」",
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "narration",
@@ -339,13 +359,15 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「分かった。ライミィ、もう少しだけ我慢して」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「え、まだ何かあるの？　文乃、大丈夫？」"
+          "text": "「え、まだ何かあるの？　文乃、大丈夫？」",
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "narration",
@@ -363,7 +385,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「……うん。文乃がそう言うなら、信じる」"
+          "text": "「……うん。文乃がそう言うなら、信じる」",
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -382,7 +405,8 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「ああ。あんたの光があれば、見えない敵も怖くない」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",

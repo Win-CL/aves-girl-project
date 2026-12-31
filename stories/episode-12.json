@@ -19,7 +19,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "det",
-          "text": "「……大丈夫。まだ、持つはず」"
+          "text": "「……大丈夫。まだ、持つはず」",
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",
@@ -29,7 +30,8 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「開いた開いた。閉まってるものって、開けたくなるよねえ」"
+          "text": "「開いた開いた。閉まってるものって、開けたくなるよねえ」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -39,13 +41,15 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sur",
-          "text": "「あなたは……どうして、ここへ」"
+          "text": "「あなたは……どうして、ここへ」",
+          "face": "assets/faces/setsu/setsu_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「用があるのは、あんたの中身のほう。ねえ、楽にしちゃおうよ。結界も、あんたも、ぜんぶ開いちゃえば楽になるって」"
+          "text": "「用があるのは、あんたの中身のほう。ねえ、楽にしちゃおうよ。結界も、あんたも、ぜんぶ開いちゃえば楽になるって」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -55,7 +59,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "det",
-          "text": "「ここは、通さない。私がいる限り、この街は渡さない」"
+          "text": "「ここは、通さない。私がいる限り、この街は渡さない」",
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",
@@ -65,7 +70,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "grin",
-          "text": "「おっと、そこまでだよ」"
+          "text": "「おっと、そこまでだよ」",
+          "face": "assets/faces/takana/takana_grin.jpg"
         },
         {
           "type": "narration",
@@ -75,13 +81,15 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "sur",
-          "text": "「えっ……私の、それ」"
+          "text": "「えっ……私の、それ」",
+          "face": "assets/faces/satori/satori_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "grin",
-          "text": "「対象からランダムで何かを盗むのが私の異能でね。今回は運が良かったみたい。武器を引くなんて、上出来じゃない？」"
+          "text": "「対象からランダムで何かを盗むのが私の異能でね。今回は運が良かったみたい。武器を引くなんて、上出来じゃない？」",
+          "face": "assets/faces/takana/takana_grin.jpg"
         },
         {
           "type": "narration",
@@ -91,7 +99,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "ser",
-          "text": "「雪ちゃんには指一本触れさせない。さあ、どうする？　素手で来るかい」"
+          "text": "「雪ちゃんには指一本触れさせない。さあ、どうする？　素手で来るかい」",
+          "face": "assets/faces/takana/takana_ser.jpg"
         },
         {
           "type": "narration",
@@ -101,7 +110,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「私が結界を張っているのではないの。《カタバネ様》から与えられた力が、私の異能を押し上げてくれている。だから、私が倒れたら」"
+          "text": "「私が結界を張っているのではないの。《カタバネ様》から与えられた力が、私の異能を押し上げてくれている。だから、私が倒れたら」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "narration",
@@ -122,7 +132,8 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "pai",
-          "text": "「ちっ、面倒なのが来た。……でもね、開けたものは、開けたんだよ」"
+          "text": "「ちっ、面倒なのが来た。……でもね、開けたものは、開けたんだよ」",
+          "face": "assets/faces/satori/satori_pai.jpg"
         },
         {
           "type": "narration",
@@ -132,13 +143,15 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "sur",
-          "text": "「雪ちゃん！？　大丈夫、しっかりして」"
+          "text": "「雪ちゃん！？　大丈夫、しっかりして」",
+          "face": "assets/faces/takana/takana_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "pai",
-          "text": "「……力が、私から離れていく」"
+          "text": "「……力が、私から離れていく」",
+          "face": "assets/faces/setsu/setsu_pai.jpg"
         },
         {
           "type": "narration",
@@ -148,7 +161,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「待って……行かないで。あなたがいなくなったら、この街は」"
+          "text": "「待って……行かないで。あなたがいなくなったら、この街は」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "narration",
@@ -162,7 +176,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "ser",
-          "text": "「……逃がした。ごめん、雪ちゃん。でも、あんたが無事でよかった」"
+          "text": "「……逃がした。ごめん、雪ちゃん。でも、あんたが無事でよかった」",
+          "face": "assets/faces/takana/takana_ser.jpg"
         },
         {
           "type": "narration",
@@ -172,13 +187,15 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "det",
-          "text": "「私の力だけじゃ、侵食を防ぎきれない。……早く、取り戻さないと」"
+          "text": "「私の力だけじゃ、侵食を防ぎきれない。……早く、取り戻さないと」",
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "ser",
-          "text": "「司令官に連絡する。……こちら多加那。雪ちゃんは無事。だけど、《カタバネ様の力》が離れて、夜空へ消えた」"
+          "text": "「司令官に連絡する。……こちら多加那。雪ちゃんは無事。だけど、《カタバネ様の力》が離れて、夜空へ消えた」",
+          "face": "assets/faces/takana/takana_ser.jpg"
         },
         {
           "type": "narration",
@@ -196,7 +213,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "grin",
-          "text": "「任せて。……ねえ雪ちゃん、あの光、また戻ってくるよ。きっとね」"
+          "text": "「任せて。……ねえ雪ちゃん、あの光、また戻ってくるよ。きっとね」",
+          "face": "assets/faces/takana/takana_grin.jpg"
         },
         {
           "type": "narration",
@@ -217,13 +235,15 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「失敗したのか、さとり」"
+          "text": "「失敗したのか、さとり」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「失敗じゃないよ。結界は開けたし、力は雪から離れた。あとは、拾うだけ。……ね、紹彬」"
+          "text": "「失敗じゃないよ。結界は開けたし、力は雪から離れた。あとは、拾うだけ。……ね、紹彬」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -233,13 +253,15 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「ペドローナは時を止められた。ティティも、もう動けないだろう。計画は崩れている」"
+          "text": "「ペドローナは時を止められた。ティティも、もう動けないだろう。計画は崩れている」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「だからこそ、切り札の出番でしょ。あの子を出してよ、インレイ」"
+          "text": "「だからこそ、切り札の出番でしょ。あの子を出してよ、インレイ」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -249,13 +271,15 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「ふん、ようやく出番か。ペドローナの奴め、正面から行くなどと抜かしてこの有様だ」"
+          "text": "「ふん、ようやく出番か。ペドローナの奴め、正面から行くなどと抜かしてこの有様だ」",
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
-          "text": "「……」"
+          "text": "「……」",
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -265,7 +289,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「行くぞ。力の行方を追う前に、追手を止める」"
+          "text": "「行くぞ。力の行方を追う前に、追手を止める」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -275,19 +300,22 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「雪から力が離れたのなら、話は早い。あとは力そのものを手に入れるだけだ。お前ら、しくじるなよ」"
+          "text": "「雪から力が離れたのなら、話は早い。あとは力そのものを手に入れるだけだ。お前ら、しくじるなよ」",
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「はいはい。でもイヴ、あんたは戦闘員じゃないんだから、前に出ないでね」"
+          "text": "「はいはい。でもイヴ、あんたは戦闘員じゃないんだから、前に出ないでね」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「黙れ。私の頭脳がなければ、お前らなど烏合の衆だ」"
+          "text": "「黙れ。私の頭脳がなければ、お前らなど烏合の衆だ」",
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",

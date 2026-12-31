@@ -15,7 +15,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「鳴無さん、今週末、サーカスがあるのを知っていますか？」"
+          "text": "「鳴無さん、今週末、サーカスがあるのを知っていますか？」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -29,7 +30,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「ええ。私も少しお手伝いをすることになって、チケットをたくさん預かったんです。よかったら、街のお知り合いに配っていただけませんか？」"
+          "text": "「ええ。私も少しお手伝いをすることになって、チケットをたくさん預かったんです。よかったら、街のお知り合いに配っていただけませんか？」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -39,7 +41,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「サーカス！　ふみのん、私の分も確保して。絶対行く」"
+          "text": "「サーカス！　ふみのん、私の分も確保して。絶対行く」",
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -53,7 +56,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "nrm",
-          "text": "「ペドローナ、チケットは配り切れるのか」"
+          "text": "「ペドローナ、チケットは配り切れるのか」",
+          "face": "assets/faces/shaobin/shaobin_nrm.jpg"
         },
         {
           "type": "narration",
@@ -63,20 +67,23 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「鳴無さんなら大丈夫よ。街にお知り合いが多そうですもの」"
+          "text": "「鳴無さんなら大丈夫よ。街にお知り合いが多そうですもの」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
-          "text": "「ふみのん、顔が広いからね。私も手伝おうか？」"
+          "text": "「ふみのん、顔が広いからね。私も手伝おうか？」",
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「大丈夫。放課後に回ってくる」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -90,7 +97,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「当日は、入口で半券を渡してくださいね。皆さんの笑顔が、私の励みになります」"
+          "text": "「当日は、入口で半券を渡してくださいね。皆さんの笑顔が、私の励みになります」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -104,7 +112,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「少しだけ。楽しみにしていてください」"
+          "text": "「少しだけ。楽しみにしていてください」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -118,7 +127,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「ありがとうございます。皆さんが来てくれたら、きっと素敵な公演になりますよ」"
+          "text": "「ありがとうございます。皆さんが来てくれたら、きっと素敵な公演になりますよ」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         }
       ]
     },
@@ -135,14 +145,16 @@
           "type": "dialogue",
           "speaker": "竹清歌つづら",
           "expression": "smi",
-          "text": "「サーカス？　わあ、楽しそう。私も行っていいのかな」"
+          "text": "「サーカス？　わあ、楽しそう。私も行っていいのかな」",
+          "face": "assets/faces/tsuzura/tsuzura_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "smi",
           "text": "「もちろん。チケット、余ってるから」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
         },
         {
           "type": "narration",
@@ -152,7 +164,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "grin",
-          "text": "「お、文乃じゃん。何配ってんの？」"
+          "text": "「お、文乃じゃん。何配ってんの？」",
+          "face": "assets/faces/towa/towa_grin.jpg"
         },
         {
           "type": "narration",
@@ -170,7 +183,8 @@
           "type": "dialogue",
           "speaker": "笠原 トワ",
           "expression": "slp",
-          "text": "「行く行く。……その前に、この荷物届けてくる。助けてって声がしてさ」"
+          "text": "「行く行く。……その前に、この荷物届けてくる。助けてって声がしてさ」",
+          "face": "assets/faces/towa/towa_slp.jpg"
         },
         {
           "type": "narration",
@@ -185,7 +199,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "（……気のせい、だよね）",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "narration",
@@ -206,7 +221,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「おや、文乃ちゃん。今日はどうしたんだい」"
+          "text": "「おや、文乃ちゃん。今日はどうしたんだい」",
+          "face": "assets/faces/maya/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -224,7 +240,8 @@
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "nrm",
-          "text": "「サーカスか。たまにはいいかもしれん」"
+          "text": "「サーカスか。たまにはいいかもしれん」",
+          "face": "assets/faces/keyaki/keyaki_nrm.jpg"
         },
         {
           "type": "narration",
@@ -234,7 +251,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "ser",
-          "text": "「榉、王手だよ。……文乃ちゃん、チケットありがとうね。あんたも、たまには羽を伸ばしな」"
+          "text": "「榉、王手だよ。……文乃ちゃん、チケットありがとうね。あんたも、たまには羽を伸ばしな」",
+          "face": "assets/faces/maya/maya_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -248,13 +266,15 @@
           "type": "dialogue",
           "speaker": "梁馬 榉",
           "expression": "smi",
-          "text": "「サーカスといえば、テントの設営も大変だろうな。梁の組み方が気になる」"
+          "text": "「サーカスといえば、テントの設営も大変だろうな。梁の組み方が気になる」",
+          "face": "assets/faces/keyaki/keyaki_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "smi",
-          "text": "「榉はどこへ行っても仕事の目で見るねぇ。たまには、ただ楽しみな」"
+          "text": "「榉はどこへ行っても仕事の目で見るねぇ。たまには、ただ楽しみな」",
+          "face": "assets/faces/maya/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -264,7 +284,8 @@
           "type": "dialogue",
           "speaker": "雨覆 摩耶",
           "expression": "ser",
-          "text": "「持っていきな。疲れた顔をしてるよ、文乃ちゃん」"
+          "text": "「持っていきな。疲れた顔をしてるよ、文乃ちゃん」",
+          "face": "assets/faces/maya/maya_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -297,14 +318,16 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "smi",
-          "text": "「文乃さん。今日はどうしましたか」"
+          "text": "「文乃さん。今日はどうしましたか」",
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「サーカスのチケットです。よかったら、観に来てください」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -314,7 +337,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "smi",
-          "text": "「サーカス……。いいですね。私も、たまには街の皆さんと一緒に笑いたいです」"
+          "text": "「サーカス……。いいですね。私も、たまには街の皆さんと一緒に笑いたいです」",
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "narration",
@@ -325,20 +349,23 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「当日は、迎えに来ます」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "smi",
-          "text": "「依澄さんも、一緒に来てくれるでしょうか」"
+          "text": "「依澄さんも、一緒に来てくれるでしょうか」",
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「司令官には、私から伝えます。護衛の手配も含めて」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -348,14 +375,16 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「いつも、皆さんに守っていただいてばかりで」"
+          "text": "「いつも、皆さんに守っていただいてばかりで」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「雪さんが街を護ってくれているから、私たちは日常を送れます」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -370,7 +399,8 @@
           "speaker": "鳴無 文乃",
           "expression": "thk",
           "text": "（皆、楽しみにしてくれてる。……当日は、何事もなければいいけど）",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_qst.png"
         },
         {
           "type": "narration",

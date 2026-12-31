@@ -27,7 +27,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "pai",
-          "text": "「まだ、大丈夫。私がいる限り、街は守る」"
+          "text": "「まだ、大丈夫。私がいる限り、街は守る」",
+          "face": "assets/faces/setsu/setsu_pai.jpg"
         },
         {
           "type": "narration",
@@ -41,7 +42,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「結界の綻びが広がっている。侵食が進めば、この街は終わりだ」"
+          "text": "「結界の綻びが広がっている。侵食が進めば、この街は終わりだ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -59,7 +61,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ang",
-          "text": "「敵の手に力が渡れば、どうなるか分かるか。異能を進化させる力だ。使い方次第で、大量殺戮も可能になる」"
+          "text": "「敵の手に力が渡れば、どうなるか分かるか。異能を進化させる力だ。使い方次第で、大量殺戮も可能になる」",
+          "face": "assets/faces/isumi/isumi_ang.jpg"
         },
         {
           "type": "narration",
@@ -71,13 +74,14 @@
           "expression": "thk",
           "text": "「光の小鳥のような姿だった、という報告っス。センサーに残った反応を追えば、進路くらいは絞れるはず」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_cnf.png"
         },
         {
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "ser",
-          "text": "「私も捜索に出る。雪ちゃんを守れなかった分、力は必ず取り戻す」"
+          "text": "「私も捜索に出る。雪ちゃんを守れなかった分、力は必ず取り戻す」",
+          "face": "assets/faces/takana/takana_ser.jpg"
         },
         {
           "type": "narration",
@@ -91,7 +95,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "grin",
-          "text": "「こちら多加那。東の区画、異常なし。……ねえ、光の小鳥って、餌とか要るのかな」"
+          "text": "「こちら多加那。東の区画、異常なし。……ねえ、光の小鳥って、餌とか要るのかな」",
+          "face": "assets/faces/takana/takana_grin.jpg"
         },
         {
           "type": "dialogue",
@@ -120,7 +125,8 @@
           "type": "dialogue",
           "speaker": "帆風 多加那",
           "expression": "ser",
-          "text": "「この街の朝を、守らなきゃね」"
+          "text": "「この街の朝を、守らなきゃね」",
+          "face": "assets/faces/takana/takana_ser.jpg"
         },
         {
           "type": "narration",
@@ -134,19 +140,22 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "ser",
-          "text": "「ここで一度、旋回してる。何かを探してたみたい」"
+          "text": "「ここで一度、旋回してる。何かを探してたみたい」",
+          "face": "assets/faces/aroa/aroa_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "嘉冠 珠月",
           "expression": "thk",
-          "text": "「探していた、ですか。力自身に、意思があるのでしょうか」"
+          "text": "「探していた、ですか。力自身に、意思があるのでしょうか」",
+          "face": "assets/faces/mitsuki/mitsuki_thk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "sur",
-          "text": "「分からない。でも、迷いながら飛んでた感じがする」"
+          "text": "「分からない。でも、迷いながら飛んでた感じがする」",
+          "face": "assets/faces/aroa/aroa_sur.jpg"
         },
         {
           "type": "narration",
@@ -156,13 +165,15 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "ser",
-          "text": "「ここ。光の粒が落ちてる。……それに、足跡じゃないけど、空気が乱れた跡がある」"
+          "text": "「ここ。光の粒が落ちてる。……それに、足跡じゃないけど、空気が乱れた跡がある」",
+          "face": "assets/faces/aroa/aroa_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "嘉冠 珠月",
           "expression": "thk",
-          "text": "「神社の境内から、北西の方向ですね。昨夜の風向きと、目撃証言を照合すると」"
+          "text": "「神社の境内から、北西の方向ですね。昨夜の風向きと、目撃証言を照合すると」",
+          "face": "assets/faces/mitsuki/mitsuki_thk.jpg"
         },
         {
           "type": "narration",
@@ -172,13 +183,15 @@
           "type": "dialogue",
           "speaker": "嘉冠 珠月",
           "expression": "ser",
-          "text": "「昨夜二十三時頃、北西の住宅街で『光る鳥を見た』という証言が三件。時刻と場所を並べると、進路が見えてきます」"
+          "text": "「昨夜二十三時頃、北西の住宅街で『光る鳥を見た』という証言が三件。時刻と場所を並べると、進路が見えてきます」",
+          "face": "assets/faces/mitsuki/mitsuki_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "smi",
-          "text": "「さすが珠月先生。じゃあ、私は痕跡を追うよ。匂いも、まだ残ってる」"
+          "text": "「さすが珠月先生。じゃあ、私は痕跡を追うよ。匂いも、まだ残ってる」",
+          "face": "assets/faces/aroa/aroa_smi.jpg"
         },
         {
           "type": "narration",
@@ -188,19 +201,22 @@
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "sur",
-          "text": "「待って。この匂い、途中で二手に分かれてる。一つは小鳥のもの。もう一つは……追ってる奴の匂いだ」"
+          "text": "「待って。この匂い、途中で二手に分かれてる。一つは小鳥のもの。もう一つは……追ってる奴の匂いだ」",
+          "face": "assets/faces/aroa/aroa_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "嘉冠 珠月",
           "expression": "thk",
-          "text": "「追跡者の痕跡も、同じ方向へ向かっていますね。敵も、力の行方を追っている」"
+          "text": "「追跡者の痕跡も、同じ方向へ向かっていますね。敵も、力の行方を追っている」",
+          "face": "assets/faces/mitsuki/mitsuki_thk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "ser",
-          "text": "「じゃあ、競争だね。先に見つけたほうが勝ち。……負けないよ」"
+          "text": "「じゃあ、競争だね。先に見つけたほうが勝ち。……負けないよ」",
+          "face": "assets/faces/aroa/aroa_ser.jpg"
         },
         {
           "type": "narration",
@@ -210,13 +226,15 @@
           "type": "dialogue",
           "speaker": "嘉冠 珠月",
           "expression": "ser",
-          "text": "「次の角を右です。昨夜、その先の畑で光を見たという証言があります」"
+          "text": "「次の角を右です。昨夜、その先の畑で光を見たという証言があります」",
+          "face": "assets/faces/mitsuki/mitsuki_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "アロア・ファンガレイ",
           "expression": "smi",
-          "text": "「合ってる。匂いも、そっちへ続いてる」"
+          "text": "「合ってる。匂いも、そっちへ続いてる」",
+          "face": "assets/faces/aroa/aroa_smi.jpg"
         },
         {
           "type": "narration",
@@ -245,7 +263,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「落ち着いた先が果樹園なら、摩耶が気づいているはずだ。連絡を急げ」"
+          "text": "「落ち着いた先が果樹園なら、摩耶が気づいているはずだ。連絡を急げ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -263,7 +282,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「果樹園か。……総員、その一帯へ向かえ。敵も同じものを追っている。先に見つけたほうが、街の運命を握る」"
+          "text": "「果樹園か。……総員、その一帯へ向かえ。敵も同じものを追っている。先に見つけたほうが、街の運命を握る」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -273,7 +293,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "det",
-          "text": "「お願い……みんな。あの子を、見つけて」"
+          "text": "「お願い……みんな。あの子を、見つけて」",
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",
@@ -289,7 +310,7 @@
           "expression": "thk",
           "text": "「果樹園の一帯……あそこは、摩耶さんの果樹園がある場所っスね」",
           "tip": "mitsuro",
-          "face": "assets/faces/mitsuro_com.png"
+          "face": "assets/faces/mitsuro_cnf.png"
         },
         {
           "type": "narration",
@@ -299,7 +320,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「摩耶に連絡を取れ。経緯を説明し、協力を求める。……急げ」"
+          "text": "「摩耶に連絡を取れ。経緯を説明し、協力を求める。……急げ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",

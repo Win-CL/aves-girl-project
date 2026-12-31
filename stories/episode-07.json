@@ -19,7 +19,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "sad",
-          "text": "「……笑いなさい、ペドローナ。今日も、完璧に」"
+          "text": "「……笑いなさい、ペドローナ。今日も、完璧に」",
+          "face": "assets/faces/pedrona/pedrona_sad.jpg"
         },
         {
           "type": "narration",
@@ -33,7 +34,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "det",
-          "text": "「それでも、やるしかないのよ。私たちが生き残るために」"
+          "text": "「それでも、やるしかないのよ。私たちが生き残るために」",
+          "face": "assets/faces/pedrona/pedrona_det.jpg"
         },
         {
           "type": "narration",
@@ -54,7 +56,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「文乃、見て見て！　空中ブランコもあるんだって！　あと猛獣ショーと、それから――」"
+          "text": "「文乃、見て見て！　空中ブランコもあるんだって！　あと猛獣ショーと、それから――」",
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -68,7 +71,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
-          "text": "「持つに決まってるじゃん。ねえ、文乃はサーカス初めて？」"
+          "text": "「持つに決まってるじゃん。ねえ、文乃はサーカス初めて？」",
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "dialogue",
@@ -86,7 +90,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
-          "text": "「わっ、今の見た？　すごい、まるで羽根みたい！」"
+          "text": "「わっ、今の見た？　すごい、まるで羽根みたい！」",
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "narration",
@@ -96,13 +101,15 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "smi",
-          "text": "「ふふ、皆さん楽しそうですね。来てよかった」"
+          "text": "「ふふ、皆さん楽しそうですね。来てよかった」",
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「お楽しみください。……ただし、席を離れる際は必ず私に声をかけてください」"
+          "text": "「お楽しみください。……ただし、席を離れる際は必ず私に声をかけてください」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -116,7 +123,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
-          "text": "「あはは、文乃も笑ってる。珍しい」"
+          "text": "「あはは、文乃も笑ってる。珍しい」",
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -130,7 +138,8 @@
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
-          "text": "「笑ってたよ。ほら、口元が緩んでる」"
+          "text": "「笑ってたよ。ほら、口元が緩んでる」",
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "narration",
@@ -144,7 +153,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「さあ、皆さん、もっと拍手を！　今日の主役は、あなたたちよ！」"
+          "text": "「さあ、皆さん、もっと拍手を！　今日の主役は、あなたたちよ！」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -169,7 +179,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「あらあら、素敵なお客様がいらっしゃるわね」"
+          "text": "「あらあら、素敵なお客様がいらっしゃるわね」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -184,26 +195,30 @@
           "speaker": "鳴無 文乃",
           "expression": "smi",
           "text": "「雪さん、今日は楽しめましたか」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
         },
         {
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "smi",
-          "text": "「ええ、とても。誘ってくれてありがとう、文乃さん」"
+          "text": "「ええ、とても。誘ってくれてありがとう、文乃さん」",
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「文乃、帰り道も油断するな」"
+          "text": "「文乃、帰り道も油断するな」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「分かっています」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -213,7 +228,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "det",
-          "text": "「知代雪……。あなたが、この街の要なのね」"
+          "text": "「知代雪……。あなたが、この街の要なのね」",
+          "face": "assets/faces/pedrona/pedrona_det.jpg"
         },
         {
           "type": "narration",
@@ -234,7 +250,8 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「随分と、熱の入った公演だったな」"
+          "text": "「随分と、熱の入った公演だったな」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -244,19 +261,22 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「偵察ついででも、手は抜けないのよ。お客さんを楽しませるのが道化師の仕事だもの」"
+          "text": "「偵察ついででも、手は抜けないのよ。お客さんを楽しませるのが道化師の仕事だもの」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「それで、収穫はあったのか」"
+          "text": "「それで、収穫はあったのか」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "det",
-          "text": "「ええ。知代雪。文乃が直接チケットを渡しに行った子で、今日は護衛付きで来ていた。あの子が、この街の要よ」"
+          "text": "「ええ。知代雪。文乃が直接チケットを渡しに行った子で、今日は護衛付きで来ていた。あの子が、この街の要よ」",
+          "face": "assets/faces/pedrona/pedrona_det.jpg"
         },
         {
           "type": "narration",
@@ -266,13 +286,15 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "blk",
-          "text": "「裏付けが要る。思い込みで動けば、取り返しがつかない」"
+          "text": "「裏付けが要る。思い込みで動けば、取り返しがつかない」",
+          "face": "assets/faces/shaobin/shaobin_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「分かってる。さとりに頼んで、市の職員から聞き出してもらうわ」"
+          "text": "「分かってる。さとりに頼んで、市の職員から聞き出してもらうわ」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -282,7 +304,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "sad",
-          "text": "「ごめんね、雪ちゃん。……でも、私たちにも、帰りたい場所があるの」"
+          "text": "「ごめんね、雪ちゃん。……でも、私たちにも、帰りたい場所があるの」",
+          "face": "assets/faces/pedrona/pedrona_sad.jpg"
         },
         {
           "type": "narration",

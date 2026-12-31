@@ -15,7 +15,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「こんにちは。知代雪さんに、お会いしたいんですけど」"
+          "text": "「こんにちは。知代雪さんに、お会いしたいんですけど」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -25,13 +26,15 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「何者だ。ここは関係者以外、立ち入りを禁じている」"
+          "text": "「何者だ。ここは関係者以外、立ち入りを禁じている」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「あら、私はただの参拝客ですよ。雪さんとは学校で知り合って、ぜひお話ししたいと思って」"
+          "text": "「あら、私はただの参拝客ですよ。雪さんとは学校で知り合って、ぜひお話ししたいと思って」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -41,13 +44,15 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「あの、私に何か用事が……」"
+          "text": "「あの、私に何か用事が……」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「ええ、とても大事な用事なの。少しだけ、近くでお話しさせて？」"
+          "text": "「ええ、とても大事な用事なの。少しだけ、近くでお話しさせて？」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -61,13 +66,15 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「雪さん、サーカスではありがとうございました。とても楽しかったでしょう？」"
+          "text": "「雪さん、サーカスではありがとうございました。とても楽しかったでしょう？」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "smi",
-          "text": "「ええ、本当に。あの道化師さん、素敵でした」"
+          "text": "「ええ、本当に。あの道化師さん、素敵でした」",
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "narration",
@@ -77,7 +84,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「雪、私の後ろにいろ」"
+          "text": "「雪、私の後ろにいろ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -102,13 +110,15 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ang",
-          "text": "「止まれ。それ以上近づくな」"
+          "text": "「止まれ。それ以上近づくな」",
+          "face": "assets/faces/isumi/isumi_ang.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "sur",
-          "text": "「え……？」"
+          "text": "「え……？」",
+          "face": "assets/faces/pedrona/pedrona_sur.jpg"
         },
         {
           "type": "narration",
@@ -118,7 +128,8 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「お前が何者かは知らん。だが、雪に近づく者は排除する。それが私の役目だ」"
+          "text": "「お前が何者かは知らん。だが、雪に近づく者は排除する。それが私の役目だ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -128,13 +139,15 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「依澄さん……！」"
+          "text": "「依澄さん……！」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「雪、下がっていろ。まだ終わっていない」"
+          "text": "「雪、下がっていろ。まだ終わっていない」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -148,13 +161,15 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "sur",
-          "text": "「ちょ、ちょっと待って。私はただ、お話ししたいだけで――」"
+          "text": "「ちょ、ちょっと待って。私はただ、お話ししたいだけで――」",
+          "face": "assets/faces/pedrona/pedrona_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ang",
-          "text": "「問答無用だ」"
+          "text": "「問答無用だ」",
+          "face": "assets/faces/isumi/isumi_ang.jpg"
         },
         {
           "type": "narration",
@@ -164,13 +179,15 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「依澄さん、その人は……」"
+          "text": "「依澄さん、その人は……」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「死んではいない。時が止まっているだけだ。……来るぞ」"
+          "text": "「死んではいない。時が止まっているだけだ。……来るぞ」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -192,13 +209,15 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「司令官、雪さんを！　狙撃手は私が追います」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「任せた。深追いはするな」"
+          "text": "「任せた。深追いはするな」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -233,7 +252,8 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「ああ。頼む」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -256,7 +276,8 @@
           "speaker": "鳴無 文乃",
           "expression": "ser",
           "text": "「逃がさない。案内を続けて」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         },
         {
           "type": "narration",
@@ -267,7 +288,8 @@
           "speaker": "鳴無 文乃",
           "expression": "det",
           "text": "「今度こそ、捕まえる」",
-          "tip": "fumino"
+          "tip": "fumino",
+          "face": "assets/faces/fumino_grm.png"
         }
       ]
     },
@@ -284,7 +306,8 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「依澄さん、あの人は……」"
+          "text": "「依澄さん、あの人は……」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "narration",
@@ -294,19 +317,22 @@
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「心配するな。刀を抜けば、時は戻る。殺すつもりはない」"
+          "text": "「心配するな。刀を抜けば、時は戻る。殺すつもりはない」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "sad",
-          "text": "「どうして、私を狙うんでしょうか」"
+          "text": "「どうして、私を狙うんでしょうか」",
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「お前が結界の要だからだ。……雪、お前は下がっていろ。まだ敵が残っているかもしれん」"
+          "text": "「お前が結界の要だからだ。……雪、お前は下がっていろ。まだ敵が残っているかもしれん」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -316,13 +342,15 @@
           "type": "dialogue",
           "speaker": "知代 雪",
           "expression": "det",
-          "text": "「私は逃げません。結界を保つことが、私の役目ですから」"
+          "text": "「私は逃げません。結界を保つことが、私の役目ですから」",
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "串木野 依澄",
           "expression": "ser",
-          "text": "「……ああ。だからこそ、私が護る」"
+          "text": "「……ああ。だからこそ、私が護る」",
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",

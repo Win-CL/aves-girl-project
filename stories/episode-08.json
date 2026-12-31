@@ -25,7 +25,8 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「ねえ、まだ聞きたいことがあるの。知代雪って子、神社にいるんでしょう？　どうしてそんなに大事にされてるのかな」"
+          "text": "「ねえ、まだ聞きたいことがあるの。知代雪って子、神社にいるんでしょう？　どうしてそんなに大事にされてるのかな」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
@@ -51,7 +52,8 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "ser",
-          "text": "「うん、十分聞けた。ありがとね」"
+          "text": "「うん、十分聞けた。ありがとね」",
+          "face": "assets/faces/satori/satori_ser.jpg"
         },
         {
           "type": "narration",
@@ -65,7 +67,8 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "smi",
-          "text": "「ねえ、ちょっと聞きたいことがあるの。知代雪って子について」"
+          "text": "「ねえ、ちょっと聞きたいことがあるの。知代雪って子について」",
+          "face": "assets/faces/satori/satori_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -87,7 +90,8 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「閉じてるものは、開けたくなるの。心も、記憶も、秘密もね」"
+          "text": "「閉じてるものは、開けたくなるの。心も、記憶も、秘密もね」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -114,19 +118,22 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「ただいまー。ばっちり聞いてきたよ」"
+          "text": "「ただいまー。ばっちり聞いてきたよ」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「ご苦労さま、さとり。それで、どうだった？」"
+          "text": "「ご苦労さま、さとり。それで、どうだった？」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "ser",
-          "text": "「知代雪はやっぱり特別。街を覆う結界の要で、護衛もついてる。あの子がいなくなれば、結界は保たないって」"
+          "text": "「知代雪はやっぱり特別。街を覆う結界の要で、護衛もついてる。あの子がいなくなれば、結界は保たないって」",
+          "face": "assets/faces/satori/satori_ser.jpg"
         },
         {
           "type": "narration",
@@ -136,19 +143,22 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「サーカスでの見立てが、正しかったということか」"
+          "text": "「サーカスでの見立てが、正しかったということか」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ser",
-          "text": "「当然だ。お前たちが半信半疑でいる間に、私は既に計算を終えていた」"
+          "text": "「当然だ。お前たちが半信半疑でいる間に、私は既に計算を終えていた」",
+          "face": "assets/faces/eve/eve_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "det",
-          "text": "「文乃がチケットを直接渡しに行って、司令官自ら護衛につく。あの子が重要人物でないはずがないもの」"
+          "text": "「文乃がチケットを直接渡しに行って、司令官自ら護衛につく。あの子が重要人物でないはずがないもの」",
+          "face": "assets/faces/pedrona/pedrona_det.jpg"
         },
         {
           "type": "narration",
@@ -158,13 +168,15 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「結界を除去し、《カタバネ様の力》を奪う。目的は明確だ。あとは実行あるのみだな、お前たち」"
+          "text": "「結界を除去し、《カタバネ様の力》を奪う。目的は明確だ。あとは実行あるのみだな、お前たち」",
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「だが、護衛は串木野依澄だ。正面からぶつかれば、ただでは済まない」"
+          "text": "「だが、護衛は串木野依澄だ。正面からぶつかれば、ただでは済まない」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -174,7 +186,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「大丈夫。私の嘘は、明確な証拠がなければ誰も疑えない。正面から堂々と行ってあげるわ」"
+          "text": "「大丈夫。私の嘘は、明確な証拠がなければ誰も疑えない。正面から堂々と行ってあげるわ」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -184,19 +197,22 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "det",
-          "text": "「知代雪を無力化すれば、結界は崩れる。《カタバネ様の力》も奪える。私たちの目的は、そこにあるの」"
+          "text": "「知代雪を無力化すれば、結界は崩れる。《カタバネ様の力》も奪える。私たちの目的は、そこにあるの」",
+          "face": "assets/faces/pedrona/pedrona_det.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「だが、雪を傷つければ、この街の人々は黙っていないだろう」"
+          "text": "「だが、雪を傷つければ、この街の人々は黙っていないだろう」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「黙っていようがいまいが関係ない。お前たちは、生き残るために来たんだろう。それとも、今さら怖気づいたのか」"
+          "text": "「黙っていようがいまいが関係ない。お前たちは、生き残るために来たんだろう。それとも、今さら怖気づいたのか」",
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",
@@ -217,13 +233,15 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "ser",
-          "text": "「ねえ、ペドローナ。あの人、もう元には戻らないと思う」"
+          "text": "「ねえ、ペドローナ。あの人、もう元には戻らないと思う」",
+          "face": "assets/faces/satori/satori_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "sad",
-          "text": "「……そう」"
+          "text": "「……そう」",
+          "face": "assets/faces/pedrona/pedrona_sad.jpg"
         },
         {
           "type": "narration",
@@ -233,19 +251,22 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "det",
-          "text": "「それでも進むしかないの。私たちの街には、もう時間がないんだから」"
+          "text": "「それでも進むしかないの。私たちの街には、もう時間がないんだから」",
+          "face": "assets/faces/pedrona/pedrona_det.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「感傷に浸る暇があるなら、計画を詰めろ。お前の嘘が通じなかった場合のことも考えておけ」"
+          "text": "「感傷に浸る暇があるなら、計画を詰めろ。お前の嘘が通じなかった場合のことも考えておけ」",
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「あら、心配してくれるの？　大丈夫よ、イヴ。私の嘘は完璧だもの」"
+          "text": "「あら、心配してくれるの？　大丈夫よ、イヴ。私の嘘は完璧だもの」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -270,19 +291,22 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "ser",
-          "text": "「私が正面から行く。嘘で近づいて、雪を無力化する。それが一番確実よ」"
+          "text": "「私が正面から行く。嘘で近づいて、雪を無力化する。それが一番確実よ」",
+          "face": "assets/faces/pedrona/pedrona_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「護衛の串木野依澄はどうする。あの女は、サーカスでも一瞬も警戒を緩めていなかった」"
+          "text": "「護衛の串木野依澄はどうする。あの女は、サーカスでも一瞬も警戒を緩めていなかった」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「私の嘘は疑えないのよ。参拝客だと言えば、彼女もそう信じるしかない」"
+          "text": "「私の嘘は疑えないのよ。参拝客だと言えば、彼女もそう信じるしかない」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -292,19 +316,22 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「お前の異能は万能ではない。証拠を掴まれれば終わりだ。その程度のことも分からんのか」"
+          "text": "「お前の異能は万能ではない。証拠を掴まれれば終わりだ。その程度のことも分からんのか」",
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "ang",
-          "text": "「証拠なんて掴ませないわ。私を信じなさい、イヴ」"
+          "text": "「証拠なんて掴ませないわ。私を信じなさい、イヴ」",
+          "face": "assets/faces/pedrona/pedrona_ang.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「ねえ、もし失敗したらどうするの？　結界も開けちゃえばいいじゃん」"
+          "text": "「ねえ、もし失敗したらどうするの？　結界も開けちゃえばいいじゃん」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -314,13 +341,15 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「それは最終手段だ。まずはペドローナの手で、静かに終わらせる」"
+          "text": "「それは最終手段だ。まずはペドローナの手で、静かに終わらせる」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ser",
-          "text": "「いいだろう。だが覚えておけ、お前たち。失敗すれば、この街の防衛は一気に固くなる」"
+          "text": "「いいだろう。だが覚えておけ、お前たち。失敗すれば、この街の防衛は一気に固くなる」",
+          "face": "assets/faces/eve/eve_ser.jpg"
         },
         {
           "type": "narration",

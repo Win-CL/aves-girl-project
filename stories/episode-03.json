@@ -15,7 +15,8 @@
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「まあ、素敵。光の入り方といい、壁の色といい、私のコレクションを置くのにこれ以上ない場所ですわ」"
+          "text": "「まあ、素敵。光の入り方といい、壁の色といい、私のコレクションを置くのにこれ以上ない場所ですわ」",
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "narration",
@@ -31,7 +32,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「大丈夫ですよ。手続きは、すべて正式に済んでいますから」"
+          "text": "「大丈夫ですよ。手続きは、すべて正式に済んでいますから」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -55,13 +57,15 @@
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「看板は藍色にいたしましょう。青は、私にとって蒐集の色ですもの」"
+          "text": "「看板は藍色にいたしましょう。青は、私にとって蒐集の色ですもの」",
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「ご近所への挨拶も済んでいますから、安心してくださいね」"
+          "text": "「ご近所への挨拶も済んでいますから、安心してくださいね」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -71,7 +75,8 @@
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「ありがとうございます。これで、ようやく落ち着けますわ」"
+          "text": "「ありがとうございます。これで、ようやく落ち着けますわ」",
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "narration",
@@ -81,7 +86,8 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「さて。お待たせした皆さんを、出してあげて」"
+          "text": "「さて。お待たせした皆さんを、出してあげて」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         }
       ]
     },
@@ -98,7 +104,8 @@
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "ser",
-          "text": "「少々お待ちくださいませ。皆様、窮屈な思いをさせてしまって」"
+          "text": "「少々お待ちくださいませ。皆様、窮屈な思いをさせてしまって」",
+          "face": "assets/faces/inlay/inlay_ser.jpg"
         },
         {
           "type": "narration",
@@ -108,13 +115,15 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "nrm",
-          "text": "「……やっと出られた。インレイ、次はもう少し広くしてくれ」"
+          "text": "「……やっと出られた。インレイ、次はもう少し広くしてくれ」",
+          "face": "assets/faces/shaobin/shaobin_nrm.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「コレクションルームは、広さよりも美しさですのよ」"
+          "text": "「コレクションルームは、広さよりも美しさですのよ」",
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "narration",
@@ -124,7 +133,8 @@
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「この店の鍵、安物だね。私にかかれば、閉まってる意味がないよ」"
+          "text": "「この店の鍵、安物だね。私にかかれば、閉まってる意味がないよ」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -134,13 +144,15 @@
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
-          "text": "「……水。ある？」"
+          "text": "「……水。ある？」",
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「あるわよ。よく頑張ったわね」"
+          "text": "「あるわよ。よく頑張ったわね」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -150,7 +162,8 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「ふん。拠点としては悪くない。だが、お前たち、油断するなよ。ここは敵地の真ん中だ」"
+          "text": "「ふん。拠点としては悪くない。だが、お前たち、油断するなよ。ここは敵地の真ん中だ」",
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "narration",
@@ -160,31 +173,36 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「ティティに運ばれる間、ずっと箱の中だった。外の空気は久しぶりだ」"
+          "text": "「ティティに運ばれる間、ずっと箱の中だった。外の空気は久しぶりだ」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
-          "text": "「私は楽しかったよ。閉ざされた箱の中って、開けたくなるでしょう？」"
+          "text": "「私は楽しかったよ。閉ざされた箱の中って、開けたくなるでしょう？」",
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「お前は少し黙れ、さとり。……インレイ、店の裏口と逃走経路を確認しろ。万一のとき、箱へ戻るだけでは足りん」"
+          "text": "「お前は少し黙れ、さとり。……インレイ、店の裏口と逃走経路を確認しろ。万一のとき、箱へ戻るだけでは足りん」",
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "ser",
-          "text": "「承知いたしました。裏通りへ抜ける扉がございます。鍵は、さとりさんにお願いいたしますわ」"
+          "text": "「承知いたしました。裏通りへ抜ける扉がございます。鍵は、さとりさんにお願いいたしますわ」",
+          "face": "assets/faces/inlay/inlay_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "sad",
-          "text": "「……外、眩しい」"
+          "text": "「……外、眩しい」",
+          "face": "assets/faces/danakil/danakil_sad.jpg"
         },
         {
           "type": "narration",
@@ -205,13 +223,15 @@
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「ティティは大丈夫なのか。あの夜、撃った相手は無事だったみたいだけど」"
+          "text": "「ティティは大丈夫なのか。あの夜、撃った相手は無事だったみたいだけど」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「大丈夫よ。あの子は運び屋として一流だもの。それに、撃たれた側も、頬を掠めただけでしょう」"
+          "text": "「大丈夫よ。あの子は運び屋として一流だもの。それに、撃たれた側も、頬を掠めただけでしょう」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -221,19 +241,22 @@
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
-          "text": "「お前ら、感傷に浸っている暇はないぞ。この街の結界の要と、《カタバネ様の力》とやらを押さえなければ、私たちに明日はない」"
+          "text": "「お前ら、感傷に浸っている暇はないぞ。この街の結界の要と、《カタバネ様の力》とやらを押さえなければ、私たちに明日はない」",
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "smi",
-          "text": "「分かってるよ。閉ざされたものは、こじ開ければいい。結界だろうと、人の口だろうとね」"
+          "text": "「分かってるよ。閉ざされたものは、こじ開ければいい。結界だろうと、人の口だろうとね」",
+          "face": "assets/faces/satori/satori_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "thk",
-          "text": "「とはいえ、焦って目立てば元も子もありませんわ。まずはこの店を、街に馴染ませることからです」"
+          "text": "「とはいえ、焦って目立てば元も子もありませんわ。まずはこの店を、街に馴染ませることからです」",
+          "face": "assets/faces/inlay/inlay_thk.jpg"
         },
         {
           "type": "narration",
@@ -243,37 +266,43 @@
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「ええ。まずは日常に溶け込むこと。学校へも行くし、店も開ける。――この街の人たちに、私たちを“当たり前”だと思わせるの」"
+          "text": "「ええ。まずは日常に溶け込むこと。学校へも行くし、店も開ける。――この街の人たちに、私たちを“当たり前”だと思わせるの」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "blk",
-          "text": "「……当たり前、か」"
+          "text": "「……当たり前、か」",
+          "face": "assets/faces/shaobin/shaobin_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
-          "text": "「紹彬と私は、明日から学校へ行くわ。文乃という子が通っている学校へ」"
+          "text": "「紹彬と私は、明日から学校へ行くわ。文乃という子が通っている学校へ」",
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
-          "text": "「あの夜、ティティが撃った相手か」"
+          "text": "「あの夜、ティティが撃った相手か」",
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
-          "text": "「ええ。頬に傷を負ったはずよ。顔を見れば、すぐに分かるわ」"
+          "text": "「ええ。頬に傷を負ったはずよ。顔を見れば、すぐに分かるわ」",
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
-          "text": "「いいだろう。お前たちは日常に溶け込め。私はこの街のAvesの情報を集める。使える異能があれば、見逃すな」"
+          "text": "「いいだろう。お前たちは日常に溶け込め。私はこの街のAvesの情報を集める。使える異能があれば、見逃すな」",
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "narration",
@@ -283,19 +312,22 @@
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「私は店を開けますわ。古物店なら、誰が訪ねてきても不自然ではありませんもの」"
+          "text": "「私は店を開けますわ。古物店なら、誰が訪ねてきても不自然ではありませんもの」",
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "smi",
-          "text": "「じゃあ私は、街の鍵という鍵を確かめてくるね」"
+          "text": "「じゃあ私は、街の鍵という鍵を確かめてくるね」",
+          "face": "assets/faces/satori/satori_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "ser",
-          "text": "「目立たない範囲でね、さとり」"
+          "text": "「目立たない範囲でね、さとり」",
+          "face": "assets/faces/pedrona/pedrona_ser.jpg"
         },
         {
           "type": "narration",
@@ -309,19 +341,22 @@
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
-          "text": "「明日は開店ですわ。どなたか、青い掘り出し物を持ってきてくださらないかしら」"
+          "text": "「明日は開店ですわ。どなたか、青い掘り出し物を持ってきてくださらないかしら」",
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "nrm",
-          "text": "「仕事を忘れるなよ、インレイ」"
+          "text": "「仕事を忘れるなよ、インレイ」",
+          "face": "assets/faces/shaobin/shaobin_nrm.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "grin",
-          "text": "「忘れておりませんわ。蒐集と任務は、私の中では同じ棚に並んでおりますの」"
+          "text": "「忘れておりませんわ。蒐集と任務は、私の中では同じ棚に並んでおりますの」",
+          "face": "assets/faces/inlay/inlay_grin.jpg"
         },
         {
           "type": "narration",
