@@ -79,7 +79,7 @@ main { width: 100%; padding: 125px 30px 90px; }
 .book-spine.pattern-3 { background-image: repeating-linear-gradient(135deg,transparent 0 7px,rgba(238,216,175,.1) 7px 8px,transparent 8px 15px),linear-gradient(180deg,rgba(238,216,175,.14),transparent 18%,transparent 82%,rgba(238,216,175,.14)); }
 .book-spine.pattern-4 { background-image: radial-gradient(ellipse at 50% 50%,transparent 0 34%,rgba(238,216,175,.16) 35% 37%,transparent 38%),repeating-linear-gradient(90deg,transparent 0 6px,rgba(0,0,0,.08) 6px 7px); }
 .book-spine.pattern-5 { background-image: linear-gradient(180deg,rgba(238,216,175,.2) 0 5%,transparent 5% 12%,rgba(238,216,175,.14) 12% 14%,transparent 14% 86%,rgba(238,216,175,.14) 86% 88%,transparent 88% 95%,rgba(238,216,175,.2) 95%); }
-.spine-title.is-long { font-size: clamp(9px,.9vw,11px); letter-spacing: .02em; }
+.spine-title.is-long { font-size: clamp(8px,.8vw,10px); letter-spacing: 0; line-height: 1.12; }
 .shelf-help { padding: 12px 8px 5px; text-align: center; font-family: Georgia,serif; font-size: 10px; letter-spacing: .14em; color: rgba(231,208,171,.55); }
 
 /* ========================================
@@ -130,7 +130,9 @@ footer { padding: 28px 20px; text-align: center; font-size: 10px; letter-spacing
     .book-spine { padding: 8px 1px 6px; gap: 4px; }
     .spine-number { font-size: 8px; }
     .spine-title { max-height: 78px; font-size: 9px; letter-spacing: .02em; }
-    .spine-title.is-long { font-size: 7.5px; }
+    .spine-title.is-long { font-size: 6.8px; max-height: 64px; }
+    .book-spine:has(.spine-title.is-long) { padding-top: 6px; padding-bottom: 5px; gap: 3px; }
+    .book-spine:has(.spine-title.is-long) .spine-mark { width: 12px; height: 12px; font-size: 6px; }
     .spine-mark { font-size: 7px; }
     .shelf-help { font-size: 9px; }
     .book-detail { padding: 22px 14px; }
@@ -203,6 +205,6 @@ menuToggle.addEventListener('click', () => {
 });
 
 </script>
-<script type="module" src="js/novel-shelf.js?v=20261231e"></script>
+<script type="module" src="js/novel-shelf.js?v=20261231f"></script>
 </body>
 </html>

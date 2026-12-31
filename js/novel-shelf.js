@@ -300,7 +300,7 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
             number.className = 'spine-number';
             number.textContent = String(book.number).padStart(2, '0');
             const title = document.createElement('span');
-            title.className = 'spine-title' + (book.title.length > 6 ? ' is-long' : '');
+            title.className = 'spine-title' + (book.title.length > 5 ? ' is-long' : '');
             title.textContent = book.title;
             const mark = document.createElement('span');
             mark.className = 'spine-mark';
