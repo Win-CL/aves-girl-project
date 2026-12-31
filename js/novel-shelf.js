@@ -198,28 +198,29 @@ books.forEach((book) => {
 });
 
 
-/* 本棚画像（16:9）に対するクリック領域。座標は画像全体に対する割合（%）。 */
-const hotspotPositions = [
-    { x: 8.8, y: 13.0, w: 7.4, h: 34.2 },
-    { x: 17.2, y: 13.0, w: 7.5, h: 34.2 },
-    { x: 25.8, y: 13.0, w: 7.3, h: 34.2 },
-    { x: 34.1, y: 13.0, w: 7.3, h: 34.2 },
-    { x: 42.2, y: 13.0, w: 7.2, h: 34.2 },
-    { x: 50.6, y: 13.0, w: 6.8, h: 34.2 },
-    { x: 58.1, y: 13.0, w: 7.1, h: 34.2 },
-    { x: 66.1, y: 13.0, w: 7.2, h: 34.2 },
-    { x: 74.2, y: 13.0, w: 7.1, h: 34.2 },
-    { x: 82.7, y: 13.0, w: 7.0, h: 34.2 },
-    { x: 8.8, y: 52.0, w: 7.4, h: 36.0 },
-    { x: 17.2, y: 52.0, w: 7.5, h: 36.0 },
-    { x: 25.8, y: 52.0, w: 7.3, h: 36.0 },
-    { x: 34.1, y: 52.0, w: 7.3, h: 36.0 },
-    { x: 42.2, y: 52.0, w: 7.2, h: 36.0 },
-    { x: 50.6, y: 52.0, w: 6.8, h: 36.0 },
-    { x: 58.1, y: 52.0, w: 7.1, h: 36.0 },
-    { x: 66.1, y: 52.0, w: 7.2, h: 36.0 },
-    { x: 74.2, y: 52.0, w: 7.1, h: 36.0 },
-    { x: 82.7, y: 52.0, w: 7.0, h: 36.0 }
+/* 10冊 x 4段 = 40冊分の棚。話数がある場所にだけ本を置く。 */
+const shelfCapacity = 40;
+const spineStyles = [
+    { width: 88, height: 96, color: '#51364f' },
+    { width: 72, height: 88, color: '#31546b' },
+    { width: 94, height: 100, color: '#263d63' },
+    { width: 78, height: 91, color: '#6d3b32' },
+    { width: 84, height: 94, color: '#75502e' },
+    { width: 68, height: 86, color: '#40513a' },
+    { width: 92, height: 98, color: '#713f55' },
+    { width: 76, height: 90, color: '#51416f' },
+    { width: 86, height: 95, color: '#6b5a2e' },
+    { width: 70, height: 87, color: '#354f4a' },
+    { width: 90, height: 97, color: '#7a4636' },
+    { width: 74, height: 89, color: '#3d4d73' },
+    { width: 82, height: 93, color: '#5d3550' },
+    { width: 96, height: 100, color: '#684126' },
+    { width: 69, height: 85, color: '#465c35' },
+    { width: 87, height: 94, color: '#70424d' },
+    { width: 79, height: 92, color: '#2f5a63' },
+    { width: 93, height: 99, color: '#5a4630' },
+    { width: 73, height: 88, color: '#4c3a68' },
+    { width: 85, height: 96, color: '#63383a' }
 ];
 
 const bookHotspots = document.getElementById('bookHotspots');
@@ -242,7 +243,7 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
         if (!nextBook) return;
         selectedBook = nextBook;
 
-        document.querySelectorAll('.book-hotspot').forEach(button => {
+        document.querySelectorAll('.book-spine').forEach(button => {
             const active = Number(button.dataset.bookNumber) === number;
             button.classList.toggle('is-selected', active);
             button.setAttribute('aria-pressed', String(active));
@@ -278,23 +279,41 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
         readStatus.textContent = selectedBook.number === 1 ? '本文掲載中' : '詳細あらすじ掲載中';
     }
 
-    books.forEach((book, index) => {
-        const position = hotspotPositions[index];
-        if (!position) return;
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'book-hotspot';
-        button.dataset.bookNumber = book.number;
-        button.setAttribute('aria-label', '第' + book.number + '話「' + book.title + '」を選択');
-        button.setAttribute('aria-pressed', 'false');
-        button.title = '第' + book.number + '話「' + book.title + '」';
-        button.style.left = position.x + '%';
-        button.style.top = position.y + '%';
-        button.style.width = position.w + '%';
-        button.style.height = position.h + '%';
-        button.addEventListener('click', () => selectBook(book.number));
-        bookHotspots.appendChild(button);
-    });
+    for (let slotIndex = 0; slotIndex < shelfCapacity; slotIndex += 1) {
+        const slot = document.createElement('div');
+        slot.className = 'shelf-slot';
+        const book = books[slotIndex];
+
+        if (book) {
+            const style = spineStyles[slotIndex % spineStyles.length];
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'book-spine pattern-' + (slotIndex % 6);
+            button.dataset.bookNumber = book.number;
+            button.setAttribute('aria-label', '第' + book.number + '話「' + book.title + '」を選択');
+            button.setAttribute('aria-pressed', 'false');
+            button.title = '第' + book.number + '話「' + book.title + '」';
+            button.style.height = style.height + '%';
+            button.style.backgroundColor = style.color;
+
+            const number = document.createElement('span');
+            number.className = 'spine-number';
+            number.textContent = String(book.number).padStart(2, '0');
+            const title = document.createElement('span');
+            title.className = 'spine-title' + (book.title.length > 5 ? ' is-long' : '');
+            title.textContent = book.title;
+            const mark = document.createElement('span');
+            mark.className = 'spine-mark';
+            mark.textContent = '✦';
+            button.append(number, title, mark);
+            button.addEventListener('click', () => selectBook(book.number));
+            slot.appendChild(button);
+        } else {
+            slot.setAttribute('aria-hidden', 'true');
+        }
+
+        bookHotspots.appendChild(slot);
+    }
 
     readButton.addEventListener('click', () => {
         if (selectedBook && selectedBook.reader) {
@@ -305,10 +324,3 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
     selectBook(1);
 }
 
-const shelfImage = document.getElementById('shelfImage');
-if (shelfImage) {
-    shelfImage.addEventListener('error', () => {
-        const shelfStage = document.getElementById('shelfStage');
-        if (shelfStage) shelfStage.style.background = '#24180f';
-    });
-}
