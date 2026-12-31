@@ -1,4 +1,4 @@
-import { episodes, tocPath } from "./episodes.js";
+import { episodes, tocPath } from "./episodes.js?v=20261231";
 import { tipsData } from "./tips-data.js";
 
 const $ = (selector) => document.querySelector(selector);
