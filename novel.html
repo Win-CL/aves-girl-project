@@ -5,6 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NOVEL ARCHIVE | AVES GIRL PROJECT</title>
 <meta name="description" content="AVES GIRL PROJECTの物語を収めた書庫。">
+<link rel="canonical" href="https://win-cl.github.io/aves-girl-project/novel.html">
+<link rel="icon" type="image/png" href="images/mitsuro_face01.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AVES GIRL PROJECT">
+<meta property="og:title" content="NOVEL ARCHIVE | AVES GIRL PROJECT">
+<meta property="og:description" content="AVES GIRL PROJECTの物語を収めた書庫。">
+<meta property="og:url" content="https://win-cl.github.io/aves-girl-project/novel.html">
+<meta property="og:image" content="https://win-cl.github.io/aves-girl-project/assets/backgrounds/novel_shelf.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NOVEL ARCHIVE | AVES GIRL PROJECT">
+<meta name="twitter:description" content="AVES GIRL PROJECTの物語を収めた書庫。">
+<meta name="twitter:image" content="https://win-cl.github.io/aves-girl-project/assets/backgrounds/novel_shelf.webp">
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
@@ -36,12 +48,12 @@ main { width: 100%; padding: 125px 30px 90px; }
 /* ========================================
    ARCHIVE LAYOUT
 ======================================== */
-.archive-layout { width: min(1600px,100%); min-height: 650px; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: minmax(0,2fr) minmax(290px,.98fr); gap: 16px; background: linear-gradient(135deg,rgba(129,91,52,.18),transparent 35%),#17110d; border: 1px solid rgba(201,165,111,.62); box-shadow: inset 0 0 0 5px rgba(91,61,35,.75),inset 0 0 35px rgba(0,0,0,.75),0 22px 60px rgba(0,0,0,.35); }
+.archive-layout { width: min(1600px,100%); align-items: start; margin: 0 auto; padding: 16px; display: grid; grid-template-columns: minmax(0,2fr) minmax(290px,.98fr); gap: 16px; background: linear-gradient(135deg,rgba(129,91,52,.18),transparent 35%),#17110d; border: 1px solid rgba(201,165,111,.62); box-shadow: inset 0 0 0 5px rgba(91,61,35,.75),inset 0 0 35px rgba(0,0,0,.75),0 22px 60px rgba(0,0,0,.35); }
 
 /* ========================================
    IMAGE BOOKSHELF / CLICK AREAS
 ======================================== */
-.bookshelf { min-width: 0; padding: 6px; display: flex; align-items: center; background: #24180f; border: 1px solid rgba(193,151,96,.3); box-shadow: inset 0 0 25px rgba(0,0,0,.55); }
+.bookshelf { min-width: 0; padding: 6px; display: flex; flex-direction: column; justify-content: flex-start; background: #24180f; border: 1px solid rgba(193,151,96,.3); box-shadow: inset 0 0 25px rgba(0,0,0,.55); }
 .bookshelf-scroll { width: 100%; overflow: hidden; }
 .shelf-stage { position: relative; width: 100%; aspect-ratio: 16/9; overflow: hidden; background: radial-gradient(ellipse at center,#5c4029,#21160f 75%); }
 .shelf-stage img { display: block; width: 100%; height: 100%; object-fit: contain; }
@@ -57,7 +69,7 @@ main { width: 100%; padding: 125px 30px 90px; }
 .book-detail { min-width: 0; padding: 22px 18px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; background: radial-gradient(ellipse at 50% 20%,rgba(134,99,57,.2),transparent 65%),#100d0b; border: 1px solid rgba(201,165,111,.3); }
 .detail-label { margin-bottom: 16px; font-family: Georgia,serif; font-size: 11px; letter-spacing: .2em; color: #c6ad7e; }
 .book-cover { position: relative; width: min(100%,285px); aspect-ratio: 2/3; padding: 19px; display: flex; flex-direction: column; align-items: center; justify-content: space-between; overflow: hidden; text-align: center; color: #e8d8b9; background: radial-gradient(ellipse at 50% 40%,rgba(178,143,87,.3),transparent 52%),linear-gradient(145deg,#593d2a,#211813 65%,#49301e); border: 1px solid rgba(220,188,137,.58); box-shadow: inset 0 0 0 5px rgba(218,185,132,.1),inset 0 0 0 7px rgba(218,185,132,.24),0 13px 25px rgba(0,0,0,.45); }
-.book-cover-image { position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; object-fit: contain; object-position: center; background: #100d0b; }
+.book-cover-image { position: absolute; inset: 0; z-index: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: center; background: #100d0b; }
 .book-cover-image[hidden], .book-cover-fallback[hidden] { display: none; }
 .book-cover-fallback { position: relative; z-index: 1; width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: space-between; }
 .book-cover::before { content: ""; position: absolute; inset: 12px; border: 1px solid rgba(232,216,185,.34); pointer-events: none; }
@@ -124,11 +136,11 @@ footer { padding: 28px 20px; text-align: center; font-size: 10px; letter-spacing
         <div class="bookshelf">
             <div class="bookshelf-scroll">
                 <div class="shelf-stage" id="shelfStage">
-                    <img src="assets/backgrounds/novel_shelf.webp" alt="AVES GIRL PROJECTの物語を収めた書庫の本棚" id="shelfImage">
+                    <img src="assets/backgrounds/novel_shelf.webp" alt="AVES GIRL PROJECTの物語を収めた書庫の本棚" id="shelfImage" decoding="async" fetchpriority="high">
                     <div id="bookHotspots" aria-label="本棚の各巻"></div>
                 </div>
             </div>
-            <p class="shelf-help">背表紙を選択すると、右側に各話の表紙とあらすじが表示されます。</p>
+            <p class="shelf-help">背表紙を選択すると、各話の表紙とあらすじが表示されます。</p>
         </div>
         <aside class="book-detail" aria-live="polite">
             <p class="detail-label">SELECTED BOOK</p>
@@ -139,14 +151,14 @@ footer { padding: 28px 20px; text-align: center; font-size: 10px; letter-spacing
                     <span class="book-number-badge" id="bookNumberBadge">01</span>
                     <div class="book-cover-center">
                         <p class="book-cover-mark">✦</p>
-                        <p class="book-cover-title" id="coverTitle">タイトル未定</p>
+                        <p class="book-cover-title" id="coverTitle">侵入者</p>
                         <p class="book-cover-subtitle" id="coverSubtitle">CHAPTER 01</p>
                     </div>
                     <p class="book-cover-bottom">AVES GIRL PROJECT</p>
                 </div>
             </div>
-            <h2 class="book-detail-title" id="bookDetailTitle">第一話　タイトル未定</h2>
-            <p class="book-detail-description" id="bookDescription">作品のあらすじは、プロット確定後に掲載します。</p>
+            <h2 class="book-detail-title" id="bookDetailTitle">第一話　侵入者</h2>
+            <p class="book-detail-description" id="bookDescription">夜の森で侵入者を撃退していた文乃の前に、姿の見えない襲撃者が現れる。</p>
             <button class="read-button" id="readButton" type="button" disabled>READ</button>
             <p class="read-status" id="readStatus">本文公開準備中</p>
         </aside>

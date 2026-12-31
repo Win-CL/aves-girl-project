@@ -1,6 +1,6 @@
 {
-  "title": "森に響く声",
-  "subtitle": "THE ECHO IN THE WOODS",
+  "title": "日常",
+  "subtitle": "CHAPTER 02",
   "scenes": [
     {
       "id": "ep02-scene01",
@@ -9,18 +9,23 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "第二話のサンプル本文。episode-02.json の内容だけを差し替えれば、読書画面のHTMLはそのまま使える。"
-        },
-        {
-          "type": "dialogue",
-          "speaker": "鳴無 文乃",
-          "face": "assets/faces/fumino_nrm.png",
-          "tip": "fumino",
-          "text": "「前の話から続けて読めるか、ここで確かめてみて」"
+          "text": "　作戦を終えて司令部に戻った文乃は、センサーに映った侵入者が二人だったと知る。"
         },
         {
           "type": "narration",
-          "text": "このシーンではBGMを無音にする設定例として、bgmにnullを指定している。"
+          "text": "　串木野依澄は、片方を透明化の異能を持つ運び屋ティティ・ラキウェヒだろうと推測するが、もう一人の正体も目的も分からない。"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は日常生活に戻りながら警戒を続けるよう命じられ、学園ではライミィや嘉冠珠月先生と交流する。"
+        },
+        {
+          "type": "narration",
+          "text": "　授業では、カタバネ市の周囲を囲む謎の空間、点在するコロニー、空間を越えて人が移動する可能性について説明を受ける。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、詳細あらすじを掲載しています。"
         }
       ]
     }

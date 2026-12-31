@@ -4,7 +4,20 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111218">
-  <title>小説リーダー | Aves Girl Project</title>
+  <title>小説リーダー | AVES GIRL PROJECT</title>
+  <meta name="description" content="AVES GIRL PROJECTの小説リーダー。">
+  <link rel="canonical" href="https://win-cl.github.io/aves-girl-project/reader.html">
+  <link rel="icon" type="image/png" href="images/mitsuro_face01.png">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AVES GIRL PROJECT">
+  <meta property="og:title" content="小説リーダー | AVES GIRL PROJECT">
+  <meta property="og:description" content="AVES GIRL PROJECTの小説リーダー。">
+  <meta property="og:url" content="https://win-cl.github.io/aves-girl-project/reader.html">
+  <meta property="og:image" content="https://win-cl.github.io/aves-girl-project/assets/backgrounds/novelbg_01.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="小説リーダー | AVES GIRL PROJECT">
+  <meta name="twitter:description" content="AVES GIRL PROJECTの小説リーダー。">
+  <meta name="twitter:image" content="https://win-cl.github.io/aves-girl-project/assets/backgrounds/novelbg_01.png">
   <link rel="stylesheet" href="css/reader.css">
   <link rel="stylesheet" href="css/reader-scroll-fix.css">
   <script type="module" src="js/reader.js"></script>
@@ -35,10 +48,10 @@
           </select>
         </label>
         <div class="audio-controls">
-          <button id="bgmToggle" class="control-button" type="button" aria-pressed="false">♫ BGM OFF</button>
+          <button id="bgmToggle" class="control-button" type="button" aria-pressed="false" disabled title="BGMは準備中です">♫ BGM準備中</button>
           <label class="volume-control" for="bgmVolume">
             <span>音量</span>
-            <input id="bgmVolume" type="range" min="0" max="100" value="35" aria-label="BGM音量">
+            <input id="bgmVolume" type="range" min="0" max="100" value="35" aria-label="BGM音量" disabled>
             <output id="bgmVolumeValue" for="bgmVolume">35%</output>
           </label>
         </div>
