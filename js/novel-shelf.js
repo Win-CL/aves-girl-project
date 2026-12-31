@@ -293,7 +293,6 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
             button.setAttribute('aria-label', '第' + book.number + '話「' + book.title + '」を選択');
             button.setAttribute('aria-pressed', 'false');
             button.title = '第' + book.number + '話「' + book.title + '」';
-            button.style.width = style.width + '%';
             button.style.height = style.height + '%';
             button.style.backgroundColor = style.color;
 
@@ -301,7 +300,7 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
             number.className = 'spine-number';
             number.textContent = String(book.number).padStart(2, '0');
             const title = document.createElement('span');
-            title.className = 'spine-title';
+            title.className = 'spine-title' + (book.title.length > 6 ? ' is-long' : '');
             title.textContent = book.title;
             const mark = document.createElement('span');
             mark.className = 'spine-mark';
