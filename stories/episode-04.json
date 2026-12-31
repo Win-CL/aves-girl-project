@@ -9,23 +9,407 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　ペドローナと青紹彬が文乃の通う高校へ編入してくる。"
+          "text": "　朝の教室は、編入生の噂でざわついていた。担任が扉を開け、二人の少女を連れて入ってくる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "担任",
+          "expression": "smi",
+          "text": "「今日からこのクラスに加わる、ペドローナ・ジェスターさんと青紹彬さんです。正式な手続きを経て、他のコロニーから来てくれました」"
         },
         {
           "type": "narration",
-          "text": "　文乃はティティの手引きで侵入してきた者たちではないかと疑うが、ペドローナは正式な手続きで編入したと説明する。"
+          "text": "　ペドローナが、にこやかに一礼した。その笑顔には、人を安心させる力があった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「ペドローナ・ジェスターです。正式な手続きで、この街へ来ました。皆さん、仲良くしてくださいね」"
         },
         {
           "type": "narration",
-          "text": "　それは嘘だが、ペドローナの異能によって嘘と見抜くことはできない。"
+          "text": "　クラスメイトたちが、自然に拍手をした。手続きが正式であることに、誰も疑問を持たない。私も、そうだった。問題があるはずがない、と当たり前のように思えた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "青 紹彬",
+          "expression": "blk",
+          "text": "「青紹彬。よろしく」"
         },
         {
           "type": "narration",
-          "text": "　ペドローナは文乃の頬に貼られた絆創膏を見て、ティティが付けた傷ではないかと考え、探りを入れる。"
+          "text": "　紹彬は短く名乗り、深い青の髪を揺らして空席へ向かった。瞳は青に、橙のバツ印。その視線が一瞬、私の頬を掠めた気がした。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「ふみのん、編入生だって。しかも二人とも美人さん。ライバル出現かもよ？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「何のライバルよ」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　休み時間になる前から、クラスメイトたちの質問が飛んだ。どこから来たのか、この街は初めてか、好きな食べ物は何か。ペドローナは一つ一つ、笑顔で答えていく。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「遠くのコロニーから来ました。正式な手続きで入ったので、皆さんと同じように学校へ通えますよ」"
+        },
+        {
+          "type": "narration",
+          "text": "　その説明に、誰も引っかからなかった。私も同じだ。手続きは正式なのだろう、と自然に思えた。違和感は、そこにはなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "grin",
+          "text": "「紹彬さんは、何か部活とか入るの？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "青 紹彬",
+          "expression": "blk",
+          "text": "「……考えてない」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「そっか。じゃあ放課後、商店街案内するよ。美味しいクレープ屋さんがあるんだ」"
+        },
+        {
+          "type": "narration",
+          "text": "　紹彬は一瞬だけ目を伏せ、それから小さく頷いた。その仕草は、普通の編入生のものだった。だからこそ、私の胸の棘は抜けなかった。"
+        },
+        {
+          "type": "narration",
+          "text": "　笑って流した。けれど、胸の奥に小さな棘が残っていた。手続きへの疑いではない。もっと別の、言葉にならない違和感だった。"
+        }
+      ]
+    },
+    {
+      "id": "ep04-scene02",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　休み時間。ペドローナはあっという間にクラスに溶け込み、紹彬は窓際の席で静かに本を開いていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「鳴無さん、でしたよね。その頬の絆創膏、どうしたんですか？」"
+        },
+        {
+          "type": "narration",
+          "text": "　声をかけられ、私は顔を上げた。ペドローナの視線は、私の頬に真っ直ぐ注がれている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「ちょっと、ぶつけただけ」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "grin",
+          "text": "「あら、そうなんですか。――痛そうですね。何かに、掠めたみたいな傷」"
+        },
+        {
+          "type": "narration",
+          "text": "　心臓が、跳ねた。掠めた。その言葉の選び方が、あまりにも的確だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sur",
+          "text": "「え、ふみのん、傷なの？　転んだんじゃないの？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「大したことない。もう治りかけてる」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィの心配を遮るように言い、ペドローナへ向き直る。彼女は既に、にこやかな笑顔に戻っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「ごめんなさい、詮索しすぎましたね。早く治るといいですね」"
+        },
+        {
+          "type": "narration",
+          "text": "　詮索。そう言われれば、ただの心配にしか聞こえない。けれど私の頬の傷は、姿の見えない狙撃手によるものだ。ティティ・ラキウェヒの仕業だと知る者は、この街にいるはずがなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "青 紹彬",
+          "expression": "ser",
+          "text": "「ペドローナ、行き過ぎ」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「はーい。紹彬は心配性ね」"
+        },
+        {
+          "type": "narration",
+          "text": "　昼休み。ライミィは早速、ペドローナと紹彬を誘って机を寄せた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「ねえねえ、二人ともお弁当？　学食も美味しいよ。ふみのんはいつも早食いだけど」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「余計な情報」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「鳴無さんは、食べるのも速いんですね。運動が得意なんですか？」"
+        },
+        {
+          "type": "narration",
+          "text": "　何気ない質問だった。けれど、ペドローナの視線は私の手元と頬を、交互に確かめているように見えた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「普通だと思う」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "青 紹彬",
+          "expression": "ser",
+          "text": "「ペドローナ、食べないと昼休みが終わる」"
+        },
+        {
+          "type": "narration",
+          "text": "　紹彬が静かに促し、ペドローナは笑って箸を取った。二人の間には、長く一緒にいる者同士の空気があった。編入したばかりの二人、という説明とは、少しだけ噛み合わない気がした。"
+        },
+        {
+          "type": "narration",
+          "text": "　放課後、ライミィはペドローナと紹彬に、校内の案内を買って出た。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「図書室はこっち。珠月先生がよくいるよ。あと、購買のパンは争奪戦だから覚悟して」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ペドローナ・ジェスター",
+          "expression": "smi",
+          "text": "「ライミィさんは、案内が上手ですね」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "grin",
+          "text": "「任せて。ふみのんのことも、だいたい分かるよ。今は眠い顔してる」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「当たってるのが悔しい」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　笑い声が廊下に響いた。編入生二人は、もうクラスの一部になりつつあった。その自然さが、私にはかえって不自然に思えた。"
+        },
+        {
+          "type": "narration",
+          "text": "　紹彬が静かに制し、ペドローナは肩をすくめて離れていった。二人の息の合った様子が、かえって私の違和感を強くした。"
+        }
+      ]
+    },
+    {
+      "id": "ep04-scene03",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　放課後。帰り道の途中、私は光路に電話をかけた。日常の時間なら、名前を呼んでも構わない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「お疲れさまです、先輩。学校はどうでした？」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「光路、今日、編入生が二人来た。ペドローナ・ジェスターと、青紹彬」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　受話器の向こうで、キーボードを叩く音がした。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「編入生、ですか。照会してみるっス。……手続きの記録は、ちゃんとあるみたいですね」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「うん。そこは問題ないと思う。ただ――」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　言葉を選んだ。疑いではない。証拠もない。ただ、ペドローナが私の頬を見たときの、あの目の動きが忘れられなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「私の絆創膏を見て、『掠めたみたいな傷』って言った。偶然かもしれないけど」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「……偶然で済ませるには、言葉が鋭いっスね。記録の方は、引き続き確認します」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "narration",
+          "text": "　光路の声から、ふざけた調子が消えていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「先輩は、無理に探りを入れなくて大丈夫ですよ。日常に戻りながら警戒、でしたから」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「分かってる。……そっちも、無理しないで」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　帰り道、商店街の角でペドローナと紹彬を見かけた。二人は古物店らしき店の前で立ち止まり、何かを話していた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "（あの店……前は空き店舗だったはず）",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　声をかける理由はなかった。私はそのまま通り過ぎ、角を曲がってから、光路へ電話をかけた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「先輩、今日は銭湯の誘いじゃないですよ。……って、私から言い出すのも変っスね」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「本題に入って」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、その古物店のことも調べてみるっス。最近開いた店なら、記録が残ってるはずです」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「お願い。……でも、無理はしないで」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　光路は、ふっと笑った気配がした。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「先輩に心配されると、頑張れちゃうっスね」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "narration",
+          "text": "　電話を切る。夕方の街は穏やかで、編入生二人の姿はもう見えなかった。違和感の正体は、まだ掴めていない。けれど、頬の絆創膏の下が、また疼いた。"
+        },
+        {
+          "type": "narration",
+          "text": "　違和感は、証拠にはならない。けれど、森で生き残ってきた私の勘は、そう簡単には消えてくれなかった。明日からも、二人の様子を見ていこうと思う。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }

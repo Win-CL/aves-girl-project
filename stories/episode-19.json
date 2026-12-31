@@ -9,23 +9,361 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　脱水症状の危険域を脱した文乃は、すぐにでもライミィを助けに行きたいが、彼女を攫ったイヴたちの居場所は分からない。"
+          "text": "　鳴無文乃が目を覚ましたのは、救護室の白い天井の下だった。"
         },
         {
           "type": "narration",
-          "text": "　そこへ摩耶から《カタバネ様の力》が届けられ、文乃の異能が一時的に覚醒する。"
+          "text": "　体中が重い。喉が渇いて、舌が張りつく。《D・D》の異能で水分を奪われ、倒れてから、どれだけの時間が経ったのだろう。文乃はゆっくりと上体を起こし、自分の手を見つめた。指先は、もう震えていない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino",
+          "text": "「……生きてる」"
         },
         {
           "type": "narration",
-          "text": "　条件付きの瞬間移動だった能力は、行きたい場所を思い浮かべて駆け出すだけで、その場所へたどり着けるようになっていた。"
+          "text": "　救護室の窓からは、夕方の光が差し込んでいた。外では捜索が続いているのだろう。時折、廊下を急ぐ足音が聞こえる。文乃は自分の体を確かめるように、指を握っては開いた。脱水の後遺症は残っていない。ツーチムニーズの手当てが効いたのだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino",
+          "text": "「……どれくらい、寝てた」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「丸一日近くっス。その間、司令官が指揮を執って、皆で力を探していました」"
         },
         {
           "type": "narration",
-          "text": "　文乃がライミィを思い浮かべて飛んだ先は、インレイが隠れ家として使っていた宝石箱の中の空間だった。"
+          "text": "　文乃は天井を見上げた。自分が倒れている間に、街は動き続けていた。雪の結界は持ちこたえ、力は摩耶のもとへ逃げ込み、そしてライミィが攫われた。何もかもが、自分不在のまま進んでしまった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「先輩！　目が覚めたんですね。よかった……本当に、よかったっス」"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　ベッドの脇で、光路がほっとしたように肩の力を抜いた。モニターとインカムを抱えたまま、ずっとここにいたのだろう。文乃は小さく息を吐いた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino",
+          "text": "「大げさ。……状況は？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「はい。雪さんの結界は、まだ持ちこたえています。《カタバネ様の力》は摩耶さんの果樹園に逃げ込んで、摩耶さんが保護してくれました。ただ――」"
+        },
+        {
+          "type": "narration",
+          "text": "　光路の声が、そこで淀んだ。文乃は眉を寄せる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "tip": "fumino",
+          "text": "「ただ、何」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「ライミィさんが、攫われました。捜索で手分けしていた隙に。相手はペドローナさんとティティさんとの交換を狙っていると、司令官は見ています」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃の手が、シーツを強く握りしめた。ライミィは、あの日、自分の戦いに巻き込まれてしまったクラスメイトだ。《D・D》と遭遇したときも、そばにいた。攫われた理由が何であれ、放っておけるはずがなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ang",
+          "face": "assets/faces/fumino_ang.png",
+          "tip": "fumino",
+          "text": "「場所は」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「まだ特定できていません。インレイさんの宝石箱の中、という可能性が高いですが、入り口が分からなくて……」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "tip": "fumino",
+          "text": "「……行く」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sur",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「先輩、まだ回復したばかりで――」"
+        },
+        {
+          "type": "narration",
+          "text": "　言いかけて、光路は口をつぐんだ。文乃の目が、もう戦う者の目に戻っていたからだ。止めても無駄だと、長く組んできた後輩には分かっていた。"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃はベッドの縁に腰かけ、足裏で床の冷たさを確かめた。立てる。歩ける。戦えるかどうかは、やってみなければ分からないが、少なくとも体は応えてくれている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "tip": "fumino",
+          "text": "「ライミィは、私が取り戻す」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「……はい。私も、全力で支えます」"
+        }
+      ]
+    },
+    {
+      "id": "ep19-scene02",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　そのとき、救護室の扉が開いた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "smi",
+          "text": "「おお、起きておったか。ちょうどよい」"
+        },
+        {
+          "type": "narration",
+          "text": "　入ってきたのは雨覆摩耶だった。その懐には、小さな影が静かに収まっている。《カタバネ様の力》。摩耶はベッドのそばまで歩み寄り、文乃を見下ろした。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sur",
+          "face": "assets/faces/fumino_sur.png",
+          "tip": "fumino",
+          "text": "「摩耶さん……それは」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "ser",
+          "text": "「本部へ出向く途中でな、ライミィの子が攫われたと聞いた。なら、なおさらじゃ。この子を雪へ帰す前に、やるべきことがある」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「摩耶さん、それは……」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "smi",
+          "text": "「わしが決めたんじゃない。この子が、文乃のところへ行きたがっておる。長く付き合っておれば、それくらい分かる」"
+        },
+        {
+          "type": "narration",
+          "text": "　摩耶の言葉に、嘘はなかった。懐の影は、文乃の声がするたびに小さく震え、そちらへ寄ろうとしている。まるで、待ち望んでいた相手に会えたように。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "ser",
+          "text": "「預かりものじゃ。雪のところへ帰すのが筋じゃろうが、その前に、どうしても届けたい場所があるようでな」"
+        },
+        {
+          "type": "narration",
+          "text": "　摩耶が懐を開くと、小さな影はためらうように揺れ、それから文乃のほうへふわりと漂い寄った。文乃が手を伸ばすと、影はその指先に触れ、温かな光のように掌へ吸い込まれていく。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sur",
+          "face": "assets/faces/fumino_sur.png",
+          "tip": "fumino",
+          "text": "「……！」"
+        },
+        {
+          "type": "narration",
+          "text": "　体の中を、何かが駆け巡った。渇いていた喉が潤うような、凍えていた指先に血が通うような、不思議な感覚。文乃の異能――定めた目標に辿り着く瞬間移動が、内側から押し広げられていく。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sur",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「先輩、数値が……異能の反応が、桁違いに跳ね上がってます」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "grin",
+          "text": "「ほれ見たことか。わしが託したというより、この子が選んだんじゃろう。昔から、気まぐれな友人でな」"
+        },
+        {
+          "type": "narration",
+          "text": "　なぜ自分なのか。文乃には分からなかった。ライミィを救うために必要な力を持っていたからか。摩耶が、託すことで打開できると判断したからか。それとも、力自身が何かを見て、文乃を選んだのか。"
+        },
+        {
+          "type": "narration",
+          "text": "　答えは出ない。けれど、今はそれでよかった。手に入れた力が本物なら、使い道は一つしかない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "tip": "fumino",
+          "text": "「……ありがとう、摩耶さん。必ず、返す」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "雨覆 摩耶",
+          "expression": "smi",
+          "text": "「うむ。友人を、頼んだぞ」"
+        }
+      ]
+    },
+    {
+      "id": "ep19-scene03",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　文乃はベッドを降り、救護室の床に立った。"
+        },
+        {
+          "type": "narration",
+          "text": "　これまでの異能は、視界の中の目標へ跳ぶものだった。だが今は違う。行きたい場所を思い浮かべて、駆け出すだけで辿り着ける。そんな確信が、体の芯に宿っている。"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は一度、救護室の隅へ跳んでみた。思い浮かべた場所へ、駆け出すだけで辿り着く。これまでの瞬間移動とは比べものにならない自由さだった。視界の外でも、知らない場所でも、行きたいと願う場所へ届く。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sur",
+          "face": "assets/faces/fumino_sur.png",
+          "tip": "fumino",
+          "text": "「……すごい」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「先輩、今の動き、センサーでも追いきれませんでした。これなら、宝石箱の中にも届くはずっス」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は拳を握りしめた。力は一時的なものかもしれない。覚醒がいつまで続くかも分からない。だからこそ、今すぐ行かなければならない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「文乃。無理はするな、とは言わん。だが、戻ってこい」"
+        },
+        {
+          "type": "narration",
+          "text": "　扉の向こうから、司令官である串木野依澄の声がした。文乃は振り返らず、小さく頷く。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「先輩、通信は繋げておきます。向こうの状況は、私が拾える範囲で伝えますから」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "tip": "fumino",
+          "text": "「頼む」"
+        },
+        {
+          "type": "narration",
+          "text": "　作戦が始まれば、光路は文乃を「先輩」とだけ呼び、文乃も光路の名前を呼ばない。情報を抜かれないための、いつもの決まりだ。文乃は目を閉じ、ライミィの顔を思い浮かべた。"
+        },
+        {
+          "type": "narration",
+          "text": "　攫われたクラスメイト。ハズレと切り捨てられたかもしれない、声真似の少女。文乃は床を蹴り、一歩を踏み出した。"
+        },
+        {
+          "type": "narration",
+          "text": "　視界が切り替わる。救護室の白い壁が消え、薄暗く、壁も天井も見当たらない空間が広がった。宝石箱の中。インレイ・グリントローヴの異空間に、文乃は辿り着いていた。"
+        },
+        {
+          "type": "narration",
+          "text": "　光路の声が、インカム越しに小さく届いた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro",
+          "text": "「先輩、聞こえますか。通信は繋がっています。無理に返事はしなくて大丈夫っス」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は返事の代わりに、インカムを一度だけ叩いた。了解の合図。光路なら、それで十分に伝わるはずだった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "tip": "fumino",
+          "text": "「……見つけた」"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }

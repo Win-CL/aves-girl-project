@@ -276,7 +276,7 @@ if (!bookHotspots || !bookCoverImage || !bookCoverFallback || !readButton) {
         bookCoverImage.src = coverPath;
 
         readButton.disabled = !selectedBook.reader;
-        readStatus.textContent = selectedBook.number === 1 ? '本文掲載中' : '詳細あらすじ掲載中';
+        readStatus.textContent = selectedBook.number === 1 ? '本文掲載中' : '仮本文掲載中';
     }
 
     for (let slotIndex = 0; slotIndex < shelfCapacity; slotIndex += 1) {

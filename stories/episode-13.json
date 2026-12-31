@@ -9,23 +9,348 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　ティティを撃破して戻ってきた文乃は、《D・D》と邂逅する。"
+          "text": "　神社では結界が乱れ、《カタバネ様の力》が離れたという。文乃の胸には、嫌な予感が渦巻いていた。ティティを倒したばかりだというのに、敵の手はまだ止まっていない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「急ぐよ、ライミィ。神社で何か起きてる」",
+          "tip": "fumino"
         },
         {
           "type": "narration",
-          "text": "　「コーカスレース」という声が響き、文乃は身構えるが、すぐには何も起きない。"
+          "text": "　ティティを撃破し、神社へ戻る道すがらだった。文乃の隣では、鉢合わせして同行することになったライミィ・アバンドールが、落ち着かない様子で周囲を見回していた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sad",
+          "text": "「ねえ文乃、さっきの人、本当に大丈夫なの？　私、なんだか胸騒ぎがするよ」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「大丈夫かどうかは、司令官が判断する。あんたは下がってて」",
+          "tip": "fumino"
         },
         {
           "type": "narration",
-          "text": "　無力化しようと距離を詰めた瞬間、喉の渇き、視界の霞み、吐き気、意識の混濁に襲われ、その場に倒れ伏す。"
+          "text": "　インカムから、光路の声が届いた。作戦中、彼女は文乃の名前を呼ばない。文乃もまた、彼女の名前を呼ばない。情報の漏洩を避けるための、決まり事だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、神社の結界が一時的に乱れました。雪さんは無事だそうですけど、《カタバネ様の力》が離れてしまったらしくて」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sur",
+          "text": "「何だって……」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sur.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「詳しい状況は確認中っス。先輩はそのまま神社へ――待ってください、正面に反応があります」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
         },
         {
           "type": "narration",
-          "text": "　絶体絶命のなか、天から下りてきた笠原トワが、動くと急速に水分を奪われると全員に告げ、文乃を拾い上げて戦線を離脱する。"
+          "text": "　文乃は足を止めた。街灯の下、道の真ん中に一人の少女が立っていた。長く垂れた髪、無表情な顔。こちらを見ているのかいないのか、分からない瞳だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sur",
+          "text": "「誰、あの子……」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「下がって。……あんたが、敵か」",
+          "tip": "fumino"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　少女は答えなかった。ただ、小さく息を吸い、はっきりとした声で言った。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ダナキル・ダインスレイヴ",
+          "expression": "blk",
+          "text": "「コーカスレース」"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィは文乃の袖を、そっと掴んだ。覚えた音を口から自在に発する異能の持ち主だが、今はただの同級生として、怯えた顔をしている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sad",
+          "text": "「私、ついてきてよかったのかな。足手まといになってない？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「なってない。……あんたの声、よく通るから。何かあったら、叫んで」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「うん。任せて。声だけは、自信あるから」"
+        },
+        {
+          "type": "narration",
+          "text": "　その何気ないやりとりが、後の展開を決めることになるとは、このとき誰も思っていなかった。"
+        }
+      ]
+    },
+    {
+      "id": "ep13-scene02",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　文乃は、相手の出方を見極めようとしていた。無表情な少女は、武器も構えていない。だが、その静けさこそが不気味だった。強い異能ほど、派手な動きを必要としないことがある。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「何をした。……答えろ」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ダナキル・ダインスレイヴ",
+          "expression": "blk",
+          "text": "「……」"
+        },
+        {
+          "type": "narration",
+          "text": "　少女は答えなかった。ただ、その場に立ち尽くしている。まるで、自分も動けないかのように。"
+        },
+        {
+          "type": "narration",
+          "text": "　何も起きなかった。少なくとも、目に見える変化は何もなかった。文乃はナイフを構え、距離を詰めようと一歩を踏み出した。"
+        },
+        {
+          "type": "narration",
+          "text": "　その瞬間、喉が焼けるように渇いた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "pai",
+          "text": "「――っ、なに、これ」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　一歩ごとに、身体の水分が奪われていく。口の中が砂漠になり、皮膚がぱりぱりと乾いていく。目も開けていられないほどに乾き、視界が霞んだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sur",
+          "text": "「先輩！？　どうしました、先輩」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "pai",
+          "text": "「動くと……水分が、奪われる」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は膝をついた。異能の範囲は周囲十数メートル。動いた対象から、水分を奪う。それが《D・D》の力だった。対象は指定できない。敵も味方も、そして《D・D》自身も、その範囲で動けば同じ目に遭う。"
+        },
+        {
+          "type": "narration",
+          "text": "　だからこそ、彼女たちは規則を決めていた。異能を使うときは、必ず「コーカスレース」と発声すること。仲間を巻き込まないための、警告だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sad",
+          "text": "「文乃！　文乃、大丈夫！？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "pai",
+          "text": "「来るな……動いたら、あんたも」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィはその場に凍りついた。声だけが震えている。その声を、文乃は遠く聞いていた。喉が渇いて、もう声も出ない。指先が痺れ、意識が遠のいていく。"
+        },
+        {
+          "type": "narration",
+          "text": "　《D・D》もまた、動かずに立っていた。彼女自身の唇も乾き、頬がこけている。自分の異能に、自分も蝕まれているのだ。それでも彼女は、範囲を解かなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ダナキル・ダインスレイヴ",
+          "expression": "ser",
+          "text": "「……まだ」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は這ってでも距離を詰めようとした。だが、腕を動かすたびに水分が奪われ、筋肉が悲鳴を上げる。汗すら出ない。身体の中の水という水が、干上がっていく感覚だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "pai",
+          "text": "「くそ……届かない」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　定めた目標に辿り着く異能。瞬間移動で一気に間合いを詰めることも考えた。だが、移動そのものが「動く」ことに当たるなら、跳んだ先で更に水分を奪われるだけだ。試す体力も、もう残っていなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "text": "「先輩、無理しないでください。応援を向かわせますから、どうか、そのまま」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　光路の声が震えていた。オペレーターとして情報を送ることしかできないもどかしさが、その声に滲んでいる。"
+        }
+      ]
+    },
+    {
+      "id": "ep13-scene03",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　ライミィの悲鳴は、夜の街に響き渡った。その声は、半径十数キロ以内で助けを求める声を聴ける異能の持ち主のもとへ、確かに届いていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sad",
+          "text": "「誰か、誰か来て！　文乃が、文乃が倒れちゃう！」"
+        },
+        {
+          "type": "narration",
+          "text": "　そのとき、頭上から声が降ってきた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "grin",
+          "text": "「おーい、そこの二人。動くなよ、絶対に動くな」"
+        },
+        {
+          "type": "narration",
+          "text": "　笠原トワが、建物の屋上から飛び降りてきた。半径十数キロ以内で発せられた助けを求める声を聴ける異能の持ち主。ライミィの悲鳴を聞きつけて、駆けつけたのだ。"
+        },
+        {
+          "type": "narration",
+          "text": "　トワは着地と同時に文乃を抱え上げ、そのまま大きく跳躍した。超人的な身体能力は異能ではなく、彼女自身の努力で鍛え上げたものだという。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "ser",
+          "text": "「動くと水分を奪われるんだろ。だったら、範囲の外まで一気に離れる。……ほら、もう大丈夫だ」"
+        },
+        {
+          "type": "narration",
+          "text": "　十数メートルを一跳びで越え、トワは文乃を地面にそっと下ろした。文乃は咳き込み、空気を求めて喘いだ。喉の渇きは残っているが、奪われ続ける感覚は止まっていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "pai",
+          "text": "「……助かった。ライミィは」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "grin",
+          "text": "「あの子は動いてないから無事だよ。ほら、向こうで固まってる」"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィはまだ、その場に立ち尽くしていた。《D・D》は文乃が範囲を離れたのを見て、静かに異能を解いた。彼女の身体もまた、極度の脱水でふらついている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sad",
+          "text": "「……文乃、生きてる？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「生きてる。……あんた、声がでかい」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_exa.png"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃はトワに支えられながら立ち上がろうとして、膝から崩れた。意識が、ゆっくりと暗闇へ沈んでいった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "ser",
+          "text": "「あの子の異能、範囲は十数メートルってとこだな。あんたが倒れた場所から、逆算できる」"
+        },
+        {
+          "type": "narration",
+          "text": "　トワは文乃の額に手を当て、眉をひそめた。皮膚は乾き、熱を持っている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "sad",
+          "text": "「こりゃひどい。すぐ救護室へ運ぶ。ライミィ、あんたはついてこられるか」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "det",
+          "text": "「行く。私、文乃のそばにいる」"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィは《D・D》の声を、耳の奥に刻み込んでいた。「コーカスレース」。その一言の響きを、彼女の異能は正確に覚えている。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }

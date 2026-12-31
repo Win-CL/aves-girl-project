@@ -9,23 +9,349 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　笠原トワの助けで戦線を離脱した文乃は、作戦拠点の救護室へ急いで運び込まれる。"
+          "text": "　水は、命そのものだった。普段は意識もしないその事実を、文乃は身体で思い知らされていた。"
         },
         {
           "type": "narration",
-          "text": "　診断を下したのは、Avesであるツーチムニーズ・サザーランド。"
+          "text": "　それでも、身体は正直だった。水分を失った身体は、休息を求めて重く沈んでいる。焦る気持ちとは裏腹に、瞼は勝手に落ちてきた。"
         },
         {
           "type": "narration",
-          "text": "　彼女の見立てでは、文乃は極度の脱水症状に陥っていた。"
+          "text": "　文乃の頬には、以前の傷の跡が残っていた。ティティの狙撃で刻まれた傷。今度は脱水で倒れ、救護室のベッドに横たわっている。特務実行員として単独任務を担う彼女にとって、倒れることは何よりの屈辱だった。"
         },
         {
           "type": "narration",
-          "text": "　病気ではないことに安堵する光路だったが、ツーチムニーズは、脱水症状でも人は死ぬし、下手な病よりもずっと恐ろしいと釘を刺す。"
+          "text": "　救護室の空気は、消毒液の匂いがした。文乃のベッドの傍らには、水の入ったコップと、濡らしたタオルが置かれている。少しでも水分を戻そうとする、ささやかな工夫だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "sad",
+          "text": "「あの子、自分の異能で自分も倒れるなんて、無茶な力だね」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "ser",
+          "text": "「対象を指定できない以上、使うたびに自分も蝕まれます。あの少女も、今頃は同じ苦しみの中にいるでしょう」"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　敵もまた、代償を払って戦っている。その事実が、救護室の空気を重くした。"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃が救護室へ運び込まれたのは、夜明け前のことだった。トワが抱えて駆け込み、ツーチムニーズが即座に処置を始めた。点滴と水分補給。失われた水を、少しずつ身体へ戻していく地道な作業だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "ser",
+          "text": "「脈は戻ってきました。あとは、本人の体力次第です」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "text": "「先輩は、強い人ですから。きっと目を覚まします」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　光路は救護室の椅子に座り、一睡もせずに文乃を見守っていた。オペレーターとして、彼女にできることは限られている。だからこそ、そばにいることだけは、譲れなかった。"
+        },
+        {
+          "type": "narration",
+          "text": "　救護室のベッドの上で、文乃は目を覚ました。喉が渇いて、声が出ない。腕には点滴の管がつながり、身体のあちこちが重く痛んだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "ser",
+          "text": "「目が覚めましたか。極度の脱水症状です。もう少し遅ければ、命に関わっていましたよ」"
+        },
+        {
+          "type": "narration",
+          "text": "　ツーチムニーズ・サザーランド。任意の病への強力な免疫を、一定期間与える薬を作れる異能の持ち主。だが、彼女の表情は険しかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "pai",
+          "text": "「……水」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "smi",
+          "text": "「少しずつですよ。一気に飲むと、身体が驚いてしまいますから」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃はストローから、ゆっくりと水を飲んだ。乾ききった喉に、水が染み渡っていく。生き返る、というのはこういう感覚かと、ぼんやりと思った。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "text": "「先輩……よかった、本当に、よかったです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　ベッドの傍らで、光路が泣きそうな顔をしていた。いつもの気怠げな調子はどこへやら、目の下には隈ができている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「……泣くな。生きてる」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_exa.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "text": "「泣いてないっス。……先輩が倒れたって聞いたとき、心臓が止まるかと思いました」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　廊下から、ライミィの声が近づいてきた。扉が開き、彼女が顔を出す。その目も、泣いた跡で赤かった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sad",
+          "text": "「文乃……ごめんね、私、何もできなくて。動いたら駄目だって言われて、ただ立ってるだけだった」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「あんたが動いてたら、あんたも倒れてた。それでよかった」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "det",
+          "text": "「でも、私の声は覚えてるよ。あの子の声。『コーカスレース』って、はっきり」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は僅かに目を細めた。ライミィの異能は、覚えた音を自在に発すること。その声真似が、いつか役に立つ日が来るかもしれない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「ライミィさん、その声、忘れないでくださいね。いつか、切り札になるかもしれません」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        }
+      ]
+    },
+    {
+      "id": "ep15-scene02",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　文乃は、自分の無力さを噛みしめていた。定めた目標に辿り着く異能を持ちながら、あの少女には届かなかった。動けば水分を奪われる。近づくことすら許されない相手に、どう立ち向かえばいいのか。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「……次は、負けない」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「そのためには、まず治すことっス。先輩」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　窓の外では、夜が明け始めていた。捜索隊の声が、遠くで交錯している。《カタバネ様の力》の行方は、まだ分からない。結界の綻びも、広がり続けているという。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "thk",
+          "text": "「司令官が、文乃以外は総出で捜索するって言ってました。アロアさんと珠月先生も、もう動いてます」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sad",
+          "text": "「……私だけ、ここか」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "ser",
+          "text": "「そうです。あなたは休むことが仕事です。無理をして倒れたら、もっと長引きますよ」"
+        },
+        {
+          "type": "narration",
+          "text": "　笠原トワが、救護室の隅で腕を組んで立っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "grin",
+          "text": "「いやー、間に合ってよかった。あの子の異能、えげつないね。動いたら水分が奪われるなんて」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "ser",
+          "text": "「ええ。私の薬は、病にしか効きません。脱水は病ではない。だから、免疫を与えても意味がないのです」"
+        },
+        {
+          "type": "narration",
+          "text": "　ツーチムニーズは、文乃のカルテを見つめながら続けた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "ser",
+          "text": "「水を奪われれば、誰だって死にます。強い人も、弱い人も、異能持ちも、そうでない人も。万人に効く毒のようなものです。……病でなくても、人は死ぬのですよ」"
+        },
+        {
+          "type": "narration",
+          "text": "　救護室に、静けさが落ちた。文乃は天井を見つめた。あの無表情な少女の顔が、瞼の裏に浮かぶ。自分の異能に自分も蝕まれながら、それでも範囲を解かなかった少女。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sad",
+          "text": "「……あの子も、同じ目に遭ってた」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「対象を指定できない異能だそうです。敵も味方も、自分自身も。だから、使うときは必ず声を出す決まりなんだとか」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「コーカスレース、か」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィの声が、廊下から聞こえてきた。無事だったらしい。文乃は目を閉じた。身体は重く、まだ動けそうにない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "sad",
+          "text": "「無理すんなよ。街のことは、他のみんなが何とかするさ」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "slp",
+          "text": "「……《カタバネ様の力》は」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sad",
+          "text": "「まだ、見つかってないっス。司令官が総出で捜索を始めました。先輩は、休んでください」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は眠りに落ちていった。その顔は、悔しさに僅かに歪んでいた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "ser",
+          "text": "「今日は安静に。点滴が終わるまでは、ベッドから出ないでください。異能の使用も禁止です」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「……分かった」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_exa.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「先輩が素直っスね。いつもなら、もう動けるって言い出すのに」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「うるさい」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_exa.png"
+        },
+        {
+          "type": "narration",
+          "text": "　光路は小さく笑った。その笑顔に、安堵が滲んでいる。文乃は目を閉じ、身体の渇きが少しずつ癒えていくのを感じていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "笠原 トワ",
+          "expression": "grin",
+          "text": "「じゃあ、私は捜索に加わるよ。助けを求める声がしたら、すぐ飛んでいくから」"
+        },
+        {
+          "type": "narration",
+          "text": "　トワが救護室を出ていく。その背中を見送りながら、文乃は思った。自分が倒れている間にも、街は動き続けている。仲間たちが、自分の分まで戦っている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "text": "「……早く、治す」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ツーチムニーズ・サザーランド",
+          "expression": "smi",
+          "text": "「その意気です。ですが、焦りは禁物ですよ」"
+        },
+        {
+          "type": "narration",
+          "text": "　ツーチムニーズは点滴の速度を確かめ、静かに頷いた。病への免疫を与える薬は作れても、失われた水分は、ゆっくりと戻すしかない。それが、彼女の異能の限界でもあった。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }

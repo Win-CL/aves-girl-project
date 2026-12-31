@@ -9,23 +9,388 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　姿を消す異能で文乃を翻弄するティティ・ラキウェヒ。"
+          "text": "　姿の見えない狙撃手――ティティ・ラキウェヒは、屋根から屋根へと跳び移っていた。自身の姿を視界から消す異能。それがある限り、誰にも捕まるはずがなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ティティ・ラキウェヒ",
+          "expression": "grin",
+          "text": "「ふふ、追ってきてる。でも、見えない相手は捕まえられないでしょ？」"
         },
         {
           "type": "narration",
-          "text": "　しかし、光路が脳内のイメージをテレパシーで送る異能によって文乃を支援し、ティティを撃破する。"
+          "text": "　だが、文乃の動きは的確だった。まるで、ティティの位置が見えているかのように、進路を先回りしてくる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ティティ・ラキウェヒ",
+          "expression": "sur",
+          "text": "「え……？　なんで、こっちに」"
         },
         {
           "type": "narration",
-          "text": "　戦闘後、文乃はライミィ・アバンドールと偶然に鉢合わせる。"
+          "text": "　文乃の耳元では、光路の声が絶えず届いていた。新しいインカムを通じた音声接続。そして光路の異能は、音声でやりとりしている相手に、自身の思考を共有することだった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、次は左の屋根です。熱源はその先の路地へ向かっています」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
         },
         {
           "type": "narration",
-          "text": "　念のため、文乃はライミィと同行することにした。"
+          "text": "　言葉だけではない。光路の脳内に描かれた街の地図、熱源の位置、移動の予測が、イメージとして文乃の頭に直接流れ込んでくる。まるで、もう一つの目を持ったような感覚だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「見える……。位置が、手に取るように分かる」",
+          "tip": "fumino"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　ティティは路地の壁を蹴り、屋根へ跳び移った。姿が見えない以上、追手は音と気配だけが頼りのはずだった。だが文乃は、迷いなく同じ屋根へ瞬間移動してくる。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ティティ・ラキウェヒ",
+          "expression": "ang",
+          "text": "「しつこい！　あんた、目でもついてるの！？」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃には見えていた。光路の思考が共有され、熱源の位置がイメージとして流れ込んでくる。屋根の形、路地の曲がり角、ティティの移動予測。その全てが、自分の目で見ているかのように鮮明だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、相手は次の角を右へ曲がります。先回りしてください」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「分かった」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は定めた目標へ跳んだ。路地の出口、ちょうどティティが飛び出してくる場所へ。見えない敵を捕らえるには、見えないまま先回りするしかない。そのための目を、光路が貸してくれていた。"
+        },
+        {
+          "type": "narration",
+          "text": "　追跡は街の中心部へと移っていった。人々の目がある場所では、ティティも派手には動けない。文乃は屋根の上を跳び移りながら、光路の共有するイメージの中で、熱源の動きを追い続けた。見えない敵との戦いは、目ではなく、信頼で戦うものだった。"
+        }
+      ]
+    },
+    {
+      "id": "ep11-scene02",
+      "background": "assets/backgrounds/novelbg_02.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　ティティは焦り始めていた。進路を変えても、文乃は必ず先回りしてくる。見えないはずの自分が、確実に追い詰められていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ティティ・ラキウェヒ",
+          "expression": "ang",
+          "text": "「なんで！　どうして分かるの！？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、相手の動きが乱れてきました。次で仕留められます」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は光路のイメージに従い、路地の出口へ瞬間移動した。直後、見えない何かがぶつかってくる気配。文乃はその腕を掴み、地面へ組み伏せた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "text": "「捕まえた」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　異能が解け、ティティの姿が現れた。ライフルを取り上げられ、押さえ込まれた彼女は、悔しそうに歯を食いしばった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ティティ・ラキウェヒ",
+          "expression": "pai",
+          "text": "「くっ……。あんた、どうやって……」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「一人で戦ってるわけじゃない。それだけだ」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　インカムの向こうで、光路がほっと息をつく気配がした。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "smi",
+          "text": "「やりましたね、先輩。お見事です」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「あんたの導きのおかげだ」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
+        },
+        {
+          "type": "narration",
+          "text": "　ティティの足音が近づいてくる。文乃は息を殺し、気配の中心へ手を伸ばした。指先が、確かに何かを掴んだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ティティ・ラキウェヒ",
+          "expression": "sur",
+          "text": "「うわっ！？」"
+        },
+        {
+          "type": "narration",
+          "text": "　組み伏せられたティティの異能が解け、姿が現れる。ライフルは遠くへ弾き飛ばされ、彼女は地面に押さえ込まれた。森で頬を傷つけられたあの日から、ずっと追い続けてきた相手だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ang",
+          "text": "「あの森での借り、返させてもらう」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_ang.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ティティ・ラキウェヒ",
+          "expression": "pai",
+          "text": "「くっ、離して……！」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は拘束を緩めなかった。だが、殺すつもりもなかった。捕らえて、情報を聞き出す。それが今やるべきことだった。インカムの向こうで、光路が安堵の息をつくのが聞こえた。"
+        }
+      ]
+    },
+    {
+      "id": "ep11-scene03",
+      "background": "assets/backgrounds/novelbg_02.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　ティティを拘束し、文乃は神社へ戻ろうとしていた。その途中、路地の角で見覚えのある顔と鉢合わせした。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sur",
+          "text": "「文乃！？　こんなところで何して……って、その人どうしたの」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sur",
+          "text": "「ライミィ。……あんたこそ、どうしてここに」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_sur.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「銃声みたいな音がして、心配で来ちゃった。文乃が無事でよかった」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は少しだけ呆れたように息をついたが、その表情はどこか柔らかかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「危ないから、帰りなさい」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_exa.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "grin",
+          "text": "「やだ。文乃と一緒に帰る。ね、神社までついてっていい？」"
+        },
+        {
+          "type": "narration",
+          "text": "　押し切られる形で、文乃はライミィの同行を許した。だが、胸の奥には言いようのない不安が残っていた。ペドローナは止めた。ティティも捕まえた。なのに、敵の動きはこれで終わりとは思えなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、神社周辺のセンサーに、まだ反応があります。油断は禁物です」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「分かってる。……ライミィ、私のそばを離れるな」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「うん！」"
+        },
+        {
+          "type": "narration",
+          "text": "　夕闇の街を、二人は神社へ向かって歩き出した。導きの光は、まだ消えていない。だが、その先に待つものを、文乃はまだ知らなかった。"
+        },
+        {
+          "type": "narration",
+          "text": "　石段を上りながら、ライミィが文乃の横顔を覗き込んだ。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「ねえ文乃、さっきの人、どうして文乃に捕まったの？　姿が見えなかったんでしょ」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「仲間が、目を貸してくれたんだ」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sur",
+          "text": "「目を貸す？　どういうこと？」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は少し考えてから、静かに答えた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "smi",
+          "text": "「声で繋がってる相手に、考えてることをそのまま伝える異能があるんだ。そのおかげで、見えない相手の場所が分かった」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "grin",
+          "text": "「へえ、すごい！　文乃の仲間って、みんなすごいんだね」"
+        },
+        {
+          "type": "narration",
+          "text": "　文乃は小さく頷いた。光路の導きがあったからこそ、今日の勝利があった。そのことを、文乃は誰よりもよく分かっていた。"
+        }
+      ]
+    },
+    {
+      "id": "ep11-scene04",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　神社の石段が見えてきた頃、光路の声が再び届いた。その声には、先ほどまでの安堵とは違う、緊張の色があった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、神社周辺の反応が増えています。司令官にも連絡済みです」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「分かった。ライミィ、もう少しだけ我慢して」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sur",
+          "text": "「え、まだ何かあるの？　文乃、大丈夫？」"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィの声に不安が混じった。文乃は彼女の手を、そっと握った。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「大丈夫。私がついてる」",
+          "tip": "fumino",
+          "face": "assets/faces/fumino_nrm.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「……うん。文乃がそう言うなら、信じる」"
+        },
+        {
+          "type": "narration",
+          "text": "　ティティを捕まえたことで、敵の狙撃は止んだ。ペドローナも依澄に止められている。だが、敵はまだ残っているはずだ。結界を狙う者たちの手は、まだ届いていないだけで、確実に伸びてきている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「先輩、私の目はいつでも開いています。必要なときは、すぐに声をかけてください」",
+          "tip": "mitsuro",
+          "face": "assets/faces/mitsuro_com.png"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "det",
+          "text": "「ああ。あんたの光があれば、見えない敵も怖くない」",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　二人は石段を上り始めた。境内の明かりが、夕闇の中で温かく灯っている。だが、その光の向こう側で何が待っているのか、まだ誰にも分からなかった。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }

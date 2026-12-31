@@ -9,23 +9,335 @@
       "blocks": [
         {
           "type": "narration",
-          "text": "　作戦を終えて司令部に戻った文乃は、センサーに映った侵入者が二人だったと知る。"
+          "text": "　森の匂いが、まだ制服の袖に残っていた。合流地点の明かりの下へ戻ったとき、私の頬には応急処置の絆創膏が貼られ、耳はまだ遠くで鳴っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「鳴無文乃、戻りました」",
+          "tip": "fumino"
         },
         {
           "type": "narration",
-          "text": "　串木野依澄は、片方を透明化の異能を持つ運び屋ティティ・ラキウェヒだろうと推測するが、もう一人の正体も目的も分からない。"
+          "text": "　他の隊員が先に到着していたため、私の安否については既に報告が入っていたらしい。迎えたのは、刀を携えた上司、串木野依澄だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「よく戻った。事前に把握していた侵入者二人を始末した後、予想外の襲撃者が現れたそうだな？」"
         },
         {
           "type": "narration",
-          "text": "　文乃は日常生活に戻りながら警戒を続けるよう命じられ、学園ではライミィや嘉冠珠月先生と交流する。"
+          "text": "　現れたというか、結局姿は見えなかったので、現れたと表現するのは間違いな気もする。けれど、頬を掠めた弾丸だけは本物だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「襲撃者の姿は、見えませんでした」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「発砲してきた瞬間に飛び退いたのを差し引いても、見失うことはありえないと思います。姿が見えない異能を使っていたという方が、筋は通ってる」",
+          "tip": "fumino"
         },
         {
           "type": "narration",
-          "text": "　授業では、カタバネ市の周囲を囲む謎の空間、点在するコロニー、空間を越えて人が移動する可能性について説明を受ける。"
+          "text": "　依澄はしばらく黙り、私の頬の絆創膏へ視線を落とした。責める色はない。ただ、次の一手を組み立てている目だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「……まぁ、そうなるだろうな。――光路」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「あの場には、先輩以外の熱源反応が二つあったっス」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
         },
         {
           "type": "narration",
-          "text": "　※この話は、詳細あらすじを掲載しています。"
+          "text": "　インカムの向こうではなく、部屋の隅の端末から聞こえる声。作戦の余韻が残るこの場では、彼女は私を先輩とだけ呼ぶ。私も、彼女の名前は呼ばない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "sur",
+          "text": "「襲撃者が、もう一人？」",
+          "face": "assets/faces/fumino_sur.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　背筋に冷たいものが走った。姿の見えない狙撃手に加えて、もう一人いたのだとしたら。すぐさま離脱を決めた自分の判断は、間違っていなかったらしい。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "ser",
+          "text": "「ただ、先輩を狙う機会を窺っているというよりは、戦闘に巻き込まれないように距離を取っていた感じがしたっス」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "thk",
+          "text": "「戦闘能力を持っていないと考えるか、温存する必要があったと考えるべきか」"
+        },
+        {
+          "type": "narration",
+          "text": "　そのとき、扉が控えめにノックされた。入ってきた少女は、口元を機械仕掛けのマスクで覆い、封筒を両手で大切そうに抱えていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "吼白 こがね",
+          "expression": "nrm",
+          "text": "「……照会結果、です」"
+        },
+        {
+          "type": "narration",
+          "text": "　マスク越しの声はくぐもり、驚くほど小さい。それでも一礼は丁寧で、視線だけが忙しなく私と依澄の間を行き来した。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "吼白 こがね",
+          "expression": "emb",
+          "text": "「っ、失礼、しました……！」"
+        },
+        {
+          "type": "narration",
+          "text": "　私が見ていることに気づいたのか、少女は肩を跳ねさせ、マスクの上から口元を押さえた。声を抑えるための装備なのだろう。今、聞くべきことではない。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「ご苦労。下がっていい」"
+        },
+        {
+          "type": "narration",
+          "text": "　少女は小さく頷き、足音まで小さくして出ていった。依澄は封筒を開け、中の紙に目を通す。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「それについては、半分ほど答えが出ている」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "nrm",
+          "text": "「どういうことですか、司令官」",
+          "face": "assets/faces/fumino_nrm.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「姿を消す異能を持ったAvesの情報が、こちらに流れてきた。ティティ・ラキウェヒという“運び屋”をしている少女らしい。彼女は自身の他に、もう一人の姿も他者の視界から消すことができるようだ」"
+        },
+        {
+          "type": "narration",
+          "text": "　襲撃の直後に届いた照会結果。出所までは私に知らされていない。指名手配の記録なのか、他のコロニーとのやり取りで得たものなのかは分からないが、名前が割れただけでも大きい。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "「ということは、もう一つの熱源反応は――」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "導ヶ谷 光路",
+          "expression": "sur",
+          "text": "「ティティさんによって運び込まれた人、ってこと……？」",
+          "face": "assets/faces/mitsuro_com.png",
+          "tip": "mitsuro"
+        },
+        {
+          "type": "narration",
+          "text": "　運び屋と、その荷物。荷物が人間である以上、運び込まれた側にはこの街へ来た目的があるはずだ。森で距離を取っていたのは、戦えないからか、戦う必要がなかったからか。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "串木野 依澄",
+          "expression": "ser",
+          "text": "「街に入ってきた二人の不審人物を探すのが、しばらくの任務となる。光路と文乃はしばらくの間出動を控えて、本分である学生としての生活に戻りながら警戒してくれ」"
+        },
+        {
+          "type": "narration",
+          "text": "　日常に戻れ。ただし、目を離すな。矛盾した命令のようでいて、それが私たちの仕事だった。頬の絆創膏の下が、じわりと疼いた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "ser",
+          "text": "「了解しました」",
+          "tip": "fumino"
+        }
+      ]
+    },
+    {
+      "id": "ep02-scene02",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　次の登校日。教室の窓から差す朝の光が、やけに眩しかった。机に頬杖をついたまま、私は半分眠っていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「おっはよー、ふみのん。昨日は徹夜だった？　眠たくて仕方ないって顔してるよ」"
+        },
+        {
+          "type": "narration",
+          "text": "　ライミィ・アバンドール。クラスメイトで、覚えた音を口から自在に発することができる。けれど朝一番に耳へ飛び込んでくるのは、真似でも何でもない、彼女自身の元気な声だった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "slp",
+          "text": "「ライミィ……ちょっと静かにして」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "grin",
+          "text": "「はいはい、音量つまみを三割に。……で、その頬の絆創膏は？　転んだとか、そういう可愛い理由？」"
+        },
+        {
+          "type": "narration",
+          "text": "　指先が無意識に絆創膏へ触れた。真実を言えるはずもない。至近距離から撃たれた、などと教室で口にできるわけがなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「ちょっと、ぶつけただけ」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "thk",
+          "text": "「ふーん。ふみのんが“ちょっと”で済ませるときは、大抵ちょっとじゃないんだけどなぁ」"
+        },
+        {
+          "type": "narration",
+          "text": "　鋭い。けれどライミィは、それ以上追及しなかった。代わりに鞄から飴を一つ取り出して、私の机の端に置く。こういう距離の取り方が、ありがたかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "smi",
+          "text": "「今日の一限大丈夫そ？　珠月先生の歴史の授業だよ？　お気に入りのエジプト文明に入ったばっかりなんだし、テンション高いよー、きっと」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "slp",
+          "text": "「寝たら起こして」",
+          "tip": "fumino"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "grin",
+          "text": "「任せて。先生の声真似で起こしてあげる」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "exa",
+          "text": "「それは心臓に悪い」",
+          "face": "assets/faces/fumino_exa.png",
+          "tip": "fumino"
+        }
+      ]
+    },
+    {
+      "id": "ep02-scene03",
+      "background": "assets/backgrounds/novelbg_01.png",
+      "bgm": null,
+      "blocks": [
+        {
+          "type": "narration",
+          "text": "　チャイムと同時に、嘉冠珠月先生が教室へ入ってきた。教科書は閉じたまま。けれど板書の年号も地名も、一つとして迷いがなかった。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "嘉冠 珠月",
+          "expression": "smi",
+          "text": "「おはようございます。今日はエジプト文明の続き――の前に、少しだけ地図を見てください」"
+        },
+        {
+          "type": "narration",
+          "text": "　スクリーンに映し出されたのは、カタバネ市の地図だった。街の周囲は空白で、その向こうに、ぽつりぽつりと他のコロニーの印が散らばっている。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "嘉冠 珠月",
+          "expression": "ser",
+          "text": "「私たちの街の外側には、人の知覚も通信もまともに届かない謎の空間が広がっています。その向こうに、似たようなコロニーが点在していることは、皆さんも知っていますね」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "ライミィ・アバンドール",
+          "expression": "sur",
+          "text": "「先生、入ったきり戻らない人もいるって、本当ですか？」"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "嘉冠 珠月",
+          "expression": "ser",
+          "text": "「本当です。逆に、謎の空間から人が現れることも、運が良ければ別のコロニーへ辿り着くこともあります。だからこそ、記録に残すことが大切なのです」"
+        },
+        {
+          "type": "narration",
+          "text": "　眠気が、すっと引いた。ティティ・ラキウェヒが他のコロニーから来たのだとしたら、あの空白を越えて、この街へ辿り着いたことになる。そして、もう一人を連れて。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "嘉冠 珠月",
+          "expression": "smi",
+          "text": "「エジプトの人々も、ナイルの向こうを想像しながら文明を築きました。分からないものを、分からないまま地図に書き込む勇気があったのです」"
+        },
+        {
+          "type": "narration",
+          "text": "　珠月先生は楽しそうに笑い、教室のあちこちから小さな笑い声が漏れた。窓の外では、いつもの街並みが朝の光を受けている。平和な日常と、見えない侵入者への警戒は、同じ場所に重なっていた。"
+        },
+        {
+          "type": "dialogue",
+          "speaker": "鳴無 文乃",
+          "expression": "thk",
+          "text": "（戻ってきた日常の、どこかに。あの見えない二人がいる）",
+          "tip": "fumino"
+        },
+        {
+          "type": "narration",
+          "text": "　私は絆創膏に触れ、教科書を開いた。日常は、もう始まっていた。"
+        },
+        {
+          "type": "narration",
+          "text": "　※この話は、プロットをもとにした仮本文です。"
         }
       ]
     }
