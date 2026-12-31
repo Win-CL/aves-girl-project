@@ -20,21 +20,21 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
           "text": "「文乃……！？　どうして、ここに」",
-          "face": "assets/faces/raimy_sur.jpg"
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "sur",
           "text": "「なんだと。宝石箱の中に、どうやって入り込んだ」",
-          "face": "assets/faces/eve_sur.jpg"
+          "face": "assets/faces/eve/eve_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "sur",
           "text": "「私のコレクションに、招かれざる客が入るなんて……」",
-          "face": "assets/faces/inlay_sur.jpg"
+          "face": "assets/faces/inlay/inlay_sur.jpg"
         },
         {
           "type": "narration",
@@ -45,7 +45,7 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「文乃。ここで戦えば、ライミィにも危険が及ぶ。それでもやるのか」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -60,7 +60,7 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「ふん。威勢がいいな。だが、五対一だぞ。お前の異能がどれほど速くても、全員を同時に相手にはできまい」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "narration",
@@ -71,14 +71,14 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「落ち着け。相手は一人だ」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「五対一よ、文乃ちゃん。いくらあんたでも――」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -105,7 +105,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
           "text": "「……文乃、信じて」",
-          "face": "assets/faces/raimy_ser.jpg"
+          "face": "assets/faces/raimy/raimy_det.jpg"
         },
         {
           "type": "narration",
@@ -127,7 +127,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
           "text": "「コーカスレース！」",
-          "face": "assets/faces/raimy_ser.jpg"
+          "face": "assets/faces/raimy/raimy_det.jpg"
         },
         {
           "type": "narration",
@@ -154,7 +154,7 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "sur",
           "text": "「……今の、わたしの、声……？」",
-          "face": "assets/faces/danakil_sur.jpg"
+          "face": "assets/faces/danakil/danakil_sur.jpg"
         },
         {
           "type": "narration",
@@ -177,7 +177,7 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -188,7 +188,7 @@
           "speaker": "螺子抜 さとり",
           "expression": "sur",
           "text": "「ちょ、早すぎ――」",
-          "face": "assets/faces/satori_sur.jpg"
+          "face": "assets/faces/satori/satori_sur.jpg"
         },
         {
           "type": "narration",
@@ -199,7 +199,7 @@
           "speaker": "螺子抜 さとり",
           "expression": "pai",
           "text": "「いたた……容赦、ないわね」",
-          "face": "assets/faces/satori_pity.jpg"
+          "face": "assets/faces/satori/satori_pai.jpg"
         },
         {
           "type": "narration",
@@ -241,14 +241,14 @@
           "speaker": "インレイ・グリントローヴ",
           "expression": "sad",
           "text": "「私のコレクションが……こんな形で破られるなんて」",
-          "face": "assets/faces/inlay_sad.jpg"
+          "face": "assets/faces/inlay/inlay_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「イヴ。どうする」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -259,7 +259,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
           "text": "「文乃、私は大丈夫。だから、無理しないで」",
-          "face": "assets/faces/raimy_ser.jpg"
+          "face": "assets/faces/raimy/raimy_det.jpg"
         },
         {
           "type": "dialogue",
@@ -282,7 +282,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
           "text": "「……ハズレ、じゃなかったでしょ」",
-          "face": "assets/faces/raimy_grin.jpg"
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "narration",
@@ -293,21 +293,21 @@
           "speaker": "青 紹彬",
           "expression": "sad",
           "text": "「……ペドローナ。私たちは、ここまでか」",
-          "face": "assets/faces/shaobin_sad.jpg"
+          "face": "assets/faces/shaobin/shaobin_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "ser",
           "text": "「紹彬。諦めるのは、まだ早いですよ」",
-          "face": "assets/faces/inlay_ser.jpg"
+          "face": "assets/faces/inlay/inlay_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「黙れ、インレイ。現実を見ろ。《D・D》は伏せられ、さとりも動けない。紹彬は傷を負い、お前と私は戦闘員ではない」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",
@@ -322,7 +322,7 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「……降参だ。お前の勝ちだ、鳴無文乃」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",

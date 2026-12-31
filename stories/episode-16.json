@@ -28,7 +28,7 @@
           "speaker": "知代 雪",
           "expression": "pai",
           "text": "「まだ、大丈夫。私がいる限り、街は守る」",
-          "face": "assets/faces/setsu_sad.jpg"
+          "face": "assets/faces/setsu/setsu_pai.jpg"
         },
         {
           "type": "narration",
@@ -43,7 +43,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「結界の綻びが広がっている。侵食が進めば、この街は終わりだ」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -62,7 +62,7 @@
           "speaker": "串木野 依澄",
           "expression": "ang",
           "text": "「敵の手に力が渡れば、どうなるか分かるか。異能を進化させる力だ。使い方次第で、大量殺戮も可能になる」",
-          "face": "assets/faces/isumi_ang.jpg"
+          "face": "assets/faces/isumi/isumi_ang.jpg"
         },
         {
           "type": "narration",
@@ -144,7 +144,7 @@
           "speaker": "嘉冠 珠月",
           "expression": "thk",
           "text": "「探していた、ですか。力自身に、意思があるのでしょうか」",
-          "face": "assets/faces/mitsuki_question.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_thk.jpg"
         },
         {
           "type": "dialogue",
@@ -167,7 +167,7 @@
           "speaker": "嘉冠 珠月",
           "expression": "thk",
           "text": "「神社の境内から、北西の方向ですね。昨夜の風向きと、目撃証言を照合すると」",
-          "face": "assets/faces/mitsuki_question.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_thk.jpg"
         },
         {
           "type": "narration",
@@ -178,7 +178,7 @@
           "speaker": "嘉冠 珠月",
           "expression": "ser",
           "text": "「昨夜二十三時頃、北西の住宅街で『光る鳥を見た』という証言が三件。時刻と場所を並べると、進路が見えてきます」",
-          "face": "assets/faces/mitsuki_ser.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -201,7 +201,7 @@
           "speaker": "嘉冠 珠月",
           "expression": "thk",
           "text": "「追跡者の痕跡も、同じ方向へ向かっていますね。敵も、力の行方を追っている」",
-          "face": "assets/faces/mitsuki_question.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_thk.jpg"
         },
         {
           "type": "dialogue",
@@ -218,7 +218,7 @@
           "speaker": "嘉冠 珠月",
           "expression": "ser",
           "text": "「次の角を右です。昨夜、その先の畑で光を見たという証言があります」",
-          "face": "assets/faces/mitsuki_ser.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -254,7 +254,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「落ち着いた先が果樹園なら、摩耶が気づいているはずだ。連絡を急げ」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -273,7 +273,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「果樹園か。……総員、その一帯へ向かえ。敵も同じものを追っている。先に見つけたほうが、街の運命を握る」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -284,7 +284,7 @@
           "speaker": "知代 雪",
           "expression": "det",
           "text": "「お願い……みんな。あの子を、見つけて」",
-          "face": "assets/faces/setsu_ser.jpg"
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",
@@ -311,7 +311,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「摩耶に連絡を取れ。経緯を説明し、協力を求める。……急げ」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",

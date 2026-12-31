@@ -28,7 +28,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「よく戻った。事前に把握していた侵入者二人を始末した後、予想外の襲撃者が現れたそうだな？」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -59,7 +59,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「……まぁ、そうなるだろうな。――光路」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -98,7 +98,7 @@
           "speaker": "串木野 依澄",
           "expression": "thk",
           "text": "「戦闘能力を持っていないと考えるか、温存する必要があったと考えるべきか」",
-          "face": "assets/faces/isumi_thk.jpg"
+          "face": "assets/faces/isumi/isumi_thk.jpg"
         },
         {
           "type": "narration",
@@ -109,7 +109,7 @@
           "speaker": "吼白 こがね",
           "expression": "nrm",
           "text": "「……照会結果、です」",
-          "face": "assets/faces/kogane_nrm.jpg"
+          "face": "assets/faces/kogane/kogane_nrm.jpg"
         },
         {
           "type": "narration",
@@ -120,7 +120,7 @@
           "speaker": "吼白 こがね",
           "expression": "emb",
           "text": "「っ、失礼、しました……！」",
-          "face": "assets/faces/kogane_emb.jpg"
+          "face": "assets/faces/kogane/kogane_emb.jpg"
         },
         {
           "type": "narration",
@@ -131,7 +131,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「ご苦労。下がっていい」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -142,7 +142,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「それについては、半分ほど答えが出ている」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -157,7 +157,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「姿を消す異能を持ったAvesの情報が、こちらに流れてきた。ティティ・ラキウェヒという“運び屋”をしている少女らしい。彼女は自身の他に、もう一人の姿も他者の視界から消すことができるようだ」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -188,7 +188,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「街に入ってきた二人の不審人物を探すのが、しばらくの任務となる。光路と文乃はしばらくの間出動を控えて、本分である学生としての生活に戻りながら警戒してくれ」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -218,7 +218,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
           "text": "「おっはよー、ふみのん。昨日は徹夜だった？　眠たくて仕方ないって顔してるよ」",
-          "face": "assets/faces/raimy_smi.jpg"
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -237,7 +237,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
           "text": "「はいはい、音量つまみを三割に。……で、その頬の絆創膏は？　転んだとか、そういう可愛い理由？」",
-          "face": "assets/faces/raimy_grin.jpg"
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "narration",
@@ -256,7 +256,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "thk",
           "text": "「ふーん。ふみのんが“ちょっと”で済ませるときは、大抵ちょっとじゃないんだけどなぁ」",
-          "face": "assets/faces/raimy_question.jpg"
+          "face": "assets/faces/raimy/raimy_thk.jpg"
         },
         {
           "type": "narration",
@@ -267,7 +267,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
           "text": "「今日の一限大丈夫そ？　珠月先生の歴史の授業だよ？　お気に入りのエジプト文明に入ったばっかりなんだし、テンション高いよー、きっと」",
-          "face": "assets/faces/raimy_smi.jpg"
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -282,7 +282,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
           "text": "「任せて。先生の声真似で起こしてあげる」",
-          "face": "assets/faces/raimy_grin.jpg"
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "dialogue",
@@ -308,7 +308,7 @@
           "speaker": "嘉冠 珠月",
           "expression": "smi",
           "text": "「おはようございます。今日はエジプト文明の続き――の前に、少しだけ地図を見てください」",
-          "face": "assets/faces/mitsuki_smi.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_smi.jpg"
         },
         {
           "type": "narration",
@@ -319,21 +319,21 @@
           "speaker": "嘉冠 珠月",
           "expression": "ser",
           "text": "「私たちの街の外側には、人の知覚も通信もまともに届かない謎の空間が広がっています。その向こうに、似たようなコロニーが点在していることは、皆さんも知っていますね」",
-          "face": "assets/faces/mitsuki_ser.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
           "text": "「先生、入ったきり戻らない人もいるって、本当ですか？」",
-          "face": "assets/faces/raimy_sur.jpg"
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "嘉冠 珠月",
           "expression": "ser",
           "text": "「本当です。逆に、謎の空間から人が現れることも、運が良ければ別のコロニーへ辿り着くこともあります。だからこそ、記録に残すことが大切なのです」",
-          "face": "assets/faces/mitsuki_ser.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_ser.jpg"
         },
         {
           "type": "narration",
@@ -344,7 +344,7 @@
           "speaker": "嘉冠 珠月",
           "expression": "smi",
           "text": "「エジプトの人々も、ナイルの向こうを想像しながら文明を築きました。分からないものを、分からないまま地図に書き込む勇気があったのです」",
-          "face": "assets/faces/mitsuki_smi.jpg"
+          "face": "assets/faces/mitsuki/mitsuki_smi.jpg"
         },
         {
           "type": "narration",

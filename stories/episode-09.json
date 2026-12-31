@@ -16,7 +16,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「文乃。今日は、お前に知っておいてもらわなければならないことがある」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -31,7 +31,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「それも含めてだ。この街の外側では、侵食が進んでいる」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -86,7 +86,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「境界の外側から、少しずつ飲み込まれていく。家も、人も、記憶さえもな」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -113,7 +113,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「そういうことだ。だからこそ、雪を狙う者たちがいる。結界を除去し、《カタバネ様の力》を奪えば、この街は無防備になる」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         }
       ]
     },
@@ -131,7 +131,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「雪は組織の担当者ではない。カタバネ市の象徴であり、護り手だ。作戦指揮は私が担うが、街そのものを護っているのは雪だ」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -146,7 +146,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「ああ。雪を無力化して結界を除去し、《カタバネ様の力》を奪う。それを狙うテロリストが、この街に入り込んでいる可能性が高い」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -173,7 +173,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「防衛作戦を敷く。私は神社で雪を護る。文乃は市内を巡回し、不審な動きがあれば即応しろ。光路はセンサーと通信で全体を支える」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -196,7 +196,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「あれは外部の軍人だ。異能や街の秘密を狙って来た、別の勢力だ。テロリストとは切り分けて考えろ」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -223,7 +223,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「頼んだぞ、文乃。お前は単独任務の特務実行員だ。だが、独りで抱え込むな」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",
@@ -245,7 +245,7 @@
           "speaker": "知代 雪",
           "expression": "smi",
           "text": "「文乃さん。今日はどうしたんですか」",
-          "face": "assets/faces/setsu_smi.jpg"
+          "face": "assets/faces/setsu/setsu_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -264,7 +264,7 @@
           "speaker": "知代 雪",
           "expression": "sad",
           "text": "「私にできるのは、これくらいですから。でも、街の皆さんが笑って暮らせるなら、それで十分なんです」",
-          "face": "assets/faces/setsu_sad.jpg"
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -279,7 +279,7 @@
           "speaker": "知代 雪",
           "expression": "det",
           "text": "「ありがとうございます、文乃さん。私も、最後まで結界を保ち続けます」",
-          "face": "assets/faces/setsu_ser.jpg"
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",

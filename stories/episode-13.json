@@ -28,7 +28,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
           "text": "「ねえ文乃、さっきの人、本当に大丈夫なの？　私、なんだか胸騒ぎがするよ」",
-          "face": "assets/faces/raimy_sad.jpg"
+          "face": "assets/faces/raimy/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -75,7 +75,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
           "text": "「誰、あの子……」",
-          "face": "assets/faces/raimy_sur.jpg"
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
@@ -94,7 +94,7 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「コーカスレース」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -105,7 +105,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
           "text": "「私、ついてきてよかったのかな。足手まといになってない？」",
-          "face": "assets/faces/raimy_sad.jpg"
+          "face": "assets/faces/raimy/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -120,7 +120,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
           "text": "「うん。任せて。声だけは、自信あるから」",
-          "face": "assets/faces/raimy_smi.jpg"
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -150,7 +150,7 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -205,7 +205,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
           "text": "「文乃！　文乃、大丈夫！？」",
-          "face": "assets/faces/raimy_sad.jpg"
+          "face": "assets/faces/raimy/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -228,7 +228,7 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "ser",
           "text": "「……まだ」",
-          "face": "assets/faces/danakil_ser.jpg"
+          "face": "assets/faces/danakil/danakil_ser.jpg"
         },
         {
           "type": "narration",
@@ -274,7 +274,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
           "text": "「誰か、誰か来て！　文乃が、文乃が倒れちゃう！」",
-          "face": "assets/faces/raimy_sad.jpg"
+          "face": "assets/faces/raimy/raimy_sad.jpg"
         },
         {
           "type": "narration",
@@ -285,7 +285,7 @@
           "speaker": "笠原 トワ",
           "expression": "grin",
           "text": "「おーい、そこの二人。動くなよ、絶対に動くな」",
-          "face": "assets/faces/towa_laugh.jpg"
+          "face": "assets/faces/towa/towa_grin.jpg"
         },
         {
           "type": "narration",
@@ -300,7 +300,7 @@
           "speaker": "笠原 トワ",
           "expression": "ser",
           "text": "「動くと水分を奪われるんだろ。だったら、範囲の外まで一気に離れる。……ほら、もう大丈夫だ」",
-          "face": "assets/faces/towa_ser.jpg"
+          "face": "assets/faces/towa/towa_ser.jpg"
         },
         {
           "type": "narration",
@@ -319,7 +319,7 @@
           "speaker": "笠原 トワ",
           "expression": "grin",
           "text": "「あの子は動いてないから無事だよ。ほら、向こうで固まってる」",
-          "face": "assets/faces/towa_laugh.jpg"
+          "face": "assets/faces/towa/towa_grin.jpg"
         },
         {
           "type": "narration",
@@ -330,7 +330,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
           "text": "「……文乃、生きてる？」",
-          "face": "assets/faces/raimy_sad.jpg"
+          "face": "assets/faces/raimy/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -349,7 +349,7 @@
           "speaker": "笠原 トワ",
           "expression": "ser",
           "text": "「あの子の異能、範囲は十数メートルってとこだな。あんたが倒れた場所から、逆算できる」",
-          "face": "assets/faces/towa_ser.jpg"
+          "face": "assets/faces/towa/towa_ser.jpg"
         },
         {
           "type": "narration",
@@ -360,14 +360,14 @@
           "speaker": "笠原 トワ",
           "expression": "sad",
           "text": "「こりゃひどい。すぐ救護室へ運ぶ。ライミィ、あんたはついてこられるか」",
-          "face": "assets/faces/towa_sad.jpg"
+          "face": "assets/faces/towa/towa_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
           "text": "「行く。私、文乃のそばにいる」",
-          "face": "assets/faces/raimy_ser.jpg"
+          "face": "assets/faces/raimy/raimy_det.jpg"
         },
         {
           "type": "narration",

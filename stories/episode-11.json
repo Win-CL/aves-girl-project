@@ -212,7 +212,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
           "text": "「文乃！？　こんなところで何して……って、その人どうしたの」",
-          "face": "assets/faces/raimy_sur.jpg"
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "dialogue",
@@ -227,7 +227,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
           "text": "「銃声みたいな音がして、心配で来ちゃった。文乃が無事でよかった」",
-          "face": "assets/faces/raimy_smi.jpg"
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -246,7 +246,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
           "text": "「やだ。文乃と一緒に帰る。ね、神社までついてっていい？」",
-          "face": "assets/faces/raimy_grin.jpg"
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "narration",
@@ -273,7 +273,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
           "text": "「うん！」",
-          "face": "assets/faces/raimy_smi.jpg"
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",
@@ -288,7 +288,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
           "text": "「ねえ文乃、さっきの人、どうして文乃に捕まったの？　姿が見えなかったんでしょ」",
-          "face": "assets/faces/raimy_smi.jpg"
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "dialogue",
@@ -303,7 +303,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
           "text": "「目を貸す？　どういうこと？」",
-          "face": "assets/faces/raimy_sur.jpg"
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "narration",
@@ -322,7 +322,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "grin",
           "text": "「へえ、すごい！　文乃の仲間って、みんなすごいんだね」",
-          "face": "assets/faces/raimy_grin.jpg"
+          "face": "assets/faces/raimy/raimy_grin.jpg"
         },
         {
           "type": "narration",
@@ -360,7 +360,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sur",
           "text": "「え、まだ何かあるの？　文乃、大丈夫？」",
-          "face": "assets/faces/raimy_sur.jpg"
+          "face": "assets/faces/raimy/raimy_sur.jpg"
         },
         {
           "type": "narration",
@@ -379,7 +379,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "smi",
           "text": "「……うん。文乃がそう言うなら、信じる」",
-          "face": "assets/faces/raimy_smi.jpg"
+          "face": "assets/faces/raimy/raimy_smi.jpg"
         },
         {
           "type": "narration",

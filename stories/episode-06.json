@@ -16,14 +16,14 @@
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
           "text": "「今日は自由行動にしましょう。目立たない範囲で、好きに過ごしてちょうだい」",
-          "face": "assets/faces/pedrona_joy.jpg"
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「ふん。お前たち、羽目を外すなよ。特にさとり、お前は――」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "narration",
@@ -34,14 +34,14 @@
           "speaker": "青 紹彬",
           "expression": "blk",
           "text": "「……いない。いつものことだ」",
-          "face": "assets/faces/shaobin_blk.jpg"
+          "face": "assets/faces/shaobin/shaobin_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
           "text": "「さとりさんは、閉ざされた場所ほど入りたがる方ですから。心配いりませんわ」",
-          "face": "assets/faces/inlay_smi.jpg"
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "narration",
@@ -52,14 +52,14 @@
           "speaker": "ペドローナ・ジェスター",
           "expression": "ser",
           "text": "「《D・D》は、お留守番ね。あなたの異能は、目立ちすぎるから」",
-          "face": "assets/faces/pedrona_ser.jpg"
+          "face": "assets/faces/pedrona/pedrona_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "sad",
           "text": "「……分かった。ここにいる」",
-          "face": "assets/faces/danakil_sad.jpg"
+          "face": "assets/faces/danakil/danakil_sad.jpg"
         },
         {
           "type": "narration",
@@ -74,21 +74,21 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「さとりは、また勝手に出たのか」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
           "text": "「常のことよ。夕方には戻るでしょう」",
-          "face": "assets/faces/pedrona_joy.jpg"
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「お前たちは、あいつを甘やかしすぎだ。……だが、閉ざされた口を開かせる腕は本物だからな」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",
@@ -99,14 +99,14 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……私も、外、行きたい」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "sad",
           "text": "「ごめんね。《D・D》の異能は、街の真ん中で使うには強すぎるの」",
-          "face": "assets/faces/pedrona_fakesad.jpg"
+          "face": "assets/faces/pedrona/pedrona_sad.jpg"
         },
         {
           "type": "narration",
@@ -128,14 +128,14 @@
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
           "text": "「この街のケーキ、美味しいわね。紹彬も食べなさい」",
-          "face": "assets/faces/pedrona_joy.jpg"
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "smi",
           "text": "「……ああ。悪くない」",
-          "face": "assets/faces/shaobin_improv.jpg"
+          "face": "assets/faces/shaobin/shaobin_smi.jpg"
         },
         {
           "type": "narration",
@@ -146,14 +146,14 @@
           "speaker": "青 紹彬",
           "expression": "blk",
           "text": "「いい街だな。……私たちの街にも、こんな午後があった」",
-          "face": "assets/faces/shaobin_blk.jpg"
+          "face": "assets/faces/shaobin/shaobin_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "grin",
           "text": "「ええ。だからこそ、欲しいのよ」",
-          "face": "assets/faces/pedrona_grin.jpg"
+          "face": "assets/faces/pedrona/pedrona_grin.jpg"
         },
         {
           "type": "narration",
@@ -168,14 +168,14 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「ペドローナ。サーカスの日、本当に大丈夫なのか」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
           "text": "「大丈夫よ。私の嘘は、明確な証拠がなければ疑えない。文乃の関係者が集まれば、《カタバネ様の力》に近い者が誰か分かるはず」",
-          "face": "assets/faces/pedrona_joy.jpg"
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",
@@ -186,14 +186,14 @@
           "speaker": "青 紹彬",
           "expression": "blk",
           "text": "「……この街の日常を、壊すことになる」",
-          "face": "assets/faces/shaobin_blk.jpg"
+          "face": "assets/faces/shaobin/shaobin_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "ser",
           "text": "「ええ。でも、私たちの街の日常は、もう壊れかけているの。選ぶしかないのよ、紹彬」",
-          "face": "assets/faces/pedrona_ser.jpg"
+          "face": "assets/faces/pedrona/pedrona_ser.jpg"
         },
         {
           "type": "narration",
@@ -204,7 +204,7 @@
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
           "text": "「ねえ紹彬。サーカスの日は、きっと素敵な一日になるわ」",
-          "face": "assets/faces/pedrona_joy.jpg"
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         }
       ]
     },
@@ -281,14 +281,14 @@
           "speaker": "インレイ・グリントローヴ",
           "expression": "thk",
           "text": "「この青、素晴らしいですわ。私のコレクションに加える価値があります」",
-          "face": "assets/faces/inlay_question.jpg"
+          "face": "assets/faces/inlay/inlay_thk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "thk",
           "text": "「お前は本当に、青いものしか見えていないな。……だが、その執着は嫌いじゃない」",
-          "face": "assets/faces/eve_question.jpg"
+          "face": "assets/faces/eve/eve_thk.jpg"
         },
         {
           "type": "narration",
@@ -299,14 +299,14 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……さとり、まだ帰らない」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
           "text": "「常のことですわ。夕方には、ひょっこり戻ってきます」",
-          "face": "assets/faces/inlay_smi.jpg"
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "narration",
@@ -317,7 +317,7 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「さて。お前たち、遊びはここまでだ。サーカスの日が近づいている」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "narration",
@@ -328,21 +328,21 @@
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
           "text": "「お客様が来てくださるといいですわ。青い品を、もっと集めなければ」",
-          "face": "assets/faces/inlay_smi.jpg"
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「お前は店番のふりをして、客の情報を集めろ。血の一滴でも取れれば、私が異能を見抜いてやる」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "thk",
           "text": "「物騒なことを、さらりと言いますわね」",
-          "face": "assets/faces/inlay_question.jpg"
+          "face": "assets/faces/inlay/inlay_thk.jpg"
         },
         {
           "type": "narration",
@@ -353,14 +353,14 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "sad",
           "text": "「……さとり、帰らない」",
-          "face": "assets/faces/danakil_sad.jpg"
+          "face": "assets/faces/danakil/danakil_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ペドローナ・ジェスター",
           "expression": "smi",
           "text": "「大丈夫。あの子は、閉ざされた扉ほど開けたがるもの。夕食の匂いがすれば、きっと戻ってくるわ」",
-          "face": "assets/faces/pedrona_joy.jpg"
+          "face": "assets/faces/pedrona/pedrona_smi.jpg"
         },
         {
           "type": "narration",

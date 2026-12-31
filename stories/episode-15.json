@@ -28,7 +28,7 @@
           "speaker": "笠原 トワ",
           "expression": "sad",
           "text": "「あの子、自分の異能で自分も倒れるなんて、無茶な力だね」",
-          "face": "assets/faces/towa_sad.jpg"
+          "face": "assets/faces/towa/towa_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -131,7 +131,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "sad",
           "text": "「文乃……ごめんね、私、何もできなくて。動いたら駄目だって言われて、ただ立ってるだけだった」",
-          "face": "assets/faces/raimy_sad.jpg"
+          "face": "assets/faces/raimy/raimy_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -146,7 +146,7 @@
           "speaker": "ライミィ・アバンドール",
           "expression": "det",
           "text": "「でも、私の声は覚えてるよ。あの子の声。『コーカスレース』って、はっきり」",
-          "face": "assets/faces/raimy_ser.jpg"
+          "face": "assets/faces/raimy/raimy_det.jpg"
         },
         {
           "type": "narration",
@@ -222,7 +222,7 @@
           "speaker": "笠原 トワ",
           "expression": "grin",
           "text": "「いやー、間に合ってよかった。あの子の異能、えげつないね。動いたら水分が奪われるなんて」",
-          "face": "assets/faces/towa_laugh.jpg"
+          "face": "assets/faces/towa/towa_grin.jpg"
         },
         {
           "type": "dialogue",
@@ -277,7 +277,7 @@
           "speaker": "笠原 トワ",
           "expression": "sad",
           "text": "「無理すんなよ。街のことは、他のみんなが何とかするさ」",
-          "face": "assets/faces/towa_sad.jpg"
+          "face": "assets/faces/towa/towa_sad.jpg"
         },
         {
           "type": "dialogue",
@@ -338,7 +338,7 @@
           "speaker": "笠原 トワ",
           "expression": "grin",
           "text": "「じゃあ、私は捜索に加わるよ。助けを求める声がしたら、すぐ飛んでいくから」",
-          "face": "assets/faces/towa_laugh.jpg"
+          "face": "assets/faces/towa/towa_grin.jpg"
         },
         {
           "type": "narration",

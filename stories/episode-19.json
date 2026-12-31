@@ -171,7 +171,7 @@
           "speaker": "雨覆 摩耶",
           "expression": "smi",
           "text": "「おお、起きておったか。ちょうどよい」",
-          "face": "assets/faces/maya_smi.jpg"
+          "face": "assets/faces/maya/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -190,7 +190,7 @@
           "speaker": "雨覆 摩耶",
           "expression": "ser",
           "text": "「本部へ出向く途中でな、ライミィの子が攫われたと聞いた。なら、なおさらじゃ。この子を雪へ帰す前に、やるべきことがある」",
-          "face": "assets/faces/maya_ser.jpg"
+          "face": "assets/faces/maya/maya_ser.jpg"
         },
         {
           "type": "dialogue",
@@ -205,7 +205,7 @@
           "speaker": "雨覆 摩耶",
           "expression": "smi",
           "text": "「わしが決めたんじゃない。この子が、文乃のところへ行きたがっておる。長く付き合っておれば、それくらい分かる」",
-          "face": "assets/faces/maya_smi.jpg"
+          "face": "assets/faces/maya/maya_smi.jpg"
         },
         {
           "type": "narration",
@@ -216,7 +216,7 @@
           "speaker": "雨覆 摩耶",
           "expression": "ser",
           "text": "「預かりものじゃ。雪のところへ帰すのが筋じゃろうが、その前に、どうしても届けたい場所があるようでな」",
-          "face": "assets/faces/maya_ser.jpg"
+          "face": "assets/faces/maya/maya_ser.jpg"
         },
         {
           "type": "narration",
@@ -247,7 +247,7 @@
           "speaker": "雨覆 摩耶",
           "expression": "grin",
           "text": "「ほれ見たことか。わしが託したというより、この子が選んだんじゃろう。昔から、気まぐれな友人でな」",
-          "face": "assets/faces/maya_smi.jpg"
+          "face": "assets/faces/maya/maya_grin.jpg"
         },
         {
           "type": "narration",
@@ -270,7 +270,7 @@
           "speaker": "雨覆 摩耶",
           "expression": "smi",
           "text": "「うむ。友人を、頼んだぞ」",
-          "face": "assets/faces/maya_smi.jpg"
+          "face": "assets/faces/maya/maya_smi.jpg"
         }
       ]
     },
@@ -316,7 +316,7 @@
           "speaker": "串木野 依澄",
           "expression": "ser",
           "text": "「文乃。無理はするな、とは言わん。だが、戻ってこい」",
-          "face": "assets/faces/isumi_ser.jpg"
+          "face": "assets/faces/isumi/isumi_ser.jpg"
         },
         {
           "type": "narration",

@@ -24,7 +24,7 @@
           "speaker": "インレイ・グリントローヴ",
           "expression": "ser",
           "text": "「私のコレクションは、誰にも渡しません。あなたたちも、その一つです」",
-          "face": "assets/faces/inlay_ser.jpg"
+          "face": "assets/faces/inlay/inlay_ser.jpg"
         },
         {
           "type": "narration",
@@ -35,7 +35,7 @@
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「コレクション扱いは複雑だけど、守ってくれるなら文句はないかな」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -46,7 +46,7 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「落ち着け。まだ終わったわけじゃない。力は雪から離れた。あとは、拾うだけだ」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -57,21 +57,21 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「ペドローナは時を止められ、ティティは撃破された。お前ら、何をしていた」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「私のせいみたいに言わないでよ。結界は開けたし、力は雪から離れたんだから」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「だが、力は手に入っていない。行方も分からない」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -82,14 +82,14 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ser",
           "text": "「《D・D》、お前は水を飲め。自分の異能で死ぬなど、笑い話にもならん」",
-          "face": "assets/faces/eve_ser.jpg"
+          "face": "assets/faces/eve/eve_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……ん」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -100,14 +100,14 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「ここに長居はできない。インレイを呼ぶ」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "pai",
           "text": "「あーあ、せっかく開けたのに。私の腕、まだ痺れてるんだけど」",
-          "face": "assets/faces/satori_pity.jpg"
+          "face": "assets/faces/satori/satori_pai.jpg"
         },
         {
           "type": "narration",
@@ -118,21 +118,21 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ser",
           "text": "「お前の異能は強力だが、代償も大きい。次に使うときは、もっと考えて使え」",
-          "face": "assets/faces/eve_ser.jpg"
+          "face": "assets/faces/eve/eve_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……文乃は、倒した」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「ああ、よくやった。あの特務実行員を止めたのは大きい。だが、お前が倒れては意味がない」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "narration",
@@ -143,14 +143,14 @@
           "speaker": "螺子抜 さとり",
           "expression": "ang",
           "text": "「多加那の奴、私の刃を盗むなんて。ランダムなのに、なんで武器を引くのよ」",
-          "face": "assets/faces/satori_irritated.jpg"
+          "face": "assets/faces/satori/satori_ang.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「運も実力のうちだ。次は、盗まれる前に仕留める」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -161,7 +161,7 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「退くぞ。今は、生き延びることが先だ」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         }
       ]
     },
@@ -179,14 +179,14 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「急げ。箱に入れば、追手は撒ける」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「分かっている。お前こそ、さっさと入れ」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",
@@ -201,14 +201,14 @@
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「インレイの箱、便利だよねえ。閉ざされてるのに、中は広いんだもん」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「感心している場合か、お前は。さっさと動け」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",
@@ -219,14 +219,14 @@
           "speaker": "螺子抜 さとり",
           "expression": "pai",
           "text": "「分かってるって。……あー、腕が重い」",
-          "face": "assets/faces/satori_pity.jpg"
+          "face": "assets/faces/satori/satori_pai.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「《D・D》を支えてやれ。あの子は、もう歩けない」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -241,14 +241,14 @@
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
           "text": "「お待たせしました、私のコレクションたち。さあ、中へどうぞ。外は物騒ですからね」",
-          "face": "assets/faces/inlay_smi.jpg"
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「誰がお前のコレクションだ。……だが、今は文句を言っている場合ではないな」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",
@@ -259,14 +259,14 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ser",
           "text": "「私たちのコロニーに、もう時間はない。だからこそ、こんな真似をしている。お前も、それは分かっているだろう」",
-          "face": "assets/faces/eve_ser.jpg"
+          "face": "assets/faces/eve/eve_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……分かってる」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -277,21 +277,21 @@
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「ねえインレイ、この箱の中って、閉ざされてるよね。私が開けちゃったらどうなるの？」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "ser",
           "text": "「おやめなさい。あなたの異能は、私の宝物には使わない約束でしょう」",
-          "face": "assets/faces/inlay_ser.jpg"
+          "face": "assets/faces/inlay/inlay_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「冗談だってば。……ほら、行くよ」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -302,7 +302,7 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「力は、まだこの街のどこかにある。必ず見つける」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -317,21 +317,21 @@
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
           "text": "「皆さん、お疲れさまでした。ここなら安全です。ゆっくりお休みください」",
-          "face": "assets/faces/inlay_smi.jpg"
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ser",
           "text": "「休んでいる暇はない。ペドローナとティティを取り戻し、力を手に入れる。その両方を考えねばならん」",
-          "face": "assets/faces/eve_ser.jpg"
+          "face": "assets/faces/eve/eve_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "thk",
           "text": "「交換人質が要る。……向こうの大事な人間を、一人」",
-          "face": "assets/faces/shaobin_question.jpg"
+          "face": "assets/faces/shaobin/shaobin_thk.jpg"
         },
         {
           "type": "narration",
@@ -342,21 +342,21 @@
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「いいねえ。閉ざされた交渉も、開けちゃえばいいんだよ」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「ふん、悪くない案だ。だが、まずは力を追う。紹彬、お前は空から探れ」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「分かった。空中からなら、光の行方も追える」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -367,14 +367,14 @@
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "sad",
           "text": "「……水、ほしい」",
-          "face": "assets/faces/danakil_sad.jpg"
+          "face": "assets/faces/danakil/danakil_sad.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "インレイ・グリントローヴ",
           "expression": "smi",
           "text": "「ええ、すぐに。あなたは私のコレクションの中でも、特に大切な子ですから」",
-          "face": "assets/faces/inlay_smi.jpg"
+          "face": "assets/faces/inlay/inlay_smi.jpg"
         },
         {
           "type": "narration",

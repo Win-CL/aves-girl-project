@@ -20,7 +20,7 @@
           "speaker": "知代 雪",
           "expression": "det",
           "text": "「……大丈夫。まだ、持つはず」",
-          "face": "assets/faces/setsu_ser.jpg"
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",
@@ -31,7 +31,7 @@
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「開いた開いた。閉まってるものって、開けたくなるよねえ」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -42,14 +42,14 @@
           "speaker": "知代 雪",
           "expression": "sur",
           "text": "「あなたは……どうして、ここへ」",
-          "face": "assets/faces/setsu_sur.jpg"
+          "face": "assets/faces/setsu/setsu_sur.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「用があるのは、あんたの中身のほう。ねえ、楽にしちゃおうよ。結界も、あんたも、ぜんぶ開いちゃえば楽になるって」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -60,7 +60,7 @@
           "speaker": "知代 雪",
           "expression": "det",
           "text": "「ここは、通さない。私がいる限り、この街は渡さない」",
-          "face": "assets/faces/setsu_ser.jpg"
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "narration",
@@ -81,7 +81,7 @@
           "speaker": "螺子抜 さとり",
           "expression": "sur",
           "text": "「えっ……私の、それ」",
-          "face": "assets/faces/satori_sur.jpg"
+          "face": "assets/faces/satori/satori_sur.jpg"
         },
         {
           "type": "dialogue",
@@ -108,7 +108,7 @@
           "speaker": "知代 雪",
           "expression": "sad",
           "text": "「私が結界を張っているのではないの。《カタバネ様》から与えられた力が、私の異能を押し上げてくれている。だから、私が倒れたら」",
-          "face": "assets/faces/setsu_sad.jpg"
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "narration",
@@ -130,7 +130,7 @@
           "speaker": "螺子抜 さとり",
           "expression": "pai",
           "text": "「ちっ、面倒なのが来た。……でもね、開けたものは、開けたんだよ」",
-          "face": "assets/faces/satori_pity.jpg"
+          "face": "assets/faces/satori/satori_pai.jpg"
         },
         {
           "type": "narration",
@@ -147,7 +147,7 @@
           "speaker": "知代 雪",
           "expression": "pai",
           "text": "「……力が、私から離れていく」",
-          "face": "assets/faces/setsu_sad.jpg"
+          "face": "assets/faces/setsu/setsu_pai.jpg"
         },
         {
           "type": "narration",
@@ -158,7 +158,7 @@
           "speaker": "知代 雪",
           "expression": "sad",
           "text": "「待って……行かないで。あなたがいなくなったら、この街は」",
-          "face": "assets/faces/setsu_sad.jpg"
+          "face": "assets/faces/setsu/setsu_sad.jpg"
         },
         {
           "type": "narration",
@@ -183,7 +183,7 @@
           "speaker": "知代 雪",
           "expression": "det",
           "text": "「私の力だけじゃ、侵食を防ぎきれない。……早く、取り戻さないと」",
-          "face": "assets/faces/setsu_ser.jpg"
+          "face": "assets/faces/setsu/setsu_det.jpg"
         },
         {
           "type": "dialogue",
@@ -229,14 +229,14 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「失敗したのか、さとり」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「失敗じゃないよ。結界は開けたし、力は雪から離れた。あとは、拾うだけ。……ね、紹彬」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -247,14 +247,14 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「ペドローナは時を止められた。ティティも、もう動けないだろう。計画は崩れている」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「だからこそ、切り札の出番でしょ。あの子を出してよ、インレイ」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "narration",
@@ -265,14 +265,14 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「ふん、ようやく出番か。ペドローナの奴め、正面から行くなどと抜かしてこの有様だ」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "ダナキル・ダインスレイヴ",
           "expression": "blk",
           "text": "「……」",
-          "face": "assets/faces/danakil_blk.jpg"
+          "face": "assets/faces/danakil/danakil_blk.jpg"
         },
         {
           "type": "narration",
@@ -283,7 +283,7 @@
           "speaker": "青 紹彬",
           "expression": "ser",
           "text": "「行くぞ。力の行方を追う前に、追手を止める」",
-          "face": "assets/faces/shaobin_ser.jpg"
+          "face": "assets/faces/shaobin/shaobin_ser.jpg"
         },
         {
           "type": "narration",
@@ -294,21 +294,21 @@
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "grin",
           "text": "「雪から力が離れたのなら、話は早い。あとは力そのものを手に入れるだけだ。お前ら、しくじるなよ」",
-          "face": "assets/faces/eve_cold.jpg"
+          "face": "assets/faces/eve/eve_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "螺子抜 さとり",
           "expression": "grin",
           "text": "「はいはい。でもイヴ、あんたは戦闘員じゃないんだから、前に出ないでね」",
-          "face": "assets/faces/satori_grin.jpg"
+          "face": "assets/faces/satori/satori_grin.jpg"
         },
         {
           "type": "dialogue",
           "speaker": "イヴ・シャルベール・ダーウィン",
           "expression": "ang",
           "text": "「黙れ。私の頭脳がなければ、お前らなど烏合の衆だ」",
-          "face": "assets/faces/eve_sakki.jpg"
+          "face": "assets/faces/eve/eve_ang.jpg"
         },
         {
           "type": "narration",
